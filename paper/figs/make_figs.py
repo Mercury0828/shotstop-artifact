@@ -1,7 +1,7 @@
 """Paper figures from committed result files (no simulation here).
 
     .venv/Scripts/python.exe -X utf8 paper/figs/make_figs.py
-Writes paper/figs/fig_drift.pdf, fig_budget.pdf and fig_rounds.pdf.
+Writes paper/figs/fig_motivation.pdf, fig_drift.pdf, fig_budget.pdf and fig_rounds.pdf.
 Palette: validated categorical slots 1-3 (blue #2a78d6, orange #eb6834, aqua #1baf7a; all-pairs CVD-safe);
 text in neutral ink; one y-axis per panel.
 """
@@ -146,7 +146,76 @@ def fig_rounds():
     fig.savefig(OUT / "fig_rounds.pdf")
 
 
+def fig_motivation():
+    """Fig. 1: one BV circuit's answer on five ibm_cleveland jobs inside one calibration window (K3 diagnosis)."""
+    d = json.loads((ROOT / "derisk" / "results" / "K3_w1_diag.json").read_text())
+    q = next(x for x in d["per_wid"]["W09_reg"]["queries"] if x["qid"] == "W09_bv2_topk")
+    top = [v[0] for v in q["per_job_value"]]
+    sec = [v[1] for v in q["per_job_value"]]
+    pool_top, pool_sec, gam = q["pooled_value"][0], q["pooled_value"][1], q["tol"]
+    times = ["03:08", "06:10", "13:19", "15:00", "21:51"]  # execution times (UTC), derisk/results/K3_w1.md
+    x = np.arange(5)
+    fig, ax = plt.subplots(figsize=(3.33, 1.75))
+    ax.axhline(pool_top, color=BLUE, linewidth=0.7, linestyle=(0, (3, 2)))
+    ax.axhline(pool_sec, color=ORANGE, linewidth=0.7, linestyle=(0, (1, 1.5)))
+    ax.plot(x, top, color=BLUE, marker="o", markersize=4, linewidth=1.2, label="most likely outcome (the secret)")
+    ax.plot(x, sec, color=ORANGE, marker="v", markersize=4, linewidth=1.2, linestyle=(0, (4, 1.5)),
+            label="second most likely outcome")
+    ax.plot([], [], color=INK2, linewidth=0.7, linestyle=(0, (3, 2)), label="same, all five jobs pooled")
+    j = int(np.argmax([abs(t - pool_top) for t in top]))
+    ax.annotate("", xy=(j, top[j] + 0.025), xytext=(j, pool_top),
+                arrowprops=dict(arrowstyle="<->", color=INK2, linewidth=0.6, shrinkA=0, shrinkB=0))
+    ax.text(j + 0.50, 0.40, f"{abs(top[j] - pool_top) / gam:.0f}× the\ntolerance γ", fontsize=7, color=INK,
+            ha="center", va="center")
+    ax.set_xticks(x, [f"job {i + 1}\n{t}" for i, t in enumerate(times)], fontsize=7)
+    ax.set_xlim(-0.3, 4.4)
+    ax.set_ylim(0, 0.85)
+    ax.set_ylabel("probability")
+    style(ax)
+    ax.grid(False)
+    ax.legend(fontsize=7, frameon=False, loc="center left", bbox_to_anchor=(-0.02, 0.47), handlelength=2.4)
+    fig.tight_layout(pad=0.3)
+    fig.savefig(OUT / "fig_motivation.pdf")
+
+
+def fig_sens():
+    """Sensitivity (SENS, simulation, W21-W38): time ratio vs SHOTSTOP when tolerances scale and when queries are removed."""
+    c = json.loads((ROOT / "results" / "SENS_summary.json").read_text())["cells"]
+    pols = [("B-FIX", INK2, "s", "fixed-sample", (0, ()), 0.90), ("B-2STAGE-A5", ORANGE, "^", "two-stage", (0, (4, 1.5)), 0.965),
+            ("B-INDEP-A6", BLUE, "o", "per-query stopping", (0, (1, 1)), 1.035),
+            ("B-SHARE-A6", "#1baf7a", "D", "shared doubling", (0, (5, 1, 1, 1)), 1.10)]
+    panels = [(["s0.5", "base", "s2"], [0.5, 1, 2], "tolerance scale", "(a) looser tolerances"),
+              (["f0.25", "f0.5", "base"], [0.25, 0.5, 1], "fraction of queries kept", "(b) fewer queries")]
+    fig, axes = plt.subplots(1, 2, figsize=(3.33, 2.0), sharey=True)
+    for ax, (cells, xs, xl, title) in zip(axes, panels):
+        for p, col, mk, lab, ls, dx in pols:
+            y = np.array([c[k][p]["time_ratio_median18"] for k in cells])
+            lo = np.array([c[k][p]["ci95"][0] for k in cells])
+            hi = np.array([c[k][p]["ci95"][1] for k in cells])
+            xx = [x * dx for x in xs]  # small dodge so coincident medians stay visible
+            ax.errorbar(xx, y, yerr=[y - lo, hi - y], color=col, marker=mk, markersize=3.5, linewidth=1.0,
+                        linestyle=ls, elinewidth=0.6, capsize=1.5, capthick=0.6, label=lab)
+        ax.axhline(1.0, color=INK2, linewidth=0.6, linestyle=(0, (3, 2)))
+        ax.set_xscale("log", base=2)
+        ax.set_xticks(xs, [str(x) for x in xs])
+        ax.minorticks_off()
+        ax.set_xlabel(xl, fontsize=7)
+        ax.set_title(title, fontsize=7.5, color=INK, loc="left")
+        ax.set_yscale("log")
+        style(ax)
+        ax.grid(False)
+    axes[0].set_yticks([1, 2, 5, 10, 20], ["1", "2", "5", "10", "20"])
+    axes[0].set_ylabel("QPU time / SHOTSTOP")
+    axes[0].set_ylim(0.8, 26)
+    fig.legend(*axes[0].get_legend_handles_labels(), fontsize=7, frameon=False, loc="upper center", ncol=2,
+               bbox_to_anchor=(0.55, 1.02))
+    fig.tight_layout(pad=0.3, rect=(0, 0, 1, 0.83))
+    fig.savefig(OUT / "fig_sens.pdf")
+
+
 if __name__ == "__main__":
+    fig_sens()
+    fig_motivation()
     fig_drift()
     fig_budget()
     fig_rounds()

@@ -60,6 +60,7 @@ scratch, move its result file out of `results/` first.
 | Correctness under drift, predecessor (drift figure, orange); fresh cohort | `python shotstop/drift_eval.py hw`, `syn`, `synf` | `results/E_DRIFT_{hw,syn,synf}.json` | ~3 h |
 | Replay on recorded hardware shots | `python shotstop/hw_ref.py` | `results/HW_REF.json` | minutes |
 | Drift between jobs on the device | `python derisk/diag_k3_w1.py` | `derisk/results/K3_w1_diag.json` | minutes |
+| Extended version (full proof of Theorem 1, supplementary tables) | `python derisk/make_techreport_tables.py` for the tables | `techreport/main.pdf` | seconds |
 | Usage model fit | `python shotstop/costmodel.py` | `results/costmodel_hw0.json` | seconds |
 | Live runs: analysis of the recorded runs | `python live/hw2_analyze.py` | `results/HW2_LIVE.json` | seconds |
 | Live runs: new runs (needs an IBM Quantum account) | `python live/run_hw2.py` | `qpu/HW2_runs/*.json` | QPU time |
