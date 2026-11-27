@@ -1,0 +1,203 @@
+{
+ "CONF_A6 W21-W38": {
+  "B-FIX": {
+   "median_paired": 9.52818035426731,
+   "ci95_workload_bootstrap": [
+    6.254873294346979,
+    13.050941390829031
+   ],
+   "median_ratio_of_medians": 9.52818035426731,
+   "min": 2.5428571428571427,
+   "max": 24.833333333333332,
+   "n_workloads": 18
+  },
+  "B-INDEP-A6": {
+   "median_paired": 2.815661815661816,
+   "ci95_workload_bootstrap": [
+    2.6281377002151567,
+    3.658035714285714
+   ],
+   "median_ratio_of_medians": 2.815661815661816,
+   "min": 2.1645395395395397,
+   "max": 4.913043478260869,
+   "n_workloads": 18
+  },
+  "B-2STAGE-A5": {
+   "median_paired": 2.573277967757694,
+   "ci95_workload_bootstrap": [
+    1.7178362573099415,
+    9.687350900021688
+   ],
+   "median_ratio_of_medians": 2.587322911577919,
+   "min": 1.042857142857143,
+   "max": 17.766666666666666,
+   "n_workloads": 18
+  },
+  "SHOTSTOP": {
+   "median_paired": 1.2721463442253733,
+   "ci95_workload_bootstrap": [
+    1.0665064102564101,
+    1.4384384384384385
+   ],
+   "median_ratio_of_medians": 1.2749852158486101,
+   "min": 0.9324324324324325,
+   "max": 2.652173913043478,
+   "n_workloads": 18
+  },
+  "B-STAB": {
+   "median_paired": 1.0618226600985223,
+   "ci95_workload_bootstrap": [
+    0.8343583678296866,
+    1.6631944444444444
+   ],
+   "median_ratio_of_medians": 1.0618226600985223,
+   "min": 0.4339622641509434,
+   "max": 3.5652173913043477,
+   "n_workloads": 18
+  }
+ },
+ "CONF_A6b W39-W56": {
+  "B-FIX": {
+   "median_paired": 7.762443438914026,
+   "ci95_workload_bootstrap": [
+    4.008275261324042,
+    11.246981891348089
+   ],
+   "median_ratio_of_medians": 7.762443438914026,
+   "min": 1.8395061728395061,
+   "max": 18.88235294117647,
+   "n_workloads": 18
+  },
+  "B-INDEP-A6": {
+   "median_paired": 2.855882352941176,
+   "ci95_workload_bootstrap": [
+    2.6826843413421706,
+    3.05948275862069
+   ],
+   "median_ratio_of_medians": 2.8509440813362383,
+   "min": 2.202647104486881,
+   "max": 4.88,
+   "n_workloads": 18
+  },
+  "B-2STAGE-A5": {
+   "median_paired": 2.2749230678186767,
+   "ci95_workload_bootstrap": [
+    1.3436411149825784,
+    8.059852714670773
+   ],
+   "median_ratio_of_medians": 2.263655462184874,
+   "min": 0.8641975308641975,
+   "max": 19.305882352941175,
+   "n_workloads": 18
+  }
+ },
+ "CONF_A6bX W39-W56": {
+  "B-PA": {
+   "median_paired": 109.72846499285569,
+   "ci95_workload_bootstrap": [
+    93.46938775510205,
+    146.76470588235293
+   ],
+   "median_ratio_of_medians": 109.71708511941213,
+   "min": 49.18923558132438,
+   "max": 295.28,
+   "n_workloads": 18
+  },
+  "B-AEQUO": {
+   "median_paired": 2.8837258200168208,
+   "ci95_workload_bootstrap": [
+    2.50694578429481,
+    3.402655945419103
+   ],
+   "median_ratio_of_medians": 2.8837258200168208,
+   "min": 1.9803921568627452,
+   "max": 4.76,
+   "n_workloads": 18
+  },
+  "B-SHARE-A6": {
+   "median_paired": 1.1616852674846405,
+   "ci95_workload_bootstrap": [
+    1.1020334059549746,
+    1.197560975609756
+   ],
+   "median_ratio_of_medians": 1.1566294317629917,
+   "min": 1.0,
+   "max": 1.4285714285714286,
+   "n_workloads": 18
+  },
+  "B-SHARE-C-A6": {
+   "median_paired": 2.239819004524887,
+   "ci95_workload_bootstrap": [
+    2.072171945701357,
+    2.362244897959184
+   ],
+   "median_ratio_of_medians": 2.239819004524887,
+   "min": 1.4855112844803566,
+   "max": 3.12,
+   "n_workloads": 18
+  },
+  "B-STAB": {
+   "median_paired": 1.074630541871921,
+   "ci95_workload_bootstrap": [
+    0.7135007849293564,
+    1.4440019910403186
+   ],
+   "median_ratio_of_medians": 1.074630541871921,
+   "min": 0.5764705882352941,
+   "max": 3.6,
+   "n_workloads": 18
+  },
+  "B-PEEK": {
+   "median_paired": 0.7793103448275862,
+   "ci95_workload_bootstrap": [
+    0.6588235294117647,
+    1.0612244897959184
+   ],
+   "median_ratio_of_medians": 0.7793103448275862,
+   "min": 0.5371900826446281,
+   "max": 1.64,
+   "n_workloads": 18
+  },
+  "B-DEF": {
+   "median_paired": 0.1783751962323391,
+   "ci95_workload_bootstrap": [
+    0.12766599597585512,
+    0.2571428571428571
+   ],
+   "median_ratio_of_medians": 0.1783751962323391,
+   "min": 0.0782608695652174,
+   "max": 0.48,
+   "n_workloads": 18
+  }
+ },
+ "CONF_R keys": [
+  "B-2STAGE-A5",
+  "B-FIX",
+  "B-GEO-1.5-p2048",
+  "B-GEO-1.5-p512",
+  "B-GEO-1.5-p8192",
+  "B-GEO-16-p2048",
+  "B-GEO-16-p512",
+  "B-GEO-16-p8192",
+  "B-GEO-2-p2048",
+  "B-GEO-2-p512",
+  "B-GEO-2-p8192",
+  "B-GEO-3-p2048",
+  "B-GEO-3-p512",
+  "B-GEO-3-p8192",
+  "B-GEO-4-p2048",
+  "B-GEO-4-p512",
+  "B-GEO-4-p8192",
+  "B-GEO-6-p2048",
+  "B-GEO-6-p512",
+  "B-GEO-6-p8192",
+  "B-GEO-8-p2048",
+  "B-GEO-8-p512",
+  "B-GEO-8-p8192",
+  "B-INDEP-A6",
+  "B-SHARE-A6",
+  "SHOTSTOP-A6",
+  "input_sha256",
+  "n_queries"
+ ]
+}

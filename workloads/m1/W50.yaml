@@ -1,0 +1,381 @@
+wid: W50
+family: qpe
+alpha: 0.05
+notes: {}
+circuits:
+  W50_p0:
+    k: 8
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 171
+    family: qpe
+    n_measured: 8
+    n_logical: 9
+    transpiled_sha256: 696683182e7b1034004e6af13e73d5a28ef3137c3128495fa407f36f0e1f835f
+    physical_measured:
+    - 21
+    - 22
+    - 23
+    - 1
+    - 2
+    - 16
+    - 4
+    - 3
+    ops:
+      sx: 395
+      rz: 302
+      cz: 195
+      measure: 8
+    duration_s: 1.6260000000000048e-05
+    sim_file: derived/sim/W50_p0.npy
+    sim_sha256: 58b4d9c78726278e159c8620d0d2ca95914a991a95d92a2ce4f7cedb80c10282
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.3136037344239204
+    readout_p10_mean: 0.0028076171875
+    readout_p01_mean: 0.009307861328125
+    construction: ideal+depol+readout
+    t: 8
+    phase: 0.6685
+  W50_p1:
+    k: 8
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 201
+    family: qpe
+    n_measured: 8
+    n_logical: 9
+    transpiled_sha256: 094a83a450c0cef7fbe15aa18da620642180c91ae34b861413512ef43cdbc31d
+    physical_measured:
+    - 21
+    - 22
+    - 23
+    - 1
+    - 2
+    - 16
+    - 4
+    - 3
+    ops:
+      sx: 395
+      rz: 302
+      cz: 195
+      measure: 8
+    duration_s: 1.6260000000000048e-05
+    sim_file: derived/sim/W50_p1.npy
+    sim_sha256: c990b5cc93885e357f7a046af02faba9bbe108701f015608d59f379ecb65985f
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.3136037344239204
+    readout_p10_mean: 0.0028076171875
+    readout_p01_mean: 0.009307861328125
+    construction: ideal+depol+readout
+    t: 8
+    phase: 0.7847
+  W50_p2:
+    k: 9
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 301
+    family: qpe
+    n_measured: 9
+    n_logical: 10
+    transpiled_sha256: b08d0f6e228812cc189750056809ec27d75d8e829146738e0d896feb6f2649b5
+    physical_measured:
+    - 1
+    - 2
+    - 3
+    - 25
+    - 16
+    - 21
+    - 24
+    - 22
+    - 23
+    ops:
+      sx: 533
+      rz: 375
+      cz: 264
+      measure: 9
+    duration_s: 2.067200000000003e-05
+    sim_file: derived/sim/W50_p2.npy
+    sim_sha256: 4b44c3463e8f59f7e86402723c6ca665297e29ba79f46e3ab71e9af7fd6746ac
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.4013002357502454
+    readout_p10_mean: 0.003390842013888889
+    readout_p01_mean: 0.009629991319444444
+    construction: ideal+depol+readout
+    t: 9
+    phase: 0.5873
+  W50_p3:
+    k: 10
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 289
+    family: qpe
+    n_measured: 10
+    n_logical: 11
+    transpiled_sha256: 2720b1d277eee24b3816eff6992b7ddd265adb1b91efb214bab372c9ab7eeb2e
+    physical_measured:
+    - 25
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 16
+    - 4
+    - 2
+    - 3
+    ops:
+      sx: 645
+      rz: 460
+      cz: 320
+      measure: 10
+    duration_s: 2.2220000000000014e-05
+    sim_file: derived/sim/W50_p3.npy
+    sim_sha256: d879b713319799343b1af68a9975b699288819d5aa40df850974db1595863a5b
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.4891704410216996
+    readout_p10_mean: 0.0032958984375
+    readout_p01_mean: 0.008056640625
+    construction: ideal+depol+readout
+    t: 10
+    phase: 0.2818
+  W50_p4:
+    k: 10
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 1012
+    family: qpe
+    n_measured: 10
+    n_logical: 11
+    transpiled_sha256: 382d2134f9c82e863a144008ab2bb139d6123d92d6ff62d55c2b230d87079f16
+    physical_measured:
+    - 25
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 16
+    - 4
+    - 2
+    - 3
+    ops:
+      sx: 645
+      rz: 460
+      cz: 320
+      measure: 10
+    duration_s: 2.2220000000000014e-05
+    sim_file: derived/sim/W50_p4.npy
+    sim_sha256: fdf7df846d15d53d731f2cf60e6291dd8e05620d9dd84e1cfbc01c54721a6974
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.4891704410216996
+    readout_p10_mean: 0.0032958984375
+    readout_p01_mean: 0.008056640625
+    construction: ideal+depol+readout
+    t: 10
+    phase: 0.9881
+  W50_p5:
+    k: 12
+    scores:
+      pbest:
+        kind: pattern
+        pattern: 964
+    family: qpe
+    n_measured: 12
+    n_logical: 13
+    transpiled_sha256: 693e4dfd47e9b1cf9a7eabb72b508c9c8cde0f7ff596aba0afdcd49433d69881
+    physical_measured:
+    - 52
+    - 71
+    - 58
+    - 51
+    - 47
+    - 50
+    - 48
+    - 38
+    - 49
+    - 31
+    - 29
+    - 30
+    ops:
+      sx: 896
+      rz: 636
+      cz: 444
+      measure: 12
+    duration_s: 2.7575999999999954e-05
+    sim_file: derived/sim/W50_p5.npy
+    sim_sha256: 90fe49c4e1b6bbcac65cf10ec8025c07b7ef5caf176cf43d8339f941516865cf
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.6877881314607828
+    readout_p10_mean: 0.007181803385416667
+    readout_p01_mean: 0.011433919270833334
+    construction: ideal+depol+readout
+    t: 12
+    phase: 0.2353
+queries:
+- qid: W50_p0_topk
+  qtype: TOPK
+  circuits:
+  - W50_p0
+  params:
+    k: 1
+  target:
+    gamma: 0.005
+- qid: W50_p0_marg
+  qtype: MARG
+  circuits:
+  - W50_p0
+  params:
+    subset:
+    - 5
+    - 6
+    - 7
+  target:
+    eps: 0.05
+- qid: W50_p0_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p0
+  params:
+    score_key: pbest
+  target:
+    eps: 0.05
+- qid: W50_p1_topk
+  qtype: TOPK
+  circuits:
+  - W50_p1
+  params:
+    k: 1
+  target:
+    gamma: 0.01
+- qid: W50_p1_marg
+  qtype: MARG
+  circuits:
+  - W50_p1
+  params:
+    subset:
+    - 5
+    - 6
+    - 7
+  target:
+    eps: 0.01
+- qid: W50_p1_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p1
+  params:
+    score_key: pbest
+  target:
+    eps: 0.01
+- qid: W50_p2_topk
+  qtype: TOPK
+  circuits:
+  - W50_p2
+  params:
+    k: 3
+  target:
+    gamma: 0.005
+- qid: W50_p2_marg
+  qtype: MARG
+  circuits:
+  - W50_p2
+  params:
+    subset:
+    - 6
+    - 7
+    - 8
+  target:
+    eps: 0.05
+- qid: W50_p2_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p2
+  params:
+    score_key: pbest
+  target:
+    eps: 0.05
+- qid: W50_p3_topk
+  qtype: TOPK
+  circuits:
+  - W50_p3
+  params:
+    k: 1
+  target:
+    gamma: 0.01
+- qid: W50_p3_marg
+  qtype: MARG
+  circuits:
+  - W50_p3
+  params:
+    subset:
+    - 7
+    - 8
+    - 9
+  target:
+    eps: 0.02
+- qid: W50_p3_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p3
+  params:
+    score_key: pbest
+  target:
+    eps: 0.05
+- qid: W50_p4_topk
+  qtype: TOPK
+  circuits:
+  - W50_p4
+  params:
+    k: 3
+  target:
+    gamma: 0.01
+- qid: W50_p4_marg
+  qtype: MARG
+  circuits:
+  - W50_p4
+  params:
+    subset:
+    - 7
+    - 8
+    - 9
+  target:
+    eps: 0.01
+- qid: W50_p4_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p4
+  params:
+    score_key: pbest
+  target:
+    eps: 0.01
+- qid: W50_p5_topk
+  qtype: TOPK
+  circuits:
+  - W50_p5
+  params:
+    k: 1
+  target:
+    gamma: 0.01
+- qid: W50_p5_marg
+  qtype: MARG
+  circuits:
+  - W50_p5
+  params:
+    subset:
+    - 9
+    - 10
+    - 11
+  target:
+    eps: 0.02
+- qid: W50_p5_pbest
+  qtype: MEAN
+  circuits:
+  - W50_p5
+  params:
+    score_key: pbest
+  target:
+    eps: 0.01

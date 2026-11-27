@@ -1,0 +1,551 @@
+{
+ "label": "HW2-LIVE analysis: real ibm_cleveland shots, live targets, within-job i.i.d. model (stated)",
+ "runs": {
+  "W04-SS-A6-1": {
+   "policy": "SS-A6",
+   "wid": "W04",
+   "certified": 21,
+   "n_queries": 21,
+   "rounds": 3,
+   "modelled_controller_s": 31.0,
+   "modelled_submitted_s": 56.0,
+   "measured_s": 56.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W04-SS-A6-1-r0-j0",
+     12.0,
+     12.0
+    ],
+    [
+     "W04-SS-A6-1-r1-j0",
+     23.0,
+     23.0
+    ],
+    [
+     "W04-SS-A6-1-r2-j0",
+     21.0,
+     21.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:16:59.609747Z",
+    "2026-11-26T07:18:43.896994Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W04_H0_E": "unresolved",
+    "W04_H0_Ethr": "success",
+    "W04_H0_X_mean": "unresolved",
+    "W04_H0_Y_mean": "unresolved",
+    "W04_H0_Z_mean": "unresolved",
+    "W04_H0_mag": "unresolved",
+    "W04_H0_marg": "unresolved",
+    "W04_H1_E": "unresolved",
+    "W04_H1_Ethr": "success",
+    "W04_H1_X_mean": "unresolved",
+    "W04_H1_Y_mean": "unresolved",
+    "W04_H1_Z_mean": "success",
+    "W04_H1_mag": "unresolved",
+    "W04_H1_marg": "unresolved",
+    "W04_H2_E": "unresolved",
+    "W04_H2_Ethr": "success",
+    "W04_H2_X_mean": "unresolved",
+    "W04_H2_Y_mean": "unresolved",
+    "W04_H2_Z_mean": "success",
+    "W04_H2_mag": "unresolved",
+    "W04_H2_marg": "unresolved"
+   },
+   "counts": {
+    "success": 5,
+    "miss": 0,
+    "unresolved": 16
+   },
+   "any_miss": false
+  },
+  "W04-SS-A6-2": {
+   "policy": "SS-A6",
+   "wid": "W04",
+   "certified": 21,
+   "n_queries": 21,
+   "rounds": 3,
+   "modelled_controller_s": 32.0,
+   "modelled_submitted_s": 57.0,
+   "measured_s": 57.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W04-SS-A6-2-r0-j0",
+     12.0,
+     12.0
+    ],
+    [
+     "W04-SS-A6-2-r1-j0",
+     24.0,
+     24.0
+    ],
+    [
+     "W04-SS-A6-2-r2-j0",
+     21.0,
+     21.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:22:13.056235Z",
+    "2026-11-26T07:23:57.490414Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W04_H0_E": "unresolved",
+    "W04_H0_Ethr": "success",
+    "W04_H0_X_mean": "unresolved",
+    "W04_H0_Y_mean": "unresolved",
+    "W04_H0_Z_mean": "unresolved",
+    "W04_H0_mag": "unresolved",
+    "W04_H0_marg": "unresolved",
+    "W04_H1_E": "unresolved",
+    "W04_H1_Ethr": "success",
+    "W04_H1_X_mean": "unresolved",
+    "W04_H1_Y_mean": "unresolved",
+    "W04_H1_Z_mean": "success",
+    "W04_H1_mag": "unresolved",
+    "W04_H1_marg": "unresolved",
+    "W04_H2_E": "unresolved",
+    "W04_H2_Ethr": "success",
+    "W04_H2_X_mean": "unresolved",
+    "W04_H2_Y_mean": "unresolved",
+    "W04_H2_Z_mean": "success",
+    "W04_H2_mag": "unresolved",
+    "W04_H2_marg": "unresolved"
+   },
+   "counts": {
+    "success": 5,
+    "miss": 0,
+    "unresolved": 16
+   },
+   "any_miss": false
+  },
+  "W09-BINDEP-A6-1": {
+   "policy": "BINDEP-A6",
+   "wid": "W09",
+   "certified": 15,
+   "n_queries": 15,
+   "rounds": 28,
+   "modelled_controller_s": 56.0,
+   "modelled_submitted_s": 56.0,
+   "measured_s": 56.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W09-BINDEP-A6-1-r0-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r1-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r2-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r3-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r4-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r5-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r6-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r7-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r8-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r9-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r10-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r11-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r12-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r13-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r14-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r15-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r16-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r17-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r18-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r19-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r20-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r21-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r22-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r23-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r24-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r25-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r26-j0",
+     2.0,
+     2.0
+    ],
+    [
+     "W09-BINDEP-A6-1-r27-j0",
+     2.0,
+     2.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:26:17.285816Z",
+    "2026-11-26T07:37:29.209751Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ]
+  },
+  "W09-SS-A6-1": {
+   "policy": "SS-A6",
+   "wid": "W09",
+   "certified": 15,
+   "n_queries": 15,
+   "rounds": 2,
+   "modelled_controller_s": 12.0,
+   "modelled_submitted_s": 20.0,
+   "measured_s": 20.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W09-SS-A6-1-r0-j0",
+     9.0,
+     9.0
+    ],
+    [
+     "W09-SS-A6-1-r1-j0",
+     11.0,
+     11.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:14:12.381797Z",
+    "2026-11-26T07:14:57.644546Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-24 19 sx@2026-11-24 19",
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W09_ghz0_par": "unresolved",
+    "W09_ghz0_parthr": "success",
+    "W09_ghz0_marg": "unresolved",
+    "W09_ghz1_par": "unresolved",
+    "W09_ghz1_parthr": "success",
+    "W09_ghz1_marg": "unresolved",
+    "W09_ghz2_par": "unresolved",
+    "W09_ghz2_parthr": "success",
+    "W09_ghz2_marg": "unresolved",
+    "W09_bv0_topk": "unresolved",
+    "W09_bv0_psec": "success",
+    "W09_bv1_topk": "unresolved",
+    "W09_bv1_psec": "success",
+    "W09_bv2_topk": "unresolved",
+    "W09_bv2_psec": "unresolved"
+   },
+   "counts": {
+    "success": 5,
+    "miss": 0,
+    "unresolved": 10
+   },
+   "any_miss": false
+  },
+  "W09-SS-A6-2": {
+   "policy": "SS-A6",
+   "wid": "W09",
+   "certified": 15,
+   "n_queries": 15,
+   "rounds": 2,
+   "modelled_controller_s": 9.0,
+   "modelled_submitted_s": 16.0,
+   "measured_s": 16.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W09-SS-A6-2-r0-j0",
+     9.0,
+     9.0
+    ],
+    [
+     "W09-SS-A6-2-r1-j0",
+     7.0,
+     7.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:21:16.139685Z",
+    "2026-11-26T07:21:51.012298Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W09_ghz0_par": "success",
+    "W09_ghz0_parthr": "success",
+    "W09_ghz0_marg": "unresolved",
+    "W09_ghz1_par": "unresolved",
+    "W09_ghz1_parthr": "success",
+    "W09_ghz1_marg": "unresolved",
+    "W09_ghz2_par": "unresolved",
+    "W09_ghz2_parthr": "unresolved",
+    "W09_ghz2_marg": "unresolved",
+    "W09_bv0_topk": "unresolved",
+    "W09_bv0_psec": "success",
+    "W09_bv1_topk": "unresolved",
+    "W09_bv1_psec": "success",
+    "W09_bv2_topk": "unresolved",
+    "W09_bv2_psec": "unresolved"
+   },
+   "counts": {
+    "success": 5,
+    "miss": 0,
+    "unresolved": 10
+   },
+   "any_miss": false
+  },
+  "W12-SS-A6-1": {
+   "policy": "SS-A6",
+   "wid": "W12",
+   "certified": 24,
+   "n_queries": 24,
+   "rounds": 3,
+   "modelled_controller_s": 34.0,
+   "modelled_submitted_s": 61.0,
+   "measured_s": 61.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W12-SS-A6-1-r0-j0",
+     9.0,
+     9.0
+    ],
+    [
+     "W12-SS-A6-1-r1-j0",
+     24.0,
+     24.0
+    ],
+    [
+     "W12-SS-A6-1-r2-j0",
+     28.0,
+     28.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:19:08.662888Z",
+    "2026-11-26T07:20:54.598974Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W12_s0_mag": "unresolved",
+    "W12_s0_magthr": "success",
+    "W12_s0_marg": "unresolved",
+    "W12_s0_zz": "unresolved",
+    "W12_s1_mag": "unresolved",
+    "W12_s1_magthr": "success",
+    "W12_s1_marg": "unresolved",
+    "W12_s1_zz": "unresolved",
+    "W12_s2_mag": "unresolved",
+    "W12_s2_magthr": "success",
+    "W12_s2_marg": "unresolved",
+    "W12_s2_zz": "unresolved",
+    "W12_s3_mag": "success",
+    "W12_s3_magthr": "success",
+    "W12_s3_marg": "unresolved",
+    "W12_s3_zz": "unresolved",
+    "W12_s4_mag": "success",
+    "W12_s4_magthr": "success",
+    "W12_s4_marg": "unresolved",
+    "W12_s4_zz": "unresolved",
+    "W12_s5_mag": "unresolved",
+    "W12_s5_magthr": "unresolved",
+    "W12_s5_marg": "unresolved",
+    "W12_s5_zz": "success"
+   },
+   "counts": {
+    "success": 8,
+    "miss": 0,
+    "unresolved": 16
+   },
+   "any_miss": false
+  },
+  "W12-SS-A6-2": {
+   "policy": "SS-A6",
+   "wid": "W12",
+   "certified": 24,
+   "n_queries": 24,
+   "rounds": 3,
+   "modelled_controller_s": 34.0,
+   "modelled_submitted_s": 61.0,
+   "measured_s": 61.0,
+   "usage_pending": [],
+   "rel_usage_error": 0.0,
+   "per_job_usage": [
+    [
+     "W12-SS-A6-2-r0-j0",
+     9.0,
+     9.0
+    ],
+    [
+     "W12-SS-A6-2-r1-j0",
+     24.0,
+     24.0
+    ],
+    [
+     "W12-SS-A6-2-r2-j0",
+     28.0,
+     28.0
+    ]
+   ],
+   "wall_clock": [
+    "2026-11-26T07:24:09.394815Z",
+    "2026-11-26T07:25:54.714123Z"
+   ],
+   "window_keys": [
+    "cz@2026-11-25 22 sx@2026-11-25 21"
+   ],
+   "classes": {
+    "W12_s0_mag": "unresolved",
+    "W12_s0_magthr": "success",
+    "W12_s0_marg": "unresolved",
+    "W12_s0_zz": "unresolved",
+    "W12_s1_mag": "unresolved",
+    "W12_s1_magthr": "success",
+    "W12_s1_marg": "unresolved",
+    "W12_s1_zz": "unresolved",
+    "W12_s2_mag": "unresolved",
+    "W12_s2_magthr": "success",
+    "W12_s2_marg": "unresolved",
+    "W12_s2_zz": "unresolved",
+    "W12_s3_mag": "success",
+    "W12_s3_magthr": "success",
+    "W12_s3_marg": "unresolved",
+    "W12_s3_zz": "unresolved",
+    "W12_s4_mag": "success",
+    "W12_s4_magthr": "success",
+    "W12_s4_marg": "unresolved",
+    "W12_s4_zz": "unresolved",
+    "W12_s5_mag": "unresolved",
+    "W12_s5_magthr": "unresolved",
+    "W12_s5_marg": "unresolved",
+    "W12_s5_zz": "success"
+   },
+   "counts": {
+    "success": 8,
+    "miss": 0,
+    "unresolved": 16
+   },
+   "any_miss": false
+  }
+ },
+ "H-f": {
+  "runs_with_miss": 0,
+  "runs": 6,
+  "holds": true
+ },
+ "usage_check": {
+  "median_abs_rel_error": 0.0,
+  "runs": 7,
+  "holds": true
+ }
+}

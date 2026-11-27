@@ -1,0 +1,230 @@
+{
+ "n_metering_jobs": 7,
+ "fit": {
+  "seconds": {
+   "a_job": 2.192598855829618,
+   "a_pub": -0.005902080681678468,
+   "beta_shot": 0.8918296904989158,
+   "rel_err": [
+    0.12224264215833114,
+    0.008982267136767641,
+    0.004555706625508638,
+    -0.013150535419526599,
+    0.012474224248920121,
+    0.014418629538674343,
+    -0.11371074286303735
+   ],
+   "max_abs_rel_err": 0.12224264215833114
+  },
+  "ru_seconds": {
+   "a_job": 1.699544101836604,
+   "a_pub": 0.0020035405290407537,
+   "beta_shot": 1.0428208546402957,
+   "rel_err": [
+    -0.0001582281637351256,
+    -0.00014385562340774432,
+    -0.00014088831731094497,
+    -0.00012911052546924498,
+    0.00011970775480132238,
+    0.0003488853691437175,
+    7.96619152685335e-05
+   ],
+   "max_abs_rel_err": 0.0003488853691437175
+  }
+ },
+ "repeats_seconds": [
+  2.0,
+  2.0,
+  2.0
+ ],
+ "repeats_ru_seconds": [
+  1.9721400000000002,
+  1.9721400000000002,
+  1.9721400000000002
+ ],
+ "repeat_spread_ru": 0.0,
+ "jobs": [
+  {
+   "label": "A1",
+   "job_id": "dc1vjqinj2vs73dftvlg",
+   "state": "ERROR",
+   "final": false,
+   "usage_s": null,
+   "usage_ru": null,
+   "n_pubs": 1,
+   "shots": 2048,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "A1 peek",
+   "estimate_s": 2.518381568
+  },
+  {
+   "label": "M1",
+   "job_id": "dc1vomls2omc738b6ft0",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.02949,
+   "n_pubs": 1,
+   "shots": 256,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "metering",
+   "estimate_s": 2.064797696
+  },
+  {
+   "label": "M2",
+   "job_id": "dc1vtvuq4uuc73a4grag",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 4.0,
+   "usage_ru": 0.064407,
+   "n_pubs": 1,
+   "shots": 8192,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "metering",
+   "estimate_s": 4.0735262720000005
+  },
+  {
+   "label": "M3",
+   "job_id": "dc1vudmq4uuc73a4grpg",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 4.0,
+   "usage_ru": 0.064507,
+   "n_pubs": 4,
+   "shots": 2048,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "metering",
+   "estimate_s": 4.0735262720000005
+  },
+  {
+   "label": "M4",
+   "job_id": "dc1vuits2omc738b6lug",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 4.0,
+   "usage_ru": 0.064907,
+   "n_pubs": 16,
+   "shots": 512,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "metering",
+   "estimate_s": 4.0735262720000005
+  },
+  {
+   "label": "M5",
+   "job_id": "dc1vunts2omc738b6m40",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 3.0,
+   "usage_ru": 0.047159,
+   "n_pubs": 16,
+   "shots": 256,
+   "dur": 7.123999999999997e-06,
+   "purpose": "metering",
+   "estimate_s": 3.0531799040000003
+  },
+  {
+   "label": "M6",
+   "job_id": "dc1vusmq4uuc73a4gs8g",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 4.0,
+   "usage_ru": 0.065244,
+   "n_pubs": 4,
+   "shots": 2048,
+   "dur": 8.515999999999994e-06,
+   "purpose": "metering",
+   "estimate_s": 4.117763072
+  },
+  {
+   "label": "M7",
+   "job_id": "dc1vv1ds2omc738b6md0",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 3.0,
+   "usage_ru": 0.037558,
+   "n_pubs": 1,
+   "shots": 2048,
+   "dur": 8.515999999999994e-06,
+   "purpose": "metering",
+   "estimate_s": 2.5294407679999997
+  },
+  {
+   "label": "R1",
+   "job_id": "dc1vv5inj2vs73dfubcg",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032869,
+   "n_pubs": 1,
+   "shots": 1024,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "repeat",
+   "estimate_s": 2.259190784
+  },
+  {
+   "label": "A2",
+   "job_id": "dc1vv9thdvas73bldm2g",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 3.0,
+   "usage_ru": 0.037374,
+   "n_pubs": 1,
+   "shots": 2048,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "A1 peek",
+   "estimate_s": 2.518381568
+  },
+  {
+   "label": "R2",
+   "job_id": "dc1vveeq4uuc73a4gsqg",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032869,
+   "n_pubs": 1,
+   "shots": 1024,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "repeat",
+   "estimate_s": 2.259190784
+  },
+  {
+   "label": "A3",
+   "job_id": "dc1vvimq4uuc73a4gsug",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 3.0,
+   "usage_ru": 0.037374,
+   "n_pubs": 1,
+   "shots": 2048,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "A1 peek",
+   "estimate_s": 2.518381568
+  },
+  {
+   "label": "R3",
+   "job_id": "dc1vvn2nj2vs73dfubu0",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032869,
+   "n_pubs": 1,
+   "shots": 1024,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "repeat",
+   "estimate_s": 2.259190784
+  },
+  {
+   "label": "A4",
+   "job_id": "dc1vvrdhdvas73bldml0",
+   "state": "DONE",
+   "final": true,
+   "usage_s": 3.0,
+   "usage_ru": 0.037374,
+   "n_pubs": 1,
+   "shots": 2048,
+   "dur": 3.1160000000000003e-06,
+   "purpose": "A1 peek",
+   "estimate_s": 2.518381568
+  }
+ ]
+}

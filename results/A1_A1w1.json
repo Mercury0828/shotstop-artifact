@@ -1,0 +1,2500 @@
+{
+ "labels": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5"
+ ],
+ "n_circuits": 27,
+ "threshold_per_circuit": 0.00037037037037037035,
+ "within_caveat": "returned order may not be execution order",
+ "circuits_failing_between": 18,
+ "circuits_failing_within": 0,
+ "circuits_failing": 18,
+ "circuit_fail_fraction": 0.6666666666666666,
+ "per_circuit": {
+  "W04_H0_X": {
+   "between": {
+    "T": 3.867509808019507,
+    "p": 0.02812939521800281,
+    "permutations": 711,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:X_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.11374534022723966
+     },
+     {
+      "name": "mean:X_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.02091037549515833
+     }
+    ]
+   },
+   "within": {
+    "T": 2.374772249609949,
+    "p": 0.5405405405405406,
+    "permutations": 37,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:X_sum",
+      "P1",
+      2.37,
+      1.02
+     ],
+     [
+      "mean:X_sum",
+      "P4",
+      2.18,
+      1.49
+     ],
+     [
+      "mean:X_sum",
+      "P5",
+      1.68,
+      1.03
+     ],
+     [
+      "mean:X_sum",
+      "P2",
+      1.65,
+      1.26
+     ],
+     [
+      "mean:X_sum",
+      "P3",
+      1.13,
+      0.13
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H0_Y": {
+   "between": {
+    "T": 1.2510556722466029,
+    "p": 0.425531914893617,
+    "permutations": 47,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:Y_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.2862025012882233
+     },
+     {
+      "name": "mean:Y_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.7242339703466287
+     }
+    ]
+   },
+   "within": {
+    "T": 1.9842250005930657,
+    "p": 0.9523809523809523,
+    "permutations": 21,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:Y_sum",
+      "P5",
+      1.98,
+      0.61
+     ],
+     [
+      "mean:Y_sum",
+      "P1",
+      1.48,
+      0.61
+     ],
+     [
+      "mean:Y_sum",
+      "P2",
+      1.38,
+      1.46
+     ],
+     [
+      "mean:Y_sum",
+      "P4",
+      1.34,
+      0.11
+     ],
+     [
+      "mean:Y_sum",
+      "P3",
+      1.11,
+      0.28
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H0_Z": {
+   "between": {
+    "T": 4.373379901747793,
+    "p": 0.03802281368821293,
+    "permutations": 526,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 0.5421479491020773
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.3535971495746727
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.4541024669136374
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 0.012608552798768493
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.5209382809705503
+     }
+    ]
+   },
+   "within": {
+    "T": 3.2138240270727514,
+    "p": 0.6451612903225806,
+    "permutations": 31,
+    "B": 10800,
+    "n_series_jobs": 50,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1, 2]=3",
+      "P4",
+      3.21,
+      0.17
+     ],
+     [
+      "cell:[0, 1, 2]=5",
+      "P4",
+      2.65,
+      0.12
+     ],
+     [
+      "cell:[0, 1, 2]=5",
+      "P3",
+      2.59,
+      0.28
+     ],
+     [
+      "cell:[0, 1, 2]=5",
+      "P5",
+      2.54,
+      1.1
+     ],
+     [
+      "cell:[0, 1, 2]=1",
+      "P1",
+      2.52,
+      0.98
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H1_X": {
+   "between": {
+    "T": 0.8806856505334058,
+    "p": 0.6060606060606061,
+    "permutations": 33,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:X_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.6828337383865399
+     },
+     {
+      "name": "mean:X_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.4144986130328372
+     }
+    ]
+   },
+   "within": {
+    "T": 2.0355060963173432,
+    "p": 0.8333333333333334,
+    "permutations": 24,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:X_sum",
+      "P2",
+      2.04,
+      0.7
+     ],
+     [
+      "mean:X_sum",
+      "P5",
+      1.94,
+      1.15
+     ],
+     [
+      "mean:X_sum",
+      "P1",
+      1.88,
+      0.1
+     ],
+     [
+      "mean:X_sum",
+      "P3",
+      1.53,
+      0.85
+     ],
+     [
+      "mean:X_sum",
+      "P4",
+      1.38,
+      0.44
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H1_Y": {
+   "between": {
+    "T": 0.6379965047975418,
+    "p": 0.6896551724137931,
+    "permutations": 29,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:Y_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.528349910866071
+     },
+     {
+      "name": "mean:Y_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.6976250906275472
+     }
+    ]
+   },
+   "within": {
+    "T": 2.581323813079195,
+    "p": 0.39215686274509803,
+    "permutations": 51,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:Y_sum",
+      "P3",
+      2.58,
+      0.46
+     ],
+     [
+      "mean:Y_sum",
+      "P1",
+      2.27,
+      1.85
+     ],
+     [
+      "mean:Y_sum",
+      "P5",
+      1.93,
+      0.55
+     ],
+     [
+      "mean:Y_sum",
+      "P2",
+      1.71,
+      0.21
+     ],
+     [
+      "mean:Y_sum",
+      "P4",
+      1.6,
+      0.64
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H1_Z": {
+   "between": {
+    "T": 3.1979155108586856,
+    "p": 0.14705882352941177,
+    "permutations": 136,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 0.5757685887383688
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.10938050957849081
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.04084726096932379
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 0.24249258123039782
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.0501220043262916
+     }
+    ]
+   },
+   "within": {
+    "T": 3.2886739057521424,
+    "p": 0.3448275862068966,
+    "permutations": 58,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1, 2]=0",
+      "P3",
+      3.29,
+      0.39
+     ],
+     [
+      "cell:[0, 1, 2]=4",
+      "P5",
+      3.06,
+      1.21
+     ],
+     [
+      "cell:[0, 1, 2]=2",
+      "P3",
+      2.5,
+      0.02
+     ],
+     [
+      "mean:mag",
+      "P1",
+      2.37,
+      1.86
+     ],
+     [
+      "mean:Z_sum",
+      "P1",
+      2.33,
+      1.86
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H2_X": {
+   "between": {
+    "T": 2.653140342118139,
+    "p": 0.1388888888888889,
+    "permutations": 144,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:X_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.10512203627788051
+     },
+     {
+      "name": "mean:X_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.07042969208822647
+     }
+    ]
+   },
+   "within": {
+    "T": 2.3000801029664046,
+    "p": 0.9090909090909091,
+    "permutations": 22,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:X_sum",
+      "P1",
+      2.3,
+      0.21
+     ],
+     [
+      "mean:X_sum",
+      "P5",
+      2.3,
+      0.17
+     ],
+     [
+      "mean:X_sum",
+      "P3",
+      2.12,
+      0.74
+     ],
+     [
+      "mean:X_sum",
+      "P4",
+      1.35,
+      0.8
+     ],
+     [
+      "mean:X_sum",
+      "P2",
+      1.16,
+      0.52
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H2_Y": {
+   "between": {
+    "T": 2.9872107118949214,
+    "p": 0.11235955056179775,
+    "permutations": 178,
+    "B": 10800,
+    "components": [
+     {
+      "name": "mean:Y_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.050427898676038814
+     },
+     {
+      "name": "mean:Y_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.09378445520425488
+     }
+    ]
+   },
+   "within": {
+    "T": 3.5273547478595466,
+    "p": 0.02481389578163772,
+    "permutations": 806,
+    "B": 10800,
+    "n_series_jobs": 5,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:Y_sum",
+      "P4",
+      3.53,
+      1.98
+     ],
+     [
+      "mean:Y_sum",
+      "P1",
+      2.24,
+      0.07
+     ],
+     [
+      "mean:Y_sum",
+      "P5",
+      1.8,
+      0.44
+     ],
+     [
+      "mean:Y_sum",
+      "P3",
+      1.71,
+      0.16
+     ],
+     [
+      "mean:Y_sum",
+      "P2",
+      1.53,
+      0.5
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W04_H2_Z": {
+   "between": {
+    "T": 2.0373407207864282,
+    "p": 0.3389830508474576,
+    "permutations": 59,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 0.8478196594103772
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "chi2",
+      "asymptotic_p": 0.9113175070504566
+     },
+     {
+      "name": "mean:Z_sum",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.14419976772278337
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 0.7446313360383787
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.13037495370055666
+     }
+    ]
+   },
+   "within": {
+    "T": 2.9724578293168604,
+    "p": 0.9523809523809523,
+    "permutations": 21,
+    "B": 10800,
+    "n_series_jobs": 40,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1, 2]=3",
+      "P3",
+      2.97,
+      0.94
+     ],
+     [
+      "cell:[0, 1, 2]=2",
+      "P1",
+      2.84,
+      1.48
+     ],
+     [
+      "cell:[0, 1, 2]=2",
+      "P2",
+      2.55,
+      0.36
+     ],
+     [
+      "cell:[0, 1, 2]=6",
+      "P1",
+      2.52,
+      1.11
+     ],
+     [
+      "mean:mag",
+      "P3",
+      2.44,
+      0.76
+     ]
+    ]
+   },
+   "workload": "W04",
+   "between_fail": false,
+   "within_fail": false
+  },
+  "W06_g0": {
+   "between": {
+    "T": 98.80838910303156,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 7.755284521229049e-08
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 1.2247906062500128e-43
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 2.818702366059208e-16
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 6.752403734112305e-24
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 0.021585009282208547
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.02158500928220782
+     }
+    ]
+   },
+   "within": {
+    "T": 3.208035756729768,
+    "p": 0.5128205128205128,
+    "permutations": 39,
+    "B": 10800,
+    "n_series_jobs": 35,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=1",
+      "P1",
+      3.21,
+      0.49
+     ],
+     [
+      "mean:cut",
+      "P5",
+      3.08,
+      0.82
+     ],
+     [
+      "cell:[0, 1]=0",
+      "P5",
+      3.05,
+      0.33
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P2",
+      2.89,
+      1.42
+     ],
+     [
+      "cell:[0, 1]=0",
+      "P1",
+      2.74,
+      0.16
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W06_g1": {
+   "between": {
+    "T": Infinity,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 1.2836117679043359e-89
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 4.2504294705885966e-191
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 0.0
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.0
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 3.3367936958367515e-32
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 3.3367936958367515e-32
+     }
+    ]
+   },
+   "within": {
+    "T": 3.8120463980026345,
+    "p": 0.12738853503184713,
+    "permutations": 157,
+    "B": 10800,
+    "n_series_jobs": 35,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:cutge",
+      "P3",
+      3.81,
+      0.32
+     ],
+     [
+      "topk-outcome:1",
+      "P5",
+      3.03,
+      3.04
+     ],
+     [
+      "cell:[0, 1]=0",
+      "P2",
+      2.8,
+      2.04
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P5",
+      2.63,
+      0.1
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P4",
+      2.43,
+      0.63
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W06_g2": {
+   "between": {
+    "T": 301.0490493947489,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 0.006929547435786174
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 3.449891088170674e-33
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 1.0771914189265575e-127
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 1.8032629745556076e-131
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 4.071129340834091e-05
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 4.0711293408341125e-05
+     }
+    ]
+   },
+   "within": {
+    "T": 3.334093713528685,
+    "p": 0.2898550724637681,
+    "permutations": 69,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:cut",
+      "P1",
+      3.33,
+      0.22
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P3",
+      2.81,
+      0.64
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P4",
+      2.78,
+      0.87
+     ],
+     [
+      "mean:cutge",
+      "P3",
+      2.66,
+      0.51
+     ],
+     [
+      "mean:cutge",
+      "P4",
+      2.5,
+      0.86
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W06_g3": {
+   "between": {
+    "T": 50.08266907843963,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 3.2572696850676256e-06
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 1.3260257922181372e-09
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 1.5043424886373586e-15
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 1.7757146603226857e-22
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 0.05477902592830979
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.054779025928310306
+     }
+    ]
+   },
+   "within": {
+    "T": 3.260334679461551,
+    "p": 0.5882352941176471,
+    "permutations": 34,
+    "B": 10800,
+    "n_series_jobs": 34,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "topk-outcome:0",
+      "P2",
+      3.26,
+      0.54
+     ],
+     [
+      "topk-outcome:0",
+      "P5",
+      3.18,
+      0.55
+     ],
+     [
+      "mean:cutge",
+      "P2",
+      3.03,
+      0.8
+     ],
+     [
+      "mean:cut",
+      "P3",
+      3.02,
+      0.95
+     ],
+     [
+      "mean:cut",
+      "P2",
+      2.61,
+      0.39
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W06_g4": {
+   "between": {
+    "T": 67.88920542758449,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 3.9927608822781626e-08
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 0.0006476728561251388
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 7.081610871365891e-22
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 3.281653339234696e-30
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 0.40495023417989207
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.404950234179889
+     }
+    ]
+   },
+   "within": {
+    "T": 2.6513045528545156,
+    "p": 0.9523809523809523,
+    "permutations": 21,
+    "B": 10800,
+    "n_series_jobs": 26,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=0",
+      "P1",
+      2.65,
+      1.49
+     ],
+     [
+      "mean:cut",
+      "P4",
+      2.45,
+      1.13
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P3",
+      2.33,
+      1.19
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P2",
+      2.23,
+      1.15
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P4",
+      2.19,
+      0.73
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W06_g5": {
+   "between": {
+    "T": 60.28502971294647,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 4.6758602554908635e-14
+     },
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 0.06108089953357184
+     },
+     {
+      "name": "mean:cut",
+      "kind": "chi2",
+      "asymptotic_p": 4.9355994596253984e-17
+     },
+     {
+      "name": "mean:cut",
+      "kind": "jobmeans",
+      "asymptotic_p": 6.58482525418183e-27
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "chi2",
+      "asymptotic_p": 0.1281837582100567
+     },
+     {
+      "name": "mean:cutge",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.12818375821005648
+     }
+    ]
+   },
+   "within": {
+    "T": 3.1103379364646124,
+    "p": 0.6060606060606061,
+    "permutations": 33,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=2",
+      "P2",
+      3.11,
+      3.11
+     ],
+     [
+      "mean:cutge",
+      "P2",
+      3.09,
+      1.8
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P4",
+      2.45,
+      0.28
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P1",
+      2.34,
+      1.02
+     ],
+     [
+      "mean:cut",
+      "P5",
+      2.29,
+      0.51
+     ]
+    ]
+   },
+   "workload": "W06",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_bv0": {
+   "between": {
+    "T": 66.14275336891197,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 1.881772831378988e-29
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "chi2",
+      "asymptotic_p": 1.9937217099609326e-06
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "jobmeans",
+      "asymptotic_p": 1.993721709949366e-06
+     }
+    ]
+   },
+   "within": {
+    "T": 1.6029822265230194,
+    "p": 1.0,
+    "permutations": 20,
+    "B": 10800,
+    "n_series_jobs": 10,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:psecret",
+      "P5",
+      1.6,
+      0.6
+     ],
+     [
+      "topk-outcome:0",
+      "P5",
+      1.6,
+      0.6
+     ],
+     [
+      "mean:psecret",
+      "P1",
+      1.39,
+      0.75
+     ],
+     [
+      "topk-outcome:0",
+      "P1",
+      1.39,
+      0.75
+     ],
+     [
+      "mean:psecret",
+      "P2",
+      1.35,
+      0.61
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_bv1": {
+   "between": {
+    "T": 72.46471812518492,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 3.380436525204182e-32
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "chi2",
+      "asymptotic_p": 1.2725838622488241e-07
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "jobmeans",
+      "asymptotic_p": 1.2725838622616482e-07
+     }
+    ]
+   },
+   "within": {
+    "T": 1.9973316476369547,
+    "p": 0.8695652173913043,
+    "permutations": 23,
+    "B": 10800,
+    "n_series_jobs": 10,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:psecret",
+      "P4",
+      2.0,
+      2.0
+     ],
+     [
+      "topk-outcome:0",
+      "P4",
+      2.0,
+      2.0
+     ],
+     [
+      "mean:psecret",
+      "P5",
+      1.77,
+      1.62
+     ],
+     [
+      "topk-outcome:0",
+      "P5",
+      1.77,
+      1.62
+     ],
+     [
+      "mean:psecret",
+      "P2",
+      1.74,
+      1.5
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_bv2": {
+   "between": {
+    "T": Infinity,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "topk",
+      "kind": "chi2",
+      "asymptotic_p": 0.0
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "chi2",
+      "asymptotic_p": 0.0
+     },
+     {
+      "name": "mean:psecret",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.0
+     }
+    ]
+   },
+   "within": {
+    "T": 2.6879385277586603,
+    "p": 0.29850746268656714,
+    "permutations": 67,
+    "B": 10800,
+    "n_series_jobs": 10,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:psecret",
+      "P5",
+      2.69,
+      0.9
+     ],
+     [
+      "topk-outcome:0",
+      "P5",
+      2.69,
+      0.9
+     ],
+     [
+      "mean:psecret",
+      "P1",
+      2.67,
+      0.75
+     ],
+     [
+      "topk-outcome:0",
+      "P1",
+      2.67,
+      0.75
+     ],
+     [
+      "mean:psecret",
+      "P3",
+      1.93,
+      0.74
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_ghz0": {
+   "between": {
+    "T": 16.593181064955292,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 1.7849199550124568e-05
+     },
+     {
+      "name": "mean:par",
+      "kind": "chi2",
+      "asymptotic_p": 6.218319410471704e-08
+     },
+     {
+      "name": "mean:par",
+      "kind": "jobmeans",
+      "asymptotic_p": 6.218319410451224e-08
+     }
+    ]
+   },
+   "within": {
+    "T": 5.276512634932387,
+    "p": 0.01892147587511826,
+    "permutations": 1057,
+    "B": 10800,
+    "n_series_jobs": 26,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1, 2]=5",
+      "P2",
+      5.28,
+      0.53
+     ],
+     [
+      "mean:par",
+      "P4",
+      3.2,
+      1.17
+     ],
+     [
+      "cell:[0, 1, 2]=6",
+      "P3",
+      2.86,
+      0.94
+     ],
+     [
+      "cell:[0, 1, 2]=0",
+      "P2",
+      2.74,
+      0.7
+     ],
+     [
+      "mean:par",
+      "P2",
+      2.45,
+      0.1
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_ghz1": {
+   "between": {
+    "T": 51.58645062400162,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 3.9472001897358863e-23
+     },
+     {
+      "name": "mean:par",
+      "kind": "chi2",
+      "asymptotic_p": 0.034367746905728754
+     },
+     {
+      "name": "mean:par",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.03436774690613446
+     }
+    ]
+   },
+   "within": {
+    "T": 4.4261971830986475,
+    "p": 0.2,
+    "permutations": 100,
+    "B": 10800,
+    "n_series_jobs": 29,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1, 2]=5",
+      "P5",
+      4.43,
+      0.61
+     ],
+     [
+      "cell:[0, 1, 2]=6",
+      "P2",
+      3.23,
+      3.42
+     ],
+     [
+      "mean:par",
+      "P1",
+      2.68,
+      0.3
+     ],
+     [
+      "cell:[0, 1, 2]=7",
+      "P4",
+      2.59,
+      2.03
+     ],
+     [
+      "cell:[0, 1, 2]=7",
+      "P2",
+      2.35,
+      1.17
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W09_ghz2": {
+   "between": {
+    "T": 87.37726549615148,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1, 2]",
+      "kind": "chi2",
+      "asymptotic_p": 1.1285888394080551e-38
+     },
+     {
+      "name": "mean:par",
+      "kind": "chi2",
+      "asymptotic_p": 0.10940709484047591
+     },
+     {
+      "name": "mean:par",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.10940709483953381
+     }
+    ]
+   },
+   "within": {
+    "T": 3.966503656407584,
+    "p": 0.40816326530612246,
+    "permutations": 49,
+    "B": 10800,
+    "n_series_jobs": 31,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:par",
+      "P1",
+      3.97,
+      1.33
+     ],
+     [
+      "cell:[0, 1, 2]=3",
+      "P1",
+      3.35,
+      0.95
+     ],
+     [
+      "cell:[0, 1, 2]=6",
+      "P2",
+      2.94,
+      1.36
+     ],
+     [
+      "cell:[0, 1, 2]=5",
+      "P3",
+      2.75,
+      0.61
+     ],
+     [
+      "cell:[0, 1, 2]=5",
+      "P4",
+      2.68,
+      0.62
+     ]
+    ]
+   },
+   "workload": "W09",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s0": {
+   "between": {
+    "T": 396.72417264555065,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 5.068517874496844e-173
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 3.032562468761477e-09
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 3.4120364849140808e-12
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 6.249164311122488e-54
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 6.249164311143179e-54
+     }
+    ]
+   },
+   "within": {
+    "T": 2.831684522719472,
+    "p": 0.9090909090909091,
+    "permutations": 22,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=2",
+      "P2",
+      2.83,
+      1.78
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P5",
+      2.76,
+      0.54
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P2",
+      2.73,
+      0.74
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P4",
+      2.49,
+      0.4
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P4",
+      2.46,
+      2.42
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s1": {
+   "between": {
+    "T": 220.23601733389117,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 2.2527497778883377e-96
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 0.17407680468815034
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.10861541640250885
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 2.3129975605501616e-05
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 2.3129975605705778e-05
+     }
+    ]
+   },
+   "within": {
+    "T": 2.9623086109971895,
+    "p": 0.5263157894736842,
+    "permutations": 38,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=3",
+      "P1",
+      2.96,
+      0.18
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P2",
+      2.68,
+      0.09
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P2",
+      2.56,
+      0.05
+     ],
+     [
+      "mean:mag",
+      "P1",
+      2.54,
+      0.24
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P4",
+      2.41,
+      0.07
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s2": {
+   "between": {
+    "T": 391.80637976392796,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 6.928692604565001e-171
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 1.181185342501224e-16
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 1.9256911346969852e-18
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 6.526170890053819e-87
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 6.526170890061795e-87
+     }
+    ]
+   },
+   "within": {
+    "T": 3.1754950675922133,
+    "p": 0.37735849056603776,
+    "permutations": 53,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=3",
+      "P5",
+      3.18,
+      0.13
+     ],
+     [
+      "mean:mag",
+      "P1",
+      2.84,
+      1.51
+     ],
+     [
+      "mean:zz01",
+      "P3",
+      2.51,
+      1.45
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P3",
+      2.27,
+      0.34
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P1",
+      2.25,
+      0.41
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s3": {
+   "between": {
+    "T": 207.15520341225277,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 1.0805335611175852e-90
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 0.0014764916641952994
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.001001142240896437
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 9.136222946496389e-07
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 9.136222946483941e-07
+     }
+    ]
+   },
+   "within": {
+    "T": 3.0056756068246324,
+    "p": 0.7142857142857143,
+    "permutations": 28,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "mean:mag",
+      "P4",
+      3.01,
+      0.71
+     ],
+     [
+      "cell:[0, 1]=0",
+      "P1",
+      2.87,
+      0.6
+     ],
+     [
+      "mean:mag",
+      "P2",
+      2.75,
+      1.09
+     ],
+     [
+      "mean:zz01",
+      "P4",
+      2.57,
+      2.58
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P4",
+      2.54,
+      0.84
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s4": {
+   "between": {
+    "T": 191.70975574248877,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 2.3522871347915106e-05
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 3.697578739429175e-70
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 5.514561113389751e-84
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 0.5487831943341626
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.5487831943333437
+     }
+    ]
+   },
+   "within": {
+    "T": 2.780405524681281,
+    "p": 0.7692307692307693,
+    "permutations": 26,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=3",
+      "P5",
+      2.78,
+      0.95
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P3",
+      2.75,
+      0.9
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P5",
+      2.69,
+      0.75
+     ],
+     [
+      "cell:[0, 1]=3",
+      "P4",
+      2.61,
+      0.02
+     ],
+     [
+      "mean:mag",
+      "P2",
+      2.36,
+      0.23
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  },
+  "W12_s5": {
+   "between": {
+    "T": 85.41464748869717,
+    "p": 9.258401999814833e-05,
+    "permutations": 10800,
+    "B": 10800,
+    "components": [
+     {
+      "name": "marg:[0, 1]",
+      "kind": "chi2",
+      "asymptotic_p": 8.033224829825564e-38
+     },
+     {
+      "name": "mean:mag",
+      "kind": "chi2",
+      "asymptotic_p": 2.7188726397819085e-14
+     },
+     {
+      "name": "mean:mag",
+      "kind": "jobmeans",
+      "asymptotic_p": 2.18672999302877e-23
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "chi2",
+      "asymptotic_p": 0.03797852094828043
+     },
+     {
+      "name": "mean:zz01",
+      "kind": "jobmeans",
+      "asymptotic_p": 0.03797852094843487
+     }
+    ]
+   },
+   "within": {
+    "T": 3.233094906958983,
+    "p": 0.3448275862068966,
+    "permutations": 58,
+    "B": 10800,
+    "n_series_jobs": 30,
+    "largest_z [series, job, ac, runs]": [
+     [
+      "cell:[0, 1]=0",
+      "P3",
+      3.23,
+      0.16
+     ],
+     [
+      "cell:[0, 1]=2",
+      "P1",
+      2.91,
+      0.0
+     ],
+     [
+      "cell:[0, 1]=0",
+      "P1",
+      2.79,
+      0.25
+     ],
+     [
+      "mean:zz01",
+      "P2",
+      2.74,
+      1.06
+     ],
+     [
+      "cell:[0, 1]=1",
+      "P1",
+      2.48,
+      0.15
+     ]
+    ]
+   },
+   "workload": "W12",
+   "between_fail": true,
+   "within_fail": false
+  }
+ },
+ "order": {
+  "W04": {
+   "recorded": {
+    "completed": 5,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.43448246478317476
+    ]
+   },
+   "control_permuted": {
+    "completed": 20,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.16112515805281938
+    ]
+   },
+   "replications": [
+    {
+     "start_job": "P1",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W04_H0_X": 2448,
+      "W04_H0_Y": 3448,
+      "W04_H0_Z": 6848,
+      "W04_H1_X": 3248,
+      "W04_H1_Y": 2448,
+      "W04_H1_Z": 2448,
+      "W04_H2_X": 3248,
+      "W04_H2_Y": 3048,
+      "W04_H2_Z": 2848
+     },
+     "certified": 21,
+     "n_queries": 21,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P2",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W04_H0_X": 2450,
+      "W04_H0_Y": 3455,
+      "W04_H0_Z": 6872,
+      "W04_H1_X": 3254,
+      "W04_H1_Y": 2450,
+      "W04_H1_Z": 2450,
+      "W04_H2_X": 3254,
+      "W04_H2_Y": 3053,
+      "W04_H2_Z": 2852
+     },
+     "certified": 21,
+     "n_queries": 21,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P3",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W04_H0_X": 2464,
+      "W04_H0_Y": 3504,
+      "W04_H0_Z": 6832,
+      "W04_H1_X": 3296,
+      "W04_H1_Y": 2464,
+      "W04_H1_Z": 2464,
+      "W04_H2_X": 3088,
+      "W04_H2_Y": 3088,
+      "W04_H2_Z": 2880
+     },
+     "certified": 21,
+     "n_queries": 21,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P4",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W04_H0_X": 2448,
+      "W04_H0_Y": 3448,
+      "W04_H0_Z": 6848,
+      "W04_H1_X": 3248,
+      "W04_H1_Y": 2448,
+      "W04_H1_Z": 2448,
+      "W04_H2_X": 3248,
+      "W04_H2_Y": 3048,
+      "W04_H2_Z": 2848
+     },
+     "certified": 21,
+     "n_queries": 21,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P5",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W04_H0_X": 2464,
+      "W04_H0_Y": 3504,
+      "W04_H0_Z": 6832,
+      "W04_H1_X": 3296,
+      "W04_H1_Y": 2464,
+      "W04_H1_Z": 2464,
+      "W04_H2_X": 3088,
+      "W04_H2_Y": 3088,
+      "W04_H2_Z": 2880
+     },
+     "certified": 21,
+     "n_queries": 21,
+     "model_time_s": 12.0
+    }
+   ],
+   "max_shots_used_per_circuit": 6872,
+   "segments_disjoint": true,
+   "order_target_factor": 3.0,
+   "limit": 0.08,
+   "fires": false
+  },
+  "W06": {
+   "recorded": {
+    "completed": 5,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.43448246478317476
+    ]
+   },
+   "control_permuted": {
+    "completed": 20,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.16112515805281938
+    ]
+   },
+   "replications": [
+    {
+     "start_job": "P1",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W06_g0": 2048,
+      "W06_g1": 3490,
+      "W06_g2": 3284,
+      "W06_g3": 3490,
+      "W06_g4": 3078,
+      "W06_g5": 3078
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 10.0
+    },
+    {
+     "start_job": "P2",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W06_g0": 2048,
+      "W06_g1": 3784,
+      "W06_g2": 3567,
+      "W06_g3": 3350,
+      "W06_g4": 3133,
+      "W06_g5": 3133
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 10.0
+    },
+    {
+     "start_job": "P3",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W06_g0": 2048,
+      "W06_g1": 3403,
+      "W06_g2": 3403,
+      "W06_g3": 3403,
+      "W06_g4": 3132,
+      "W06_g5": 3132
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 10.0
+    },
+    {
+     "start_job": "P4",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W06_g0": 2048,
+      "W06_g1": 3443,
+      "W06_g2": 3443,
+      "W06_g3": 3443,
+      "W06_g4": 3164,
+      "W06_g5": 3164
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 10.0
+    },
+    {
+     "start_job": "P5",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W06_g0": 2048,
+      "W06_g1": 3688,
+      "W06_g2": 3278,
+      "W06_g3": 3278,
+      "W06_g4": 3073,
+      "W06_g5": 3278
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 10.0
+    }
+   ],
+   "max_shots_used_per_circuit": 3784,
+   "segments_disjoint": true,
+   "order_target_factor": 12.0,
+   "limit": 0.08,
+   "fires": false
+  },
+  "W09": {
+   "recorded": {
+    "completed": 5,
+    "exhausted": 0,
+    "misses": 3,
+    "miss_rate": 0.6,
+    "wilson95": [
+     0.2307242812760128,
+     0.882379225767352
+    ]
+   },
+   "control_permuted": {
+    "completed": 20,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.16112515805281938
+    ]
+   },
+   "replications": [
+    {
+     "start_job": "P1",
+     "miss": true,
+     "disjoint": [
+      [
+       "W09_bv2_psec",
+       "('mean', 'W09_bv2', 'psecret')"
+      ]
+     ],
+     "used": {
+      "W09_bv0": 2048,
+      "W09_bv1": 2048,
+      "W09_bv2": 2048,
+      "W09_ghz0": 2048,
+      "W09_ghz1": 2048,
+      "W09_ghz2": 2048
+     },
+     "certified": 15,
+     "n_queries": 15,
+     "model_time_s": 5.0
+    },
+    {
+     "start_job": "P2",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W09_bv0": 2048,
+      "W09_bv1": 2048,
+      "W09_bv2": 2048,
+      "W09_ghz0": 2048,
+      "W09_ghz1": 2048,
+      "W09_ghz2": 2048
+     },
+     "certified": 15,
+     "n_queries": 15,
+     "model_time_s": 5.0
+    },
+    {
+     "start_job": "P3",
+     "miss": true,
+     "disjoint": [
+      [
+       "W09_bv2_psec",
+       "('mean', 'W09_bv2', 'psecret')"
+      ],
+      [
+       "W09_bv2_topk",
+       "('dkw', 'W09_bv2', 'topk')"
+      ]
+     ],
+     "used": {
+      "W09_bv0": 2048,
+      "W09_bv1": 2048,
+      "W09_bv2": 2048,
+      "W09_ghz0": 2048,
+      "W09_ghz1": 2048,
+      "W09_ghz2": 2048
+     },
+     "certified": 15,
+     "n_queries": 15,
+     "model_time_s": 5.0
+    },
+    {
+     "start_job": "P4",
+     "miss": true,
+     "disjoint": [
+      [
+       "W09_bv2_psec",
+       "('mean', 'W09_bv2', 'psecret')"
+      ],
+      [
+       "W09_bv2_topk",
+       "('dkw', 'W09_bv2', 'topk')"
+      ]
+     ],
+     "used": {
+      "W09_bv0": 2048,
+      "W09_bv1": 2048,
+      "W09_bv2": 2048,
+      "W09_ghz0": 2048,
+      "W09_ghz1": 2048,
+      "W09_ghz2": 2048
+     },
+     "certified": 15,
+     "n_queries": 15,
+     "model_time_s": 5.0
+    },
+    {
+     "start_job": "P5",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W09_bv0": 2048,
+      "W09_bv1": 2048,
+      "W09_bv2": 2048,
+      "W09_ghz0": 2048,
+      "W09_ghz1": 2048,
+      "W09_ghz2": 2048
+     },
+     "certified": 15,
+     "n_queries": 15,
+     "model_time_s": 5.0
+    }
+   ],
+   "max_shots_used_per_circuit": 2048,
+   "segments_disjoint": true,
+   "order_target_factor": 12.0,
+   "limit": 0.08,
+   "fires": true
+  },
+  "W12": {
+   "recorded": {
+    "completed": 5,
+    "exhausted": 0,
+    "misses": 2,
+    "miss_rate": 0.4,
+    "wilson95": [
+     0.11762077423264783,
+     0.769275718723987
+    ]
+   },
+   "control_permuted": {
+    "completed": 20,
+    "exhausted": 0,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.16112515805281938
+    ]
+   },
+   "replications": [
+    {
+     "start_job": "P1",
+     "miss": true,
+     "disjoint": [
+      [
+       "W12_s0_marg",
+       "('cell', 'W12_s0', (0, 1), 0)"
+      ],
+      [
+       "W12_s0_marg",
+       "('cell', 'W12_s0', (0, 1), 2)"
+      ],
+      [
+       "W12_s2_marg",
+       "('cell', 'W12_s2', (0, 1), 0)"
+      ],
+      [
+       "W12_s2_marg",
+       "('cell', 'W12_s2', (0, 1), 2)"
+      ],
+      [
+       "W12_s2_zz",
+       "('mean', 'W12_s2', 'zz01')"
+      ]
+     ],
+     "used": {
+      "W12_s0": 4768,
+      "W12_s1": 5312,
+      "W12_s2": 4768,
+      "W12_s3": 4768,
+      "W12_s4": 2592,
+      "W12_s5": 4768
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P2",
+     "miss": true,
+     "disjoint": [
+      [
+       "W12_s0_marg",
+       "('cell', 'W12_s0', (0, 1), 0)"
+      ],
+      [
+       "W12_s0_marg",
+       "('cell', 'W12_s0', (0, 1), 2)"
+      ],
+      [
+       "W12_s3_marg",
+       "('cell', 'W12_s3', (0, 1), 2)"
+      ]
+     ],
+     "used": {
+      "W12_s0": 4771,
+      "W12_s1": 5160,
+      "W12_s2": 4771,
+      "W12_s3": 4771,
+      "W12_s4": 2048,
+      "W12_s5": 4771
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P3",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W12_s0": 4768,
+      "W12_s1": 5312,
+      "W12_s2": 4768,
+      "W12_s3": 4768,
+      "W12_s4": 2592,
+      "W12_s5": 4768
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P4",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W12_s0": 4768,
+      "W12_s1": 5312,
+      "W12_s2": 4768,
+      "W12_s3": 4768,
+      "W12_s4": 2592,
+      "W12_s5": 4768
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 12.0
+    },
+    {
+     "start_job": "P5",
+     "miss": false,
+     "disjoint": [],
+     "used": {
+      "W12_s0": 4768,
+      "W12_s1": 5312,
+      "W12_s2": 4768,
+      "W12_s3": 4768,
+      "W12_s4": 2592,
+      "W12_s5": 4768
+     },
+     "certified": 24,
+     "n_queries": 24,
+     "model_time_s": 12.0
+    }
+   ],
+   "max_shots_used_per_circuit": 5312,
+   "segments_disjoint": true,
+   "order_target_factor": 4.0,
+   "limit": 0.08,
+   "fires": true
+  }
+ },
+ "K3": {
+  "fires": true,
+  "circuit_fraction_rule": true,
+  "order_rule_workloads": [
+   "W09",
+   "W12"
+  ],
+  "thresholds": {
+   "circuit_fraction": 0.1,
+   "order_miss_rate": 0.08
+  }
+ },
+ "label": "A1 checks (prereg/M1.md \u00a76); ORDER is a reference-consistency check, never coverage"
+}

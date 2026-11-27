@@ -1,0 +1,34 @@
+rule: derisk/PREREG.md D2a; seed [20261122, 99]
+kept:
+- W01
+- W02
+- W04
+- W05
+- W06
+- W07
+- W08
+- W09
+- W11
+- W12
+dropped:
+- W03
+- W10
+held_out:
+- W04
+- W06
+- W09
+- W12
+training:
+- W01
+- W02
+- W05
+- W07
+- W08
+- W11
+family_order:
+- qaoa
+- heis
+- hsim
+- ghzbv
+- tfim
+- qpe

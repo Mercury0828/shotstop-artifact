@@ -1,0 +1,5 @@
+The data in workloads/, derived/, calib/, qpu/ and results/ are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Hamiltonian terms derived from HamLib follow HamLib's terms; please also cite: N. P. D. Sawaya et al., "HamLib: A
+library of Hamiltonians for benchmarking quantum algorithms and hardware", Quantum 8, 1559 (2024).

@@ -1,0 +1,1240 @@
+wid: W64
+family: qaoa
+alpha: 0.05
+notes: {}
+circuits:
+  W64_g0:
+    k: 8
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 4
+        - - 0
+          - 6
+        - - 0
+          - 7
+        - - 1
+          - 2
+        - - 1
+          - 4
+        - - 1
+          - 5
+        - - 2
+          - 3
+        - - 2
+          - 6
+        - - 3
+          - 5
+        - - 3
+          - 6
+        - - 4
+          - 7
+        - - 5
+          - 7
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 4
+        - - 0
+          - 6
+        - - 0
+          - 7
+        - - 1
+          - 2
+        - - 1
+          - 4
+        - - 1
+          - 5
+        - - 2
+          - 3
+        - - 2
+          - 6
+        - - 3
+          - 5
+        - - 3
+          - 6
+        - - 4
+          - 7
+        - - 5
+          - 7
+        c: 8.0
+    family: qaoa
+    n_measured: 8
+    n_logical: 8
+    transpiled_sha256: 46287e55e1e2be810be9af2f233459f84b1bb079155b1a8e91f455bafa445d65
+    physical_measured:
+    - 98
+    - 79
+    - 75
+    - 73
+    - 91
+    - 93
+    - 74
+    - 92
+    ops:
+      sx: 97
+      rz: 94
+      cz: 51
+      measure: 8
+    duration_s: 5.312e-06
+    sim_file: derived/sim/W64_g0.npy
+    sim_sha256: 368e310cf6e6f526c25a12283d7e5369334768bdb8850a53cfeb5700ac37ee11
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.09282915954839976
+    readout_p10_mean: 0.00244140625
+    readout_p01_mean: 0.0067138671875
+    construction: ideal+depol+readout
+    n: 8
+    graph_seed: 707
+    edges:
+    - - 0
+      - 4
+    - - 0
+      - 6
+    - - 0
+      - 7
+    - - 1
+      - 2
+    - - 1
+      - 4
+    - - 1
+      - 5
+    - - 2
+      - 3
+    - - 2
+      - 6
+    - - 3
+      - 5
+    - - 3
+      - 6
+    - - 4
+      - 7
+    - - 5
+      - 7
+    gamma: 0.4
+    beta: 0.35
+  W64_g1:
+    k: 10
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 2
+        - - 0
+          - 7
+        - - 0
+          - 8
+        - - 1
+          - 2
+        - - 1
+          - 6
+        - - 1
+          - 9
+        - - 2
+          - 7
+        - - 3
+          - 4
+        - - 3
+          - 5
+        - - 3
+          - 9
+        - - 4
+          - 6
+        - - 4
+          - 9
+        - - 5
+          - 6
+        - - 5
+          - 8
+        - - 7
+          - 8
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 2
+        - - 0
+          - 7
+        - - 0
+          - 8
+        - - 1
+          - 2
+        - - 1
+          - 6
+        - - 1
+          - 9
+        - - 2
+          - 7
+        - - 3
+          - 4
+        - - 3
+          - 5
+        - - 3
+          - 9
+        - - 4
+          - 6
+        - - 4
+          - 9
+        - - 5
+          - 6
+        - - 5
+          - 8
+        - - 7
+          - 8
+        c: 10.0
+    family: qaoa
+    n_measured: 10
+    n_logical: 10
+    transpiled_sha256: fe0cc3aa2820a364773ebc5bdc0f4a6d2a00981e5b1adf64cc682335df449972
+    physical_measured:
+    - 128
+    - 97
+    - 109
+    - 105
+    - 107
+    - 127
+    - 117
+    - 118
+    - 129
+    - 106
+    ops:
+      sx: 110
+      rz: 102
+      cz: 57
+      measure: 10
+    duration_s: 6.011999999999999e-06
+    sim_file: derived/sim/W64_g1.npy
+    sim_sha256: e647cb64bb790745c047664b51499dd8e41ab6faff148cb07fe18bcfccaa91d1
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.1043437064597933
+    readout_p10_mean: 0.00458984375
+    readout_p01_mean: 0.00966796875
+    construction: ideal+depol+readout
+    n: 10
+    graph_seed: 708
+    edges:
+    - - 0
+      - 2
+    - - 0
+      - 7
+    - - 0
+      - 8
+    - - 1
+      - 2
+    - - 1
+      - 6
+    - - 1
+      - 9
+    - - 2
+      - 7
+    - - 3
+      - 4
+    - - 3
+      - 5
+    - - 3
+      - 9
+    - - 4
+      - 6
+    - - 4
+      - 9
+    - - 5
+      - 6
+    - - 5
+      - 8
+    - - 7
+      - 8
+    gamma: 0.4
+    beta: 0.35
+  W64_g2:
+    k: 12
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 1
+        - - 0
+          - 3
+        - - 0
+          - 10
+        - - 1
+          - 4
+        - - 1
+          - 5
+        - - 2
+          - 4
+        - - 2
+          - 7
+        - - 2
+          - 11
+        - - 3
+          - 8
+        - - 3
+          - 10
+        - - 4
+          - 9
+        - - 5
+          - 7
+        - - 5
+          - 9
+        - - 6
+          - 8
+        - - 6
+          - 9
+        - - 6
+          - 11
+        - - 7
+          - 8
+        - - 10
+          - 11
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 1
+        - - 0
+          - 3
+        - - 0
+          - 10
+        - - 1
+          - 4
+        - - 1
+          - 5
+        - - 2
+          - 4
+        - - 2
+          - 7
+        - - 2
+          - 11
+        - - 3
+          - 8
+        - - 3
+          - 10
+        - - 4
+          - 9
+        - - 5
+          - 7
+        - - 5
+          - 9
+        - - 6
+          - 8
+        - - 6
+          - 9
+        - - 6
+          - 11
+        - - 7
+          - 8
+        - - 10
+          - 11
+        c: 12.0
+    family: qaoa
+    n_measured: 12
+    n_logical: 12
+    transpiled_sha256: 12560e855b53d3f682a680de236e2fa6a9d6d57d5ad6a993a61bd453df78b8d9
+    physical_measured:
+    - 132
+    - 108
+    - 106
+    - 109
+    - 126
+    - 137
+    - 118
+    - 127
+    - 131
+    - 128
+    - 130
+    - 129
+    ops:
+      sx: 200
+      rz: 137
+      cz: 105
+      measure: 12
+    duration_s: 6.675999999999998e-06
+    sim_file: derived/sim/W64_g2.npy
+    sim_sha256: ded7f6e3c69ab8c5e24332ad31a581624266d04a072b45d527be30eb87ac9222
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.1868778451326608
+    readout_p10_mean: 0.005045572916666667
+    readout_p01_mean: 0.0107421875
+    construction: ideal+depol+readout
+    n: 12
+    graph_seed: 709
+    edges:
+    - - 0
+      - 1
+    - - 0
+      - 3
+    - - 0
+      - 10
+    - - 1
+      - 4
+    - - 1
+      - 5
+    - - 2
+      - 4
+    - - 2
+      - 7
+    - - 2
+      - 11
+    - - 3
+      - 8
+    - - 3
+      - 10
+    - - 4
+      - 9
+    - - 5
+      - 7
+    - - 5
+      - 9
+    - - 6
+      - 8
+    - - 6
+      - 9
+    - - 6
+      - 11
+    - - 7
+      - 8
+    - - 10
+      - 11
+    gamma: 0.4
+    beta: 0.35
+  W64_g3:
+    k: 14
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 3
+        - - 0
+          - 4
+        - - 0
+          - 10
+        - - 1
+          - 7
+        - - 1
+          - 8
+        - - 1
+          - 10
+        - - 2
+          - 5
+        - - 2
+          - 7
+        - - 2
+          - 8
+        - - 3
+          - 8
+        - - 3
+          - 12
+        - - 4
+          - 11
+        - - 4
+          - 13
+        - - 5
+          - 7
+        - - 5
+          - 9
+        - - 6
+          - 9
+        - - 6
+          - 11
+        - - 6
+          - 13
+        - - 9
+          - 12
+        - - 10
+          - 12
+        - - 11
+          - 13
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 3
+        - - 0
+          - 4
+        - - 0
+          - 10
+        - - 1
+          - 7
+        - - 1
+          - 8
+        - - 1
+          - 10
+        - - 2
+          - 5
+        - - 2
+          - 7
+        - - 2
+          - 8
+        - - 3
+          - 8
+        - - 3
+          - 12
+        - - 4
+          - 11
+        - - 4
+          - 13
+        - - 5
+          - 7
+        - - 5
+          - 9
+        - - 6
+          - 9
+        - - 6
+          - 11
+        - - 6
+          - 13
+        - - 9
+          - 12
+        - - 10
+          - 12
+        - - 11
+          - 13
+        c: 13.0
+    family: qaoa
+    n_measured: 14
+    n_logical: 14
+    transpiled_sha256: 054bdbb2da7e27854f819e0ac62fc806d0c3dec2f7962a00ae19dae2ed04dcac
+    physical_measured:
+    - 75
+    - 72
+    - 74
+    - 95
+    - 69
+    - 91
+    - 90
+    - 93
+    - 94
+    - 92
+    - 73
+    - 78
+    - 79
+    - 89
+    ops:
+      sx: 191
+      rz: 169
+      cz: 99
+      measure: 14
+    duration_s: 7.771999999999996e-06
+    sim_file: derived/sim/W64_g3.npy
+    sim_sha256: 5f78aa39bf43a3d1f3e5973a93e2df1515c8f614154a147dfe457de5716d4c7f
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.21800231152160154
+    readout_p10_mean: 0.0025111607142857145
+    readout_p01_mean: 0.008510044642857142
+    construction: ideal+depol+readout
+    n: 14
+    graph_seed: 710
+    edges:
+    - - 0
+      - 3
+    - - 0
+      - 4
+    - - 0
+      - 10
+    - - 1
+      - 7
+    - - 1
+      - 8
+    - - 1
+      - 10
+    - - 2
+      - 5
+    - - 2
+      - 7
+    - - 2
+      - 8
+    - - 3
+      - 8
+    - - 3
+      - 12
+    - - 4
+      - 11
+    - - 4
+      - 13
+    - - 5
+      - 7
+    - - 5
+      - 9
+    - - 6
+      - 9
+    - - 6
+      - 11
+    - - 6
+      - 13
+    - - 9
+      - 12
+    - - 10
+      - 12
+    - - 11
+      - 13
+    gamma: 0.4
+    beta: 0.35
+  W64_g4:
+    k: 18
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 7
+        - - 0
+          - 9
+        - - 0
+          - 17
+        - - 1
+          - 2
+        - - 1
+          - 8
+        - - 1
+          - 14
+        - - 2
+          - 13
+        - - 2
+          - 16
+        - - 3
+          - 10
+        - - 3
+          - 11
+        - - 3
+          - 12
+        - - 4
+          - 6
+        - - 4
+          - 13
+        - - 4
+          - 14
+        - - 5
+          - 13
+        - - 5
+          - 16
+        - - 5
+          - 17
+        - - 6
+          - 9
+        - - 6
+          - 12
+        - - 7
+          - 15
+        - - 7
+          - 16
+        - - 8
+          - 10
+        - - 8
+          - 11
+        - - 9
+          - 14
+        - - 10
+          - 12
+        - - 11
+          - 15
+        - - 15
+          - 17
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 7
+        - - 0
+          - 9
+        - - 0
+          - 17
+        - - 1
+          - 2
+        - - 1
+          - 8
+        - - 1
+          - 14
+        - - 2
+          - 13
+        - - 2
+          - 16
+        - - 3
+          - 10
+        - - 3
+          - 11
+        - - 3
+          - 12
+        - - 4
+          - 6
+        - - 4
+          - 13
+        - - 4
+          - 14
+        - - 5
+          - 13
+        - - 5
+          - 16
+        - - 5
+          - 17
+        - - 6
+          - 9
+        - - 6
+          - 12
+        - - 7
+          - 15
+        - - 7
+          - 16
+        - - 8
+          - 10
+        - - 8
+          - 11
+        - - 9
+          - 14
+        - - 10
+          - 12
+        - - 11
+          - 15
+        - - 15
+          - 17
+        c: 17.0
+    family: qaoa
+    n_measured: 18
+    n_logical: 18
+    transpiled_sha256: a105bee3622827fb6d8c5f166f6a1bc712124424b26c040b756cf01d1f357fde
+    physical_measured:
+    - 132
+    - 117
+    - 107
+    - 137
+    - 126
+    - 128
+    - 149
+    - 118
+    - 125
+    - 130
+    - 147
+    - 127
+    - 148
+    - 108
+    - 129
+    - 138
+    - 109
+    - 131
+    ops:
+      sx: 260
+      rz: 204
+      cz: 138
+      measure: 18
+    duration_s: 7.243999999999998e-06
+    sim_file: derived/sim/W64_g4.npy
+    sim_sha256: fca12bed3ba57c2af8054f5ac9543d388b75a6267f8a3c1bc73ac9b20e620f67
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.23933023141419918
+    readout_p10_mean: 0.008734809027777778
+    readout_p01_mean: 0.014431423611111112
+    construction: ideal+depol+readout
+    n: 18
+    graph_seed: 711
+    edges:
+    - - 0
+      - 7
+    - - 0
+      - 9
+    - - 0
+      - 17
+    - - 1
+      - 2
+    - - 1
+      - 8
+    - - 1
+      - 14
+    - - 2
+      - 13
+    - - 2
+      - 16
+    - - 3
+      - 10
+    - - 3
+      - 11
+    - - 3
+      - 12
+    - - 4
+      - 6
+    - - 4
+      - 13
+    - - 4
+      - 14
+    - - 5
+      - 13
+    - - 5
+      - 16
+    - - 5
+      - 17
+    - - 6
+      - 9
+    - - 6
+      - 12
+    - - 7
+      - 15
+    - - 7
+      - 16
+    - - 8
+      - 10
+    - - 8
+      - 11
+    - - 9
+      - 14
+    - - 10
+      - 12
+    - - 11
+      - 15
+    - - 15
+      - 17
+    gamma: 0.4
+    beta: 0.35
+  W64_g5:
+    k: 20
+    scores:
+      cut:
+        kind: cut
+        edges:
+        - - 0
+          - 8
+        - - 0
+          - 11
+        - - 0
+          - 19
+        - - 1
+          - 7
+        - - 1
+          - 17
+        - - 1
+          - 19
+        - - 2
+          - 3
+        - - 2
+          - 6
+        - - 2
+          - 13
+        - - 3
+          - 6
+        - - 3
+          - 14
+        - - 4
+          - 5
+        - - 4
+          - 10
+        - - 4
+          - 18
+        - - 5
+          - 9
+        - - 5
+          - 14
+        - - 6
+          - 15
+        - - 7
+          - 12
+        - - 7
+          - 18
+        - - 8
+          - 9
+        - - 8
+          - 16
+        - - 9
+          - 16
+        - - 10
+          - 11
+        - - 10
+          - 12
+        - - 11
+          - 19
+        - - 12
+          - 15
+        - - 13
+          - 15
+        - - 13
+          - 17
+        - - 14
+          - 17
+        - - 16
+          - 18
+      cutge:
+        kind: cutge
+        edges:
+        - - 0
+          - 8
+        - - 0
+          - 11
+        - - 0
+          - 19
+        - - 1
+          - 7
+        - - 1
+          - 17
+        - - 1
+          - 19
+        - - 2
+          - 3
+        - - 2
+          - 6
+        - - 2
+          - 13
+        - - 3
+          - 6
+        - - 3
+          - 14
+        - - 4
+          - 5
+        - - 4
+          - 10
+        - - 4
+          - 18
+        - - 5
+          - 9
+        - - 5
+          - 14
+        - - 6
+          - 15
+        - - 7
+          - 12
+        - - 7
+          - 18
+        - - 8
+          - 9
+        - - 8
+          - 16
+        - - 9
+          - 16
+        - - 10
+          - 11
+        - - 10
+          - 12
+        - - 11
+          - 19
+        - - 12
+          - 15
+        - - 13
+          - 15
+        - - 13
+          - 17
+        - - 14
+          - 17
+        - - 16
+          - 18
+        c: 18.0
+    family: qaoa
+    n_measured: 20
+    n_logical: 20
+    transpiled_sha256: df617720d0612ac6b6332c00ab3f77c5fac8c8cb57cf26e4d00aae36f53c205c
+    physical_measured:
+    - 151
+    - 148
+    - 105
+    - 108
+    - 130
+    - 109
+    - 118
+    - 126
+    - 137
+    - 127
+    - 138
+    - 150
+    - 131
+    - 117
+    - 107
+    - 125
+    - 128
+    - 106
+    - 129
+    - 149
+    ops:
+      sx: 312
+      rz: 238
+      cz: 159
+      measure: 20
+    duration_s: 8.771999999999997e-06
+    sim_file: derived/sim/W64_g5.npy
+    sim_sha256: 89cffbd9367cfafb61bde87ca78e4a0d0af0d05e4b6c8049413ba6b6cb1c1ef1
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.2802988634115393
+    readout_p10_mean: 0.007080078125
+    readout_p01_mean: 0.012646484375
+    construction: ideal+depol+readout
+    n: 20
+    graph_seed: 712
+    edges:
+    - - 0
+      - 8
+    - - 0
+      - 11
+    - - 0
+      - 19
+    - - 1
+      - 7
+    - - 1
+      - 17
+    - - 1
+      - 19
+    - - 2
+      - 3
+    - - 2
+      - 6
+    - - 2
+      - 13
+    - - 3
+      - 6
+    - - 3
+      - 14
+    - - 4
+      - 5
+    - - 4
+      - 10
+    - - 4
+      - 18
+    - - 5
+      - 9
+    - - 5
+      - 14
+    - - 6
+      - 15
+    - - 7
+      - 12
+    - - 7
+      - 18
+    - - 8
+      - 9
+    - - 8
+      - 16
+    - - 9
+      - 16
+    - - 10
+      - 11
+    - - 10
+      - 12
+    - - 11
+      - 19
+    - - 12
+      - 15
+    - - 13
+      - 15
+    - - 13
+      - 17
+    - - 14
+      - 17
+    - - 16
+      - 18
+    gamma: 0.4
+    beta: 0.35
+queries:
+- qid: W64_g0_topk
+  qtype: TOPK
+  circuits:
+  - W64_g0
+  params:
+    k: 3
+  target:
+    gamma: 0.005
+- qid: W64_g0_cut
+  qtype: MEAN
+  circuits:
+  - W64_g0
+  params:
+    score_key: cut
+  target:
+    eps: 0.6000000000000001
+- qid: W64_g0_cutthr
+  qtype: THR
+  circuits:
+  - W64_g0
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.01
+    tau: 0.08280988603705997
+- qid: W64_g0_marg
+  qtype: MARG
+  circuits:
+  - W64_g0
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W64_g1_topk
+  qtype: TOPK
+  circuits:
+  - W64_g1
+  params:
+    k: 2
+  target:
+    gamma: 0.005
+- qid: W64_g1_cut
+  qtype: MEAN
+  circuits:
+  - W64_g1
+  params:
+    score_key: cut
+  target:
+    eps: 0.15
+- qid: W64_g1_cutthr
+  qtype: THR
+  circuits:
+  - W64_g1
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.02
+    tau: 0.06608043313768444
+- qid: W64_g1_marg
+  qtype: MARG
+  circuits:
+  - W64_g1
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.05
+- qid: W64_g2_topk
+  qtype: TOPK
+  circuits:
+  - W64_g2
+  params:
+    k: 3
+  target:
+    gamma: 0.005
+- qid: W64_g2_cut
+  qtype: MEAN
+  circuits:
+  - W64_g2
+  params:
+    score_key: cut
+  target:
+    eps: 0.36
+- qid: W64_g2_cutthr
+  qtype: THR
+  circuits:
+  - W64_g2
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.02
+    tau: -0.07371888849776673
+- qid: W64_g2_marg
+  qtype: MARG
+  circuits:
+  - W64_g2
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W64_g3_topk
+  qtype: TOPK
+  circuits:
+  - W64_g3
+  params:
+    k: 2
+  target:
+    gamma: 0.01
+- qid: W64_g3_cut
+  qtype: MEAN
+  circuits:
+  - W64_g3
+  params:
+    score_key: cut
+  target:
+    eps: 1.05
+- qid: W64_g3_cutthr
+  qtype: THR
+  circuits:
+  - W64_g3
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.01
+    tau: 0.02661532519082847
+- qid: W64_g3_marg
+  qtype: MARG
+  circuits:
+  - W64_g3
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.05
+- qid: W64_g4_topk
+  qtype: TOPK
+  circuits:
+  - W64_g4
+  params:
+    k: 2
+  target:
+    gamma: 0.01
+- qid: W64_g4_cut
+  qtype: MEAN
+  circuits:
+  - W64_g4
+  params:
+    score_key: cut
+  target:
+    eps: 1.35
+- qid: W64_g4_cutthr
+  qtype: THR
+  circuits:
+  - W64_g4
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.02
+    tau: 0.07116055632652676
+- qid: W64_g4_marg
+  qtype: MARG
+  circuits:
+  - W64_g4
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W64_g5_topk
+  qtype: TOPK
+  circuits:
+  - W64_g5
+  params:
+    k: 2
+  target:
+    gamma: 0.005
+- qid: W64_g5_cut
+  qtype: MEAN
+  circuits:
+  - W64_g5
+  params:
+    score_key: cut
+  target:
+    eps: 1.5
+- qid: W64_g5_cutthr
+  qtype: THR
+  circuits:
+  - W64_g5
+  params:
+    base: MEAN
+    score_key: cutge
+  target:
+    delta: 0.01
+    tau: 0.07281523334198292
+- qid: W64_g5_marg
+  qtype: MARG
+  circuits:
+  - W64_g5
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.01

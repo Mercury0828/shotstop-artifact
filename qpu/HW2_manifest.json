@@ -1,0 +1,6428 @@
+{
+ "jobs": {
+  "W09-SS-A6-1-r0-j0": {
+   "label": "W09-SS-A6-1-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-SS-A6-1-r0-j0-20261126T012230",
+   "m": 2048,
+   "pubs": [
+    "W09_bv0",
+    "W09_bv1",
+    "W09_bv2",
+    "W09_ghz0",
+    "W09_ghz1",
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ref",
+     "W09_bv2",
+     2
+    ],
+    [
+     "ref",
+     "W09_bv1",
+     1
+    ],
+    [
+     "ctrl",
+     "W09_bv0",
+     0
+    ],
+    [
+     "ctrl",
+     "W09_ghz2",
+     5
+    ],
+    [
+     "ref",
+     "W09_ghz1",
+     4
+    ],
+    [
+     "ref",
+     "W09_ghz0",
+     3
+    ],
+    [
+     "ref",
+     "W09_bv0",
+     0
+    ],
+    [
+     "ctrl",
+     "W09_ghz1",
+     4
+    ],
+    [
+     "ctrl",
+     "W09_ghz0",
+     3
+    ],
+    [
+     "ctrl",
+     "W09_bv2",
+     2
+    ],
+    [
+     "ref",
+     "W09_ghz2",
+     5
+    ],
+    [
+     "ctrl",
+     "W09_bv1",
+     1
+    ]
+   ],
+   "run": "W09-SS-A6-1",
+   "round": 0,
+   "estimate_s": 9.0,
+   "reservation_s": 13,
+   "window_key": "cz@2026-11-24 19 sx@2026-11-24 19",
+   "submitted_utc": "2026-11-26T01:22:31.312460+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261125T185442Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a",
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e",
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997",
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a",
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952",
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997",
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a",
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e"
+   ],
+   "job_id": "dc3ojlthdvas73bo8sqg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "38d9ac4bf436b173d168d6c8ac78e9439b45023282f19d6c468a83c988bddf39",
+   "raw_file": "qpu/raw/dc3ojlthdvas73bo8sqg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 9.0,
+   "usage_ru": 0.137287,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T01:22:31.215595Z",
+     "finished": "2026-11-26T07:14:31.885914Z",
+     "running": "2026-11-26T07:14:12.381797Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 9,
+     "value": 0.137287,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.137287,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 9
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 6513014272
+   }
+  },
+  "W09-SS-A6-1-r1-j0": {
+   "label": "W09-SS-A6-1-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-SS-A6-1-r1-j0-20261126T071442",
+   "m": 16400,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ref",
+     "W09_ghz2",
+     0
+    ],
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-SS-A6-1",
+   "round": 1,
+   "estimate_s": 11.0,
+   "reservation_s": 16,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:14:43.168211+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3tools2omc738e8lng",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "e0ef33a76a5386370c1a96c6a4ffa766de72f221cc2e80c14eb2b522a5607337",
+   "raw_file": "qpu/raw/dc3tools2omc738e8lng.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 11.0,
+   "usage_ru": 0.173295,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:14:43.025865Z",
+     "finished": "2026-11-26T07:14:57.644546Z",
+     "running": "2026-11-26T07:14:44.344583Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 11,
+     "value": 0.173295,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.173295,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 11
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 8693440768
+   }
+  },
+  "W04-SS-A6-1-r0-j0": {
+   "label": "W04-SS-A6-1-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-1-r0-j0-20261126T071656",
+   "m": 2048,
+   "pubs": [
+    "W04_H0_X",
+    "W04_H0_Y",
+    "W04_H0_Z",
+    "W04_H1_X",
+    "W04_H1_Y",
+    "W04_H1_Z",
+    "W04_H2_X",
+    "W04_H2_Y",
+    "W04_H2_Z"
+   ],
+   "order": [
+    [
+     "ref",
+     "W04_H0_X",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     5
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     8
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     1
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     3
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     2
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     8
+    ],
+    [
+     "ref",
+     "W04_H1_Y",
+     4
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     7
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     5
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     1
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     3
+    ],
+    [
+     "ctrl",
+     "W04_H0_X",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H1_Y",
+     4
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     7
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     2
+    ]
+   ],
+   "run": "W04-SS-A6-1",
+   "round": 0,
+   "estimate_s": 12.0,
+   "reservation_s": 17,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:16:58.028052+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "0c7d1c306feacfa6db6d37221c1c8851faac6e35cd153a6c6df2f25ae3ce5f2a",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "b9bac45b3afe9a592ae82d7de29a7b932e41dfaaaff08e5c85adf6d1e1afa2b4",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "0c7d1c306feacfa6db6d37221c1c8851faac6e35cd153a6c6df2f25ae3ce5f2a",
+    "b9bac45b3afe9a592ae82d7de29a7b932e41dfaaaff08e5c85adf6d1e1afa2b4",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7"
+   ],
+   "job_id": "dc3tpqanj2vs73dj0d8g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "5adaf65778a96e2093b7ac915813aea128f2c22e6c8a11101c10f7e1dbccb303",
+   "raw_file": "qpu/raw/dc3tpqanj2vs73dj0d8g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 12.0,
+   "usage_ru": 0.191118,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:16:57.900469Z",
+     "finished": "2026-11-26T07:17:15.460949Z",
+     "running": "2026-11-26T07:16:59.609747Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 12,
+     "value": 0.191118,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.191118,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 12
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 9730849024
+   }
+  },
+  "W04-SS-A6-1-r1-j0": {
+   "label": "W04-SS-A6-1-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-1-r1-j0-20261126T071727",
+   "m": 492,
+   "pubs": [
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z"
+   ],
+   "order": [
+    [
+     "ref",
+     "W04_H2_Z",
+     75
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     61
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     63
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     47
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     40
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     48
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     68
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     31
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     74
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     38
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     54
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     66
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     3
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     2
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     46
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     67
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     23
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     64
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     16
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     65
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     51
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     19
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     49
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     10
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     5
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     65
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     18
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     15
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     56
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     50
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     20
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     8
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     7
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     13
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     30
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     58
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     70
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     31
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     27
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     42
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     29
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     67
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     74
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     24
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     79
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     21
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     14
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     76
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     62
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     61
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     35
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     76
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     55
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     1
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     58
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     54
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     42
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     53
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     12
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     60
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     10
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     50
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     34
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     59
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     57
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     49
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     47
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     37
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     13
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     17
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     57
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     37
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     46
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     19
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     28
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     44
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     43
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     43
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     24
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     26
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     72
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     8
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     56
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     63
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     30
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     75
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     73
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     7
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     48
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     26
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     11
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     4
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     29
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     12
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     45
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     55
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     62
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     20
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     53
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     79
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     36
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     9
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     35
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     77
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     14
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     33
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     36
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     71
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     16
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     17
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     0
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     51
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     44
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     39
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     32
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     52
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     33
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     18
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     77
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     73
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     25
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     21
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     2
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     4
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     69
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     1
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     71
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     27
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     28
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     38
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     69
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     72
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     23
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     39
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     11
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     68
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     59
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     78
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     32
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     22
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     41
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     45
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     15
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     22
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     60
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     3
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     78
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     5
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     41
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     66
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     34
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     70
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     40
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     25
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     9
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     64
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     52
+    ]
+   ],
+   "run": "W04-SS-A6-1",
+   "round": 1,
+   "estimate_s": 23.0,
+   "reservation_s": 30,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:17:28.686035+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7"
+   ],
+   "job_id": "dc3tq25hdvas73boill0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "d5167bfea02d306cf01d7c302592c89cf2fce8c83fd5df077eaf8f914210c2e9",
+   "raw_file": "qpu/raw/dc3tq25hdvas73boill0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 23.0,
+   "usage_ru": 0.380008,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:17:28.587389Z",
+     "finished": "2026-11-26T07:18:05.709592Z",
+     "running": "2026-11-26T07:17:29.473608Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 23,
+     "value": 0.380008,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.380008,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 23
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 20779989760
+   }
+  },
+  "W04-SS-A6-1-r2-j0": {
+   "label": "W04-SS-A6-1-r2-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-1-r2-j0-20261126T071818",
+   "m": 34934,
+   "pubs": [
+    "W04_H0_Z"
+   ],
+   "order": [
+    [
+     "ref",
+     "W04_H0_Z",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     0
+    ]
+   ],
+   "run": "W04-SS-A6-1",
+   "round": 2,
+   "estimate_s": 21.0,
+   "reservation_s": 28,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:18:18.805066+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7"
+   ],
+   "job_id": "dc3tqels2omc738e8ns0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "bfe8a5b9f3cc0368f684fdac522ba41c4f7803b7fc3b6cb077a6f9045ee56d3d",
+   "raw_file": "qpu/raw/dc3tqels2omc738e8ns0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 21.0,
+   "usage_ru": 0.335803,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:18:18.708201Z",
+     "finished": "2026-11-26T07:18:43.896994Z",
+     "running": "2026-11-26T07:18:20.184435Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 21,
+     "value": 0.335803,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.335803,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 21
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 18443770112
+   }
+  },
+  "W12-SS-A6-1-r0-j0": {
+   "label": "W12-SS-A6-1-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-1-r0-j0-20261126T071906",
+   "m": 2048,
+   "pubs": [
+    "W12_s0",
+    "W12_s1",
+    "W12_s2",
+    "W12_s3",
+    "W12_s4",
+    "W12_s5"
+   ],
+   "order": [
+    [
+     "ref",
+     "W12_s0",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     5
+    ],
+    [
+     "ref",
+     "W12_s3",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s1",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s4",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     0
+    ],
+    [
+     "ref",
+     "W12_s2",
+     2
+    ],
+    [
+     "ref",
+     "W12_s4",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     2
+    ],
+    [
+     "ref",
+     "W12_s1",
+     1
+    ],
+    [
+     "ref",
+     "W12_s5",
+     5
+    ]
+   ],
+   "run": "W12-SS-A6-1",
+   "round": 0,
+   "estimate_s": 9.0,
+   "reservation_s": 13,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:19:07.405934+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276"
+   ],
+   "job_id": "dc3tqquq4uuc73a7lga0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "efb39b78eb9ea9b74808a3281513e53a58c72bb88345b5f02cba8175746ce62f",
+   "raw_file": "qpu/raw/dc3tqquq4uuc73a7lga0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 9.0,
+   "usage_ru": 0.138755,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:19:07.311237Z",
+     "finished": "2026-11-26T07:19:20.518983Z",
+     "running": "2026-11-26T07:19:08.662888Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 9,
+     "value": 0.138755,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.138755,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 9
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 6601106432
+   }
+  },
+  "W12-SS-A6-1-r1-j0": {
+   "label": "W12-SS-A6-1-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-1-r1-j0-20261126T071932",
+   "m": 4096,
+   "pubs": [
+    "W12_s1",
+    "W12_s4",
+    "W12_s0",
+    "W12_s0",
+    "W12_s2",
+    "W12_s2",
+    "W12_s3",
+    "W12_s3",
+    "W12_s5",
+    "W12_s5"
+   ],
+   "order": [
+    [
+     "ref",
+     "W12_s3",
+     7
+    ],
+    [
+     "ctrl",
+     "W12_s4",
+     1
+    ],
+    [
+     "ref",
+     "W12_s0",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     6
+    ],
+    [
+     "ref",
+     "W12_s1",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     8
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s1",
+     0
+    ],
+    [
+     "ref",
+     "W12_s5",
+     8
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     9
+    ],
+    [
+     "ref",
+     "W12_s2",
+     5
+    ],
+    [
+     "ref",
+     "W12_s4",
+     1
+    ],
+    [
+     "ref",
+     "W12_s2",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     2
+    ],
+    [
+     "ref",
+     "W12_s3",
+     6
+    ],
+    [
+     "ref",
+     "W12_s0",
+     2
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     5
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     7
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     3
+    ],
+    [
+     "ref",
+     "W12_s5",
+     9
+    ]
+   ],
+   "run": "W12-SS-A6-1",
+   "round": 1,
+   "estimate_s": 24.0,
+   "reservation_s": 31,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:19:33.223968+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276"
+   ],
+   "job_id": "dc3tr1ds2omc738e8osg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "deef875ef08ad8c0ee310bbc6b68951ca4e6eced9c82ed172b7134a5576301f3",
+   "raw_file": "qpu/raw/dc3tr1ds2omc738e8osg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 24.0,
+   "usage_ru": 0.395726,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:19:33.124599Z",
+     "finished": "2026-11-26T07:20:03.255053Z",
+     "running": "2026-11-26T07:19:34.42006Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 24,
+     "value": 0.395726,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.395726,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 24
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 22003049728
+   }
+  },
+  "W12-SS-A6-1-r2-j0": {
+   "label": "W12-SS-A6-1-r2-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-1-r2-j0-20261126T072016",
+   "m": 1610,
+   "pubs": [
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W12_s0",
+     28
+    ],
+    [
+     "ref",
+     "W12_s0",
+     28
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     15
+    ],
+    [
+     "ref",
+     "W12_s0",
+     29
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     13
+    ],
+    [
+     "ref",
+     "W12_s2",
+     5
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     2
+    ],
+    [
+     "ref",
+     "W12_s5",
+     8
+    ],
+    [
+     "ref",
+     "W12_s2",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     7
+    ],
+    [
+     "ref",
+     "W12_s5",
+     10
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     23
+    ],
+    [
+     "ref",
+     "W12_s3",
+     14
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     19
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     24
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     8
+    ],
+    [
+     "ref",
+     "W12_s5",
+     12
+    ],
+    [
+     "ref",
+     "W12_s3",
+     20
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     27
+    ],
+    [
+     "ref",
+     "W12_s5",
+     13
+    ],
+    [
+     "ref",
+     "W12_s3",
+     19
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     1
+    ],
+    [
+     "ref",
+     "W12_s2",
+     2
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     6
+    ],
+    [
+     "ref",
+     "W12_s0",
+     25
+    ],
+    [
+     "ref",
+     "W12_s0",
+     27
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     4
+    ],
+    [
+     "ref",
+     "W12_s5",
+     7
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     10
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     29
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     5
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     17
+    ],
+    [
+     "ref",
+     "W12_s2",
+     6
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     26
+    ],
+    [
+     "ref",
+     "W12_s0",
+     26
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     12
+    ],
+    [
+     "ref",
+     "W12_s2",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     0
+    ],
+    [
+     "ref",
+     "W12_s3",
+     21
+    ],
+    [
+     "ref",
+     "W12_s0",
+     22
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     9
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     21
+    ],
+    [
+     "ref",
+     "W12_s3",
+     16
+    ],
+    [
+     "ref",
+     "W12_s0",
+     24
+    ],
+    [
+     "ref",
+     "W12_s3",
+     17
+    ],
+    [
+     "ref",
+     "W12_s2",
+     3
+    ],
+    [
+     "ref",
+     "W12_s5",
+     9
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     18
+    ],
+    [
+     "ref",
+     "W12_s0",
+     23
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     25
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     16
+    ],
+    [
+     "ref",
+     "W12_s2",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     14
+    ],
+    [
+     "ref",
+     "W12_s3",
+     18
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     20
+    ],
+    [
+     "ref",
+     "W12_s3",
+     15
+    ],
+    [
+     "ref",
+     "W12_s5",
+     11
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     11
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     22
+    ]
+   ],
+   "run": "W12-SS-A6-1",
+   "round": 2,
+   "estimate_s": 28.0,
+   "reservation_s": 36,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:20:16.997728+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0"
+   ],
+   "job_id": "dc3trc6q4uuc73a7lh3g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "4a1651fa4fdf87f32b693d663969efbc54227108645e0563952c625f3b2c70da",
+   "raw_file": "qpu/raw/dc3trc6q4uuc73a7lh3g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 28.0,
+   "usage_ru": 0.462702,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:20:16.864181Z",
+     "finished": "2026-11-26T07:20:54.598974Z",
+     "running": "2026-11-26T07:20:19.019209Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 28,
+     "value": 0.462702,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.462702,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 28
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 25941546240
+   }
+  },
+  "W09-SS-A6-2-r0-j0": {
+   "label": "W09-SS-A6-2-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-SS-A6-2-r0-j0-20261126T072114",
+   "m": 2048,
+   "pubs": [
+    "W09_bv0",
+    "W09_bv1",
+    "W09_bv2",
+    "W09_ghz0",
+    "W09_ghz1",
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv2",
+     2
+    ],
+    [
+     "ctrl",
+     "W09_ghz2",
+     5
+    ],
+    [
+     "ctrl",
+     "W09_ghz0",
+     3
+    ],
+    [
+     "ctrl",
+     "W09_ghz1",
+     4
+    ],
+    [
+     "ctrl",
+     "W09_bv1",
+     1
+    ],
+    [
+     "ref",
+     "W09_bv2",
+     2
+    ],
+    [
+     "ref",
+     "W09_ghz1",
+     4
+    ],
+    [
+     "ref",
+     "W09_ghz2",
+     5
+    ],
+    [
+     "ctrl",
+     "W09_bv0",
+     0
+    ],
+    [
+     "ref",
+     "W09_bv1",
+     1
+    ],
+    [
+     "ref",
+     "W09_ghz0",
+     3
+    ],
+    [
+     "ref",
+     "W09_bv0",
+     0
+    ]
+   ],
+   "run": "W09-SS-A6-2",
+   "round": 0,
+   "estimate_s": 9.0,
+   "reservation_s": 13,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:21:14.895597+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a",
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997",
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e",
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a",
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952",
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e",
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a",
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952"
+   ],
+   "job_id": "dc3trqinj2vs73dj0fs0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "43fa8ee9b6542c1ce099657660ba880a1bbe9e532d7987996295a85872e2c22a",
+   "raw_file": "qpu/raw/dc3trqinj2vs73dj0fs0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 9.0,
+   "usage_ru": 0.137287,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:21:14.757236Z",
+     "finished": "2026-11-26T07:21:27.436985Z",
+     "running": "2026-11-26T07:21:16.139685Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 9,
+     "value": 0.137287,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.137287,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 9
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 6513014016
+   }
+  },
+  "W09-SS-A6-2-r1-j0": {
+   "label": "W09-SS-A6-2-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-SS-A6-2-r1-j0-20261126T072139",
+   "m": 8105,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ],
+    [
+     "ref",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-SS-A6-2",
+   "round": 1,
+   "estimate_s": 7.0,
+   "reservation_s": 11,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:21:39.985363+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95",
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3ts0qnj2vs73dj0g3g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "da1cb6859518b0934abc5e0bf1e0972807b4bfdf043df56a31567bd953419296",
+   "raw_file": "qpu/raw/dc3ts0qnj2vs73dj0g3g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 7.0,
+   "usage_ru": 0.100006,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:21:39.888981Z",
+     "finished": "2026-11-26T07:21:51.012298Z",
+     "running": "2026-11-26T07:21:41.760079Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 7,
+     "value": 0.100006,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.100006,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 7
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 4296228096
+   }
+  },
+  "W04-SS-A6-2-r0-j0": {
+   "label": "W04-SS-A6-2-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-2-r0-j0-20261126T072210",
+   "m": 2048,
+   "pubs": [
+    "W04_H0_X",
+    "W04_H0_Y",
+    "W04_H0_Z",
+    "W04_H1_X",
+    "W04_H1_Y",
+    "W04_H1_Z",
+    "W04_H2_X",
+    "W04_H2_Y",
+    "W04_H2_Z"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W04_H0_Z",
+     2
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     8
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     3
+    ],
+    [
+     "ctrl",
+     "W04_H0_X",
+     0
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     7
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     8
+    ],
+    [
+     "ctrl",
+     "W04_H1_Y",
+     4
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     1
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     7
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     1
+    ],
+    [
+     "ref",
+     "W04_H0_X",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     5
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     5
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     3
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     2
+    ],
+    [
+     "ref",
+     "W04_H1_Y",
+     4
+    ]
+   ],
+   "run": "W04-SS-A6-2",
+   "round": 0,
+   "estimate_s": 12.0,
+   "reservation_s": 17,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:22:11.516454+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "0c7d1c306feacfa6db6d37221c1c8851faac6e35cd153a6c6df2f25ae3ce5f2a",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "b9bac45b3afe9a592ae82d7de29a7b932e41dfaaaff08e5c85adf6d1e1afa2b4",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "0c7d1c306feacfa6db6d37221c1c8851faac6e35cd153a6c6df2f25ae3ce5f2a",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "b9bac45b3afe9a592ae82d7de29a7b932e41dfaaaff08e5c85adf6d1e1afa2b4"
+   ],
+   "job_id": "dc3ts8ts2omc738e8qd0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "e86864ffa834e604dafc8748c5da75c274b128bcb3e0e60964df3582b254db20",
+   "raw_file": "qpu/raw/dc3ts8ts2omc738e8qd0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 12.0,
+   "usage_ru": 0.191118,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:22:11.397852Z",
+     "finished": "2026-11-26T07:22:28.684982Z",
+     "running": "2026-11-26T07:22:13.056235Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 12,
+     "value": 0.191118,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.191118,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 12
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 9730849024
+   }
+  },
+  "W04-SS-A6-2-r1-j0": {
+   "label": "W04-SS-A6-2-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-2-r1-j0-20261126T072240",
+   "m": 482,
+   "pubs": [
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_Y",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H2_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_X",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H1_Z",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Y",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H0_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z",
+    "W04_H2_Z"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W04_H1_X",
+     24
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     61
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     36
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     7
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     23
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     27
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     73
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     10
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     5
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     0
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     71
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     47
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     81
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     33
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     38
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     55
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     18
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     30
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     70
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     1
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     20
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     41
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     78
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     58
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     48
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     69
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     29
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     8
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     63
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     52
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     45
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     52
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     79
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     60
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     11
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     46
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     54
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     66
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     42
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     34
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     25
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     82
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     28
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     17
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     57
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     12
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     56
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     82
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     4
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     70
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     69
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     7
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     13
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     0
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     23
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     33
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     56
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     32
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     80
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     65
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     48
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     26
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     41
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     31
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     62
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     59
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     51
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     12
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     59
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     36
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     75
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     39
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     66
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     37
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     21
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     54
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     38
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     14
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     65
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     19
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     18
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     79
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     75
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     63
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     81
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     68
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     64
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     2
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     15
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     77
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     77
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     61
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     3
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     30
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     13
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     24
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     53
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     49
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     2
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     5
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     62
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     9
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     31
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     29
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     27
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     67
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     39
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     8
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     45
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     53
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     22
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     60
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     16
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     19
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     50
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     68
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     32
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     76
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     35
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     64
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     74
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     49
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     74
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     43
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     16
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     10
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     15
+    ],
+    [
+     "ctrl",
+     "W04_H1_X",
+     22
+    ],
+    [
+     "ref",
+     "W04_H2_Y",
+     4
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     73
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     47
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     71
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     80
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     1
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     37
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     58
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     50
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     26
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     51
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     72
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     14
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     21
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     9
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     20
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     43
+    ],
+    [
+     "ctrl",
+     "W04_H2_Y",
+     3
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     67
+    ],
+    [
+     "ref",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     28
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     57
+    ],
+    [
+     "ctrl",
+     "W04_H1_Z",
+     34
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     44
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     44
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     35
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     42
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     11
+    ],
+    [
+     "ctrl",
+     "W04_H2_X",
+     6
+    ],
+    [
+     "ref",
+     "W04_H1_Z",
+     25
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     78
+    ],
+    [
+     "ctrl",
+     "W04_H2_Z",
+     72
+    ],
+    [
+     "ref",
+     "W04_H1_X",
+     17
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     46
+    ],
+    [
+     "ctrl",
+     "W04_H0_Y",
+     40
+    ],
+    [
+     "ref",
+     "W04_H2_Z",
+     76
+    ],
+    [
+     "ref",
+     "W04_H0_Y",
+     40
+    ],
+    [
+     "ref",
+     "W04_H0_Z",
+     55
+    ]
+   ],
+   "run": "W04-SS-A6-2",
+   "round": 1,
+   "estimate_s": 24.0,
+   "reservation_s": 31,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:22:41.422483+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "6e5100cedca12e72e4e427a556062abfe76abd197d6b262a8996bd21bba9b2a8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "019bc31a0459be6db3e6215c1c4316501791498372749bef00cdad7eaf2f61b5",
+    "a743710b38119d7e99045a1981de9417ea8d00af9ab99023ac3f82592a815b65",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "a950b9df49cba2d237d0cffb1ed878a1c6581d4317a888c7d4d47b0d45b1730e",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "32110ab1312d17be4c31aa922b848f68edf3e9bb3480b6441b6d0831b12ad939",
+    "17ce25360df9f73b9eb0aa7ef7f245f15d65791fa2d4742e1a8cac327680d8e8",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7"
+   ],
+   "job_id": "dc3tsgds2omc738e8qn0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "bf02a2b92d396bbcbd572c67d0e4216fef2a5989a43f117b55e6e7b83f8686bf",
+   "raw_file": "qpu/raw/dc3tsgds2omc738e8qn0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 24.0,
+   "usage_ru": 0.385893,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:22:41.336393Z",
+     "finished": "2026-11-26T07:23:19.190039Z",
+     "running": "2026-11-26T07:22:42.359164Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 24,
+     "value": 0.385893,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.385893,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 24
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 21121068544
+   }
+  },
+  "W04-SS-A6-2-r2-j0": {
+   "label": "W04-SS-A6-2-r2-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W04-SS-A6-2-r2-j0-20261126T072331",
+   "m": 35637,
+   "pubs": [
+    "W04_H0_Z"
+   ],
+   "order": [
+    [
+     "ref",
+     "W04_H0_Z",
+     0
+    ],
+    [
+     "ctrl",
+     "W04_H0_Z",
+     0
+    ]
+   ],
+   "run": "W04-SS-A6-2",
+   "round": 2,
+   "estimate_s": 21.0,
+   "reservation_s": 28,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:23:31.685210+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7",
+    "fbb75eecf50db4dba380bdc8d1728b64e01fbf8cbcea5a399ad419574b4a68c7"
+   ],
+   "job_id": "dc3tssts2omc738e8rag",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "b17e4b40e234b3614501052fa53504fd3a4379e254fcd81e92104d70222c0589",
+   "raw_file": "qpu/raw/dc3tssts2omc738e8rag.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 21.0,
+   "usage_ru": 0.34199,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:23:31.579703Z",
+     "finished": "2026-11-26T07:23:57.490414Z",
+     "running": "2026-11-26T07:23:33.675266Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 21,
+     "value": 0.34199,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.34199,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 21
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 18814931968
+   }
+  },
+  "W12-SS-A6-2-r0-j0": {
+   "label": "W12-SS-A6-2-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-2-r0-j0-20261126T072406",
+   "m": 2048,
+   "pubs": [
+    "W12_s0",
+    "W12_s1",
+    "W12_s2",
+    "W12_s3",
+    "W12_s4",
+    "W12_s5"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W12_s3",
+     3
+    ],
+    [
+     "ref",
+     "W12_s5",
+     5
+    ],
+    [
+     "ctrl",
+     "W12_s1",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     2
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     0
+    ],
+    [
+     "ref",
+     "W12_s0",
+     0
+    ],
+    [
+     "ref",
+     "W12_s4",
+     4
+    ],
+    [
+     "ref",
+     "W12_s3",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     5
+    ],
+    [
+     "ref",
+     "W12_s2",
+     2
+    ],
+    [
+     "ctrl",
+     "W12_s4",
+     4
+    ],
+    [
+     "ref",
+     "W12_s1",
+     1
+    ]
+   ],
+   "run": "W12-SS-A6-2",
+   "round": 0,
+   "estimate_s": 9.0,
+   "reservation_s": 13,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:24:08.127907+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e"
+   ],
+   "job_id": "dc3tt5uq4uuc73a7ljmg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "c2dfa9fe8d077b95010e6420f94636803ed0628c1451d7baaca3060afb4b4638",
+   "raw_file": "qpu/raw/dc3tt5uq4uuc73a7ljmg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 9.0,
+   "usage_ru": 0.138755,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:24:08.038353Z",
+     "finished": "2026-11-26T07:24:20.657466Z",
+     "running": "2026-11-26T07:24:09.394815Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 9,
+     "value": 0.138755,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.138755,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 9
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 6601107968
+   }
+  },
+  "W12-SS-A6-2-r1-j0": {
+   "label": "W12-SS-A6-2-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-2-r1-j0-20261126T072432",
+   "m": 4096,
+   "pubs": [
+    "W12_s1",
+    "W12_s4",
+    "W12_s0",
+    "W12_s0",
+    "W12_s2",
+    "W12_s2",
+    "W12_s3",
+    "W12_s3",
+    "W12_s5",
+    "W12_s5"
+   ],
+   "order": [
+    [
+     "ref",
+     "W12_s0",
+     3
+    ],
+    [
+     "ref",
+     "W12_s2",
+     5
+    ],
+    [
+     "ref",
+     "W12_s2",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     7
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     5
+    ],
+    [
+     "ref",
+     "W12_s3",
+     7
+    ],
+    [
+     "ref",
+     "W12_s3",
+     6
+    ],
+    [
+     "ref",
+     "W12_s5",
+     9
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     6
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     2
+    ],
+    [
+     "ref",
+     "W12_s1",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     4
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s1",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     8
+    ],
+    [
+     "ref",
+     "W12_s5",
+     8
+    ],
+    [
+     "ref",
+     "W12_s0",
+     2
+    ],
+    [
+     "ref",
+     "W12_s4",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s4",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     9
+    ]
+   ],
+   "run": "W12-SS-A6-2",
+   "round": 1,
+   "estimate_s": 24.0,
+   "reservation_s": 31,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:24:33.406548+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "fd4371d915e534e0548092ba2761c60a2660377165925b0815fa84020643338e",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "13803b9ce1ecefd085f8c22d01ce054809224d52dc10bd8ce571d8e43f3db7e3",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276"
+   ],
+   "job_id": "dc3ttcdhdvas73boiqe0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "0ceac415663e6d83921cde9fc60a33c8602277141df54dd3a873d75eb0870a54",
+   "raw_file": "qpu/raw/dc3ttcdhdvas73boiqe0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 24.0,
+   "usage_ru": 0.395726,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:24:33.299025Z",
+     "finished": "2026-11-26T07:25:03.963735Z",
+     "running": "2026-11-26T07:24:34.622845Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 24,
+     "value": 0.395726,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.395726,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 24
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 22003049472
+   }
+  },
+  "W12-SS-A6-2-r2-j0": {
+   "label": "W12-SS-A6-2-r2-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W12-SS-A6-2-r2-j0-20261126T072517",
+   "m": 1595,
+   "pubs": [
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s2",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s5",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s3",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0",
+    "W12_s0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W12_s2",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     14
+    ],
+    [
+     "ref",
+     "W12_s5",
+     13
+    ],
+    [
+     "ref",
+     "W12_s2",
+     4
+    ],
+    [
+     "ref",
+     "W12_s3",
+     20
+    ],
+    [
+     "ref",
+     "W12_s5",
+     11
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     15
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     25
+    ],
+    [
+     "ref",
+     "W12_s0",
+     25
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     16
+    ],
+    [
+     "ref",
+     "W12_s2",
+     0
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     0
+    ],
+    [
+     "ref",
+     "W12_s2",
+     2
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     4
+    ],
+    [
+     "ref",
+     "W12_s5",
+     8
+    ],
+    [
+     "ref",
+     "W12_s2",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     1
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     6
+    ],
+    [
+     "ref",
+     "W12_s3",
+     14
+    ],
+    [
+     "ref",
+     "W12_s2",
+     3
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     28
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     20
+    ],
+    [
+     "ref",
+     "W12_s3",
+     18
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     7
+    ],
+    [
+     "ref",
+     "W12_s0",
+     26
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     22
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     26
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     17
+    ],
+    [
+     "ref",
+     "W12_s3",
+     16
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     27
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     12
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     5
+    ],
+    [
+     "ref",
+     "W12_s0",
+     22
+    ],
+    [
+     "ref",
+     "W12_s0",
+     23
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     19
+    ],
+    [
+     "ctrl",
+     "W12_s2",
+     2
+    ],
+    [
+     "ref",
+     "W12_s5",
+     12
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     21
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     23
+    ],
+    [
+     "ref",
+     "W12_s5",
+     9
+    ],
+    [
+     "ref",
+     "W12_s3",
+     21
+    ],
+    [
+     "ref",
+     "W12_s3",
+     19
+    ],
+    [
+     "ref",
+     "W12_s5",
+     10
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     9
+    ],
+    [
+     "ref",
+     "W12_s2",
+     6
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     13
+    ],
+    [
+     "ref",
+     "W12_s3",
+     17
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     29
+    ],
+    [
+     "ref",
+     "W12_s2",
+     5
+    ],
+    [
+     "ref",
+     "W12_s0",
+     29
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     8
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     11
+    ],
+    [
+     "ref",
+     "W12_s0",
+     24
+    ],
+    [
+     "ref",
+     "W12_s0",
+     27
+    ],
+    [
+     "ctrl",
+     "W12_s5",
+     10
+    ],
+    [
+     "ref",
+     "W12_s5",
+     7
+    ],
+    [
+     "ref",
+     "W12_s3",
+     15
+    ],
+    [
+     "ref",
+     "W12_s0",
+     28
+    ],
+    [
+     "ctrl",
+     "W12_s0",
+     24
+    ],
+    [
+     "ctrl",
+     "W12_s3",
+     18
+    ]
+   ],
+   "run": "W12-SS-A6-2",
+   "round": 2,
+   "estimate_s": 28.0,
+   "reservation_s": 36,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:25:18.141058+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "2ec0bed85ce8e0be4e731d352e82485bbdf677f48681296c804b128424e7d193",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "57cd661b3dfd667c9761071e2e37c492e49a683c0322528bff93e1c862769276",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "3b259cb9cd0d055f5451a3387472cafee9c229f688ba5e1f19a79ead4a970ba0",
+    "0a27b8667c38af8b10a6e4a06c0b6b2a818c732d79963589ebaa809960643e46"
+   ],
+   "job_id": "dc3ttnds2omc738e8su0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "6d9a81446496d562657eea80ba30201209f4238d182deae4b5e74455b71fbd68",
+   "raw_file": "qpu/raw/dc3ttnds2omc738e8su0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 28.0,
+   "usage_ru": 0.458674,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:25:18.05125Z",
+     "finished": "2026-11-26T07:25:54.714123Z",
+     "running": "2026-11-26T07:25:19.531375Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 28,
+     "value": 0.458674,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.458674,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 28
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 25699851776
+   }
+  },
+  "W09-BINDEP-A6-1-r0-j0": {
+   "label": "W09-BINDEP-A6-1-r0-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r0-j0-20261126T072614",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 0,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:26:15.753055+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tu5uq4uuc73a7lli0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "7107b16fd695ff51939aa0aef92ea785486760eadb60aaf6c8d972865a1fd8d5",
+   "raw_file": "qpu/raw/dc3tu5uq4uuc73a7lli0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032873,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:26:15.665058Z",
+     "finished": "2026-11-26T07:26:22.204369Z",
+     "running": "2026-11-26T07:26:17.285816Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032873,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032873,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270329856
+   }
+  },
+  "W09-BINDEP-A6-1-r1-j0": {
+   "label": "W09-BINDEP-A6-1-r1-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r1-j0-20261126T072634",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 1,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:26:35.214137+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tuauq4uuc73a7llr0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "368979c65bba54d37ca421e1ac6f58bde81230b356037fb07e94053c04e58f50",
+   "raw_file": "qpu/raw/dc3tuauq4uuc73a7llr0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032873,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:26:35.118936Z",
+     "finished": "2026-11-26T07:26:41.900946Z",
+     "running": "2026-11-26T07:26:36.932336Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032873,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032873,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270330112
+   }
+  },
+  "W09-BINDEP-A6-1-r2-j0": {
+   "label": "W09-BINDEP-A6-1-r2-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r2-j0-20261126T072654",
+   "m": 447,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 2,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:26:54.544320+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tuflhdvas73boisj0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "3466dd48cfcc14f74c36aec678c65ed8806a7638f65de47c1a332dc5e538d0d3",
+   "raw_file": "qpu/raw/dc3tuflhdvas73boisj0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030332,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:26:54.452768Z",
+     "finished": "2026-11-26T07:27:00.72098Z",
+     "running": "2026-11-26T07:26:55.505159Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030332,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030332,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 117856512
+   }
+  },
+  "W09-BINDEP-A6-1-r3-j0": {
+   "label": "W09-BINDEP-A6-1-r3-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r3-j0-20261126T072712",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 3,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:27:13.320058+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tukeq4uuc73a7lmh0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "62d68bf7da7bea8b9edfaaa9c240128b2d2b80c0d9f99c9770891059c24b0ef9",
+   "raw_file": "qpu/raw/dc3tukeq4uuc73a7lmh0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032873,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:27:13.20888Z",
+     "finished": "2026-11-26T07:27:19.502396Z",
+     "running": "2026-11-26T07:27:14.657826Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032873,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032873,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270329856
+   }
+  },
+  "W09-BINDEP-A6-1-r4-j0": {
+   "label": "W09-BINDEP-A6-1-r4-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r4-j0-20261126T072731",
+   "m": 493,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 4,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:27:32.357447+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tup6q4uuc73a7lmu0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "d84d0f6f057042b3c8210cbceb9955cfb688bf785526afa2ca81e74476d8dc4a",
+   "raw_file": "qpu/raw/dc3tup6q4uuc73a7lmu0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030535,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:27:32.230097Z",
+     "finished": "2026-11-26T07:27:39.227972Z",
+     "running": "2026-11-26T07:27:33.644078Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030535,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030535,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 130012160
+   }
+  },
+  "W09-BINDEP-A6-1-r5-j0": {
+   "label": "W09-BINDEP-A6-1-r5-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r5-j0-20261126T072751",
+   "m": 64,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 5,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:27:52.287556+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T001428Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tuu6q4uuc73a7lna0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "8ea648974afe3c48d4d0477b9190cc77a0640b200f028320873cbee996c4ea55",
+   "raw_file": "qpu/raw/dc3tuu6q4uuc73a7lna0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028645,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:27:52.191054Z",
+     "finished": "2026-11-26T07:27:58.002326Z",
+     "running": "2026-11-26T07:27:53.135142Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028645,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028645,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16647936
+   }
+  },
+  "W09-BINDEP-A6-1-r6-j0": {
+   "label": "W09-BINDEP-A6-1-r6-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r6-j0-20261126T072809",
+   "m": 64,
+   "pubs": [
+    "W09_ghz0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 6,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:28:10.450272+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "49eeb8743d751ae9e30c837045d1f5efe32936037d06e6dc5be3d8cd1b67fd9a"
+   ],
+   "job_id": "dc3tv2ls2omc738e8vrg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "1b74eec806bc77c63e84ba992f5d7362336b7684dc0229667226e01b1c24e0ea",
+   "raw_file": "qpu/raw/dc3tv2ls2omc738e8vrg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028645,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:28:10.354775Z",
+     "finished": "2026-11-26T07:28:15.929948Z",
+     "running": "2026-11-26T07:28:11.188435Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028645,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028645,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16647936
+   }
+  },
+  "W09-BINDEP-A6-1-r7-j0": {
+   "label": "W09-BINDEP-A6-1-r7-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r7-j0-20261126T072828",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 7,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:28:28.910621+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tv75s2omc738e907g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "af0592c67a9f33cca08c039f5b55b6124f265c3dd99f01bc3504c1fae0feeaea",
+   "raw_file": "qpu/raw/dc3tv75s2omc738e907g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.03288,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:28:28.814812Z",
+     "finished": "2026-11-26T07:28:35.01391Z",
+     "running": "2026-11-26T07:28:29.947079Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.03288,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.03288,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270738944
+   }
+  },
+  "W09-BINDEP-A6-1-r8-j0": {
+   "label": "W09-BINDEP-A6-1-r8-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r8-j0-20261126T072847",
+   "m": 618,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 8,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:28:48.047450+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tvbqnj2vs73dj0mb0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "ebac2028fedc777c398eca0b417ea81e5ff4c4564ba12ffa88c1479ae5511078",
+   "raw_file": "qpu/raw/dc3tvbqnj2vs73dj0mb0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.031089,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:28:47.950432Z",
+     "finished": "2026-11-26T07:28:53.775943Z",
+     "running": "2026-11-26T07:28:49.005902Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.031089,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.031089,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 163290368
+   }
+  },
+  "W09-BINDEP-A6-1-r9-j0": {
+   "label": "W09-BINDEP-A6-1-r9-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r9-j0-20261126T072906",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 9,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:29:06.806586+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tvglhdvas73boiurg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "e117f9e2385b3d0f7029627e0e0c24ca0fd8f24950e857e071d0446bfb69f94f",
+   "raw_file": "qpu/raw/dc3tvglhdvas73boiurg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.03288,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:29:06.709481Z",
+     "finished": "2026-11-26T07:29:13.661948Z",
+     "running": "2026-11-26T07:29:08.372488Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.03288,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.03288,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270738944
+   }
+  },
+  "W09-BINDEP-A6-1-r10-j0": {
+   "label": "W09-BINDEP-A6-1-r10-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r10-j0-20261126T072926",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 10,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:29:27.302709+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tvluq4uuc73a7lol0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "25d5cd98cc0cce3b7f5c06d242ce612faf6a16eebb48b9c14b932d9b0acd7de9",
+   "raw_file": "qpu/raw/dc3tvluq4uuc73a7lol0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.03288,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:29:27.177439Z",
+     "finished": "2026-11-26T07:29:33.316139Z",
+     "running": "2026-11-26T07:29:28.882544Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.03288,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.03288,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270738944
+   }
+  },
+  "W09-BINDEP-A6-1-r11-j0": {
+   "label": "W09-BINDEP-A6-1-r11-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r11-j0-20261126T072945",
+   "m": 493,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 11,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:29:46.011739+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tvqeq4uuc73a7los0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "620c574369ed4847c98861394fee9d32eeebdcf12fa03673565eb6ad6d821fb3",
+   "raw_file": "qpu/raw/dc3tvqeq4uuc73a7los0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030538,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:29:45.918033Z",
+     "finished": "2026-11-26T07:29:52.127973Z",
+     "running": "2026-11-26T07:29:47.589805Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030538,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030538,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 130209024
+   }
+  },
+  "W09-BINDEP-A6-1-r12-j0": {
+   "label": "W09-BINDEP-A6-1-r12-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r12-j0-20261126T073004",
+   "m": 64,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 12,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:30:04.915674+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3tvv5hdvas73boivng",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "de7d7429904351749e1f8f1c53af7d05be341e10b63740998ab63f061d80a7ea",
+   "raw_file": "qpu/raw/dc3tvv5hdvas73boivng.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028646,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:30:04.808643Z",
+     "finished": "2026-11-26T07:30:10.518897Z",
+     "running": "2026-11-26T07:30:05.835192Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028646,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028646,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16673024
+   }
+  },
+  "W09-BINDEP-A6-1-r13-j0": {
+   "label": "W09-BINDEP-A6-1-r13-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r13-j0-20261126T073022",
+   "m": 64,
+   "pubs": [
+    "W09_ghz1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 13,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:30:23.423316+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012042Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "967a5ee66b8bb9ab19124ea000b9b7d80f8a4c9487ec6dc8ffb1e210a54fa997"
+   ],
+   "job_id": "dc3u03ts2omc738e91m0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "9e6b5076819460fd8eb07bb229df295289c4f4657b10037079c1b40c3e144556",
+   "raw_file": "qpu/raw/dc3u03ts2omc738e91m0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028646,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:30:23.303647Z",
+     "finished": "2026-11-26T07:31:25.693933Z",
+     "running": "2026-11-26T07:30:24.12406Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028646,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028646,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16673280
+   }
+  },
+  "W09-BINDEP-A6-1-r14-j0": {
+   "label": "W09-BINDEP-A6-1-r14-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r14-j0-20261126T073138",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 14,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:31:38.655983+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u0mls2omc738e92cg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "686f38f29b7e05ea2dc2953a931222846fc9cd971ad56f93a06c7ac0817399b4",
+   "raw_file": "qpu/raw/dc3u0mls2omc738e92cg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032887,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:31:38.547454Z",
+     "finished": "2026-11-26T07:31:55.953962Z",
+     "running": "2026-11-26T07:31:39.461241Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032887,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032887,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 271148288
+   }
+  },
+  "W09-BINDEP-A6-1-r15-j0": {
+   "label": "W09-BINDEP-A6-1-r15-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r15-j0-20261126T073208",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 15,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:32:08.656976+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u0u5hdvas73boj120",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "8d46c5cd172d746e33653fdbe05d7f8dbbbb963c33344712d9df2a21e3001624",
+   "raw_file": "qpu/raw/dc3u0u5hdvas73boj120.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032887,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:32:08.518113Z",
+     "finished": "2026-11-26T07:33:39.427943Z",
+     "running": "2026-11-26T07:33:23.985921Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032887,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032887,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 271148288
+   }
+  },
+  "W09-BINDEP-A6-1-r16-j0": {
+   "label": "W09-BINDEP-A6-1-r16-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r16-j0-20261126T073351",
+   "m": 496,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 16,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:33:52.050455+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u1nuq4uuc73a7ls40",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "0907dd2d4036b07ccea213e60a2949b91cba2c7ee76269255d8b843a627815ce",
+   "raw_file": "qpu/raw/dc3u1nuq4uuc73a7ls40.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030554,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:33:51.94221Z",
+     "finished": "2026-11-26T07:33:57.903048Z",
+     "running": "2026-11-26T07:33:53.37162Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030554,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030554,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 131200768
+   }
+  },
+  "W09-BINDEP-A6-1-r17-j0": {
+   "label": "W09-BINDEP-A6-1-r17-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r17-j0-20261126T073409",
+   "m": 1024,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 17,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:34:10.413862+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u1sinj2vs73dj0q80",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "ffddbca6da2627d7e5c982deef3ebcccade389f28268caf8d7ddd99a950f01d5",
+   "raw_file": "qpu/raw/dc3u1sinj2vs73dj0q80.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032887,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:34:10.314442Z",
+     "finished": "2026-11-26T07:34:16.497882Z",
+     "running": "2026-11-26T07:34:11.546592Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032887,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032887,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 271148288
+   }
+  },
+  "W09-BINDEP-A6-1-r18-j0": {
+   "label": "W09-BINDEP-A6-1-r18-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r18-j0-20261126T073428",
+   "m": 493,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 18,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:34:29.353630+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u21dhdvas73boj37g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "55c8adec983b61db2c2efab2bf10daeaaefb3ee83ace7490b2df022861c80b53",
+   "raw_file": "qpu/raw/dc3u21dhdvas73boj37g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030541,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:34:29.253757Z",
+     "finished": "2026-11-26T07:34:35.520796Z",
+     "running": "2026-11-26T07:34:30.542134Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030541,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030541,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 130405632
+   }
+  },
+  "W09-BINDEP-A6-1-r19-j0": {
+   "label": "W09-BINDEP-A6-1-r19-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r19-j0-20261126T073447",
+   "m": 64,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 19,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:34:47.981715+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u25uq4uuc73a7ltag",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "8cba5cb30f293a96a4ecf7fa45d74b44e1eb02aba3760834cd1546168955bd99",
+   "raw_file": "qpu/raw/dc3u25uq4uuc73a7ltag.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028646,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:34:47.885836Z",
+     "finished": "2026-11-26T07:34:54.021437Z",
+     "running": "2026-11-26T07:34:49.163911Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028646,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028646,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16698368
+   }
+  },
+  "W09-BINDEP-A6-1-r20-j0": {
+   "label": "W09-BINDEP-A6-1-r20-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r20-j0-20261126T073507",
+   "m": 64,
+   "pubs": [
+    "W09_ghz2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_ghz2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 20,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:35:07.560608+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "34ac1c7b38e01e292b3300e04fef1fbee06a60e43f09169e70f55de38f2aee95"
+   ],
+   "job_id": "dc3u2athdvas73boj40g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "d5ec8d6716e78e354ab4184211826fecc2452c22ec953fca2c90245725134537",
+   "raw_file": "qpu/raw/dc3u2athdvas73boj40g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.028646,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:35:07.433991Z",
+     "finished": "2026-11-26T07:35:13.354984Z",
+     "running": "2026-11-26T07:35:08.671845Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.028646,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.028646,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 16698368
+   }
+  },
+  "W09-BINDEP-A6-1-r21-j0": {
+   "label": "W09-BINDEP-A6-1-r21-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r21-j0-20261126T073525",
+   "m": 1024,
+   "pubs": [
+    "W09_bv0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 21,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:35:26.293763+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952"
+   ],
+   "job_id": "dc3u2fls2omc738e964g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "2973922b557c471d5007fc94b33c8e8f8b6c17b6055c1505895e46c8a5ffb8cd",
+   "raw_file": "qpu/raw/dc3u2fls2omc738e964g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032885,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:35:26.209568Z",
+     "finished": "2026-11-26T07:35:36.290964Z",
+     "running": "2026-11-26T07:35:27.514477Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032885,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032885,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 271049984
+   }
+  },
+  "W09-BINDEP-A6-1-r22-j0": {
+   "label": "W09-BINDEP-A6-1-r22-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r22-j0-20261126T073548",
+   "m": 1024,
+   "pubs": [
+    "W09_bv0"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv0",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 22,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:35:48.993767+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "c3df4ec7e8864dfe54646ad987ea09cbfb9048ff6429ec5574334a79159da952"
+   ],
+   "job_id": "dc3u2l5hdvas73boj4cg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "46493d2695c2e9de3f1fc4324b77c0cee6a8db8adf20f8769cfe351273baaff2",
+   "raw_file": "qpu/raw/dc3u2l5hdvas73boj4cg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032885,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:35:48.779821Z",
+     "finished": "2026-11-26T07:35:55.896594Z",
+     "running": "2026-11-26T07:35:50.610674Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032885,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032885,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 271050240
+   }
+  },
+  "W09-BINDEP-A6-1-r23-j0": {
+   "label": "W09-BINDEP-A6-1-r23-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r23-j0-20261126T073608",
+   "m": 1024,
+   "pubs": [
+    "W09_bv1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 23,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:36:08.698151+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e"
+   ],
+   "job_id": "dc3u2q5hdvas73boj4ig",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "1966580e3c9369116f9e00ba4257d201987e550b823b03b0bd5eda34a325b97f",
+   "raw_file": "qpu/raw/dc3u2q5hdvas73boj4ig.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032884,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:36:08.602427Z",
+     "finished": "2026-11-26T07:36:14.246987Z",
+     "running": "2026-11-26T07:36:09.728585Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032884,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032884,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270980352
+   }
+  },
+  "W09-BINDEP-A6-1-r24-j0": {
+   "label": "W09-BINDEP-A6-1-r24-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r24-j0-20261126T073626",
+   "m": 1024,
+   "pubs": [
+    "W09_bv1"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv1",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 24,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:36:27.085087+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "677fe4a72a0cd18551b2de67561a7f012de92f88001d8fa1e30765e8c7290d8e"
+   ],
+   "job_id": "dc3u2umq4uuc73a7lumg",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "9738cbaf4ce9da50317590dd787e1ee29d5dcaeb51cc9d1545fcede9b74a3e4f",
+   "raw_file": "qpu/raw/dc3u2umq4uuc73a7lumg.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032884,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:36:26.97591Z",
+     "finished": "2026-11-26T07:36:33.092964Z",
+     "running": "2026-11-26T07:36:28.524583Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032884,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032884,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 270980352
+   }
+  },
+  "W09-BINDEP-A6-1-r25-j0": {
+   "label": "W09-BINDEP-A6-1-r25-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r25-j0-20261126T073645",
+   "m": 1024,
+   "pubs": [
+    "W09_bv2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 25,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:36:45.752892+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a"
+   ],
+   "job_id": "dc3u33eq4uuc73a7lus0",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "cb52f8044d0892ab1bdb4e44f73b6aec06113c394c1cec3eb682619296f2764d",
+   "raw_file": "qpu/raw/dc3u33eq4uuc73a7lus0.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032909,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:36:45.646968Z",
+     "finished": "2026-11-26T07:36:51.998098Z",
+     "running": "2026-11-26T07:36:46.960309Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032909,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032909,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 272482304
+   }
+  },
+  "W09-BINDEP-A6-1-r26-j0": {
+   "label": "W09-BINDEP-A6-1-r26-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r26-j0-20261126T073703",
+   "m": 1024,
+   "pubs": [
+    "W09_bv2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 26,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:37:04.542973+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a"
+   ],
+   "job_id": "dc3u385hdvas73boj530",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "4a0c41ec66f858de1d0cb0f3a3ae69d73bcb2ad4b8aa88c8bf5c3420c2bc8f26",
+   "raw_file": "qpu/raw/dc3u385hdvas73boj530.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.032909,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:37:04.435671Z",
+     "finished": "2026-11-26T07:37:10.685023Z",
+     "running": "2026-11-26T07:37:05.784778Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.032909,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.032909,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 272482304
+   }
+  },
+  "W09-BINDEP-A6-1-r27-j0": {
+   "label": "W09-BINDEP-A6-1-r27-j0",
+   "status": "DONE",
+   "tag": "shotstop-HW2-W09-BINDEP-A6-1-r27-j0-20261126T073722",
+   "m": 493,
+   "pubs": [
+    "W09_bv2"
+   ],
+   "order": [
+    [
+     "ctrl",
+     "W09_bv2",
+     0
+    ]
+   ],
+   "run": "W09-BINDEP-A6-1",
+   "round": 27,
+   "estimate_s": 2.0,
+   "reservation_s": 5,
+   "window_key": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "submitted_utc": "2026-11-26T07:37:23.321634+00:00",
+   "calib_snapshot": "calib/props/ibm_cleveland_props_20261126T012453Z.json",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "canonical_hashes": [
+    "bf871252010a40c828aaff4b4f33d06e2c89ad1ad5e3effa8236a72e7811f20a"
+   ],
+   "job_id": "dc3u3cuq4uuc73a7lv9g",
+   "window_key_after": "cz@2026-11-25 22 sx@2026-11-25 21",
+   "raw_sha256": "4e87845a4421ae5f6ead14f8c5e467fe37e77c308680c833863f8706b8cfcc66",
+   "raw_file": "qpu/raw/dc3u3cuq4uuc73a7lv9g.npz",
+   "final_state": "DONE",
+   "error": null,
+   "usage_final": true,
+   "usage_s": 2.0,
+   "usage_ru": 0.030552,
+   "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+     "created": "2026-11-26T07:37:23.176626Z",
+     "finished": "2026-11-26T07:37:29.209751Z",
+     "running": "2026-11-26T07:37:24.546697Z"
+    },
+    "usage": {
+     "qpu_charge_time_seconds": 2,
+     "value": 0.030552,
+     "unit": "resource_units",
+     "status": "complete",
+     "details": [
+      {
+       "value": 0.030552,
+       "unit": "resource_units",
+       "metric": {
+        "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "circuits_execution_time_ns": 131047168
+   }
+  }
+ },
+ "runs": {
+  "W09-SS-A6-1": {
+   "started_utc": "2026-11-26T01:22:29.299097+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:15:09.200758+00:00"
+  },
+  "W04-SS-A6-1": {
+   "started_utc": "2026-11-26T07:16:55.861837+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:18:55.620133+00:00"
+  },
+  "W12-SS-A6-1": {
+   "started_utc": "2026-11-26T07:19:05.457453+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:21:06.318772+00:00"
+  },
+  "W09-SS-A6-2": {
+   "started_utc": "2026-11-26T07:21:13.081445+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:22:02.596553+00:00"
+  },
+  "W04-SS-A6-2": {
+   "started_utc": "2026-11-26T07:22:09.560723+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:23:58.873758+00:00"
+  },
+  "W12-SS-A6-2": {
+   "started_utc": "2026-11-26T07:24:06.266807+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:26:06.425552+00:00"
+  },
+  "W09-BINDEP-A6-1": {
+   "started_utc": "2026-11-26T07:26:14.265888+00:00",
+   "status": "DONE",
+   "inputs_sha256": "14b765a18030513ce4497fbeadc1e9e738c133e79d8c08b1e35a88e07f74ed5e",
+   "transpiled_manifest_sha256": "e010fe6490b7e939a2c01792cbcb8810048917b44b1d34adb483a19e8370f334",
+   "finished_utc": "2026-11-26T07:37:41.014166+00:00"
+  }
+ }
+}

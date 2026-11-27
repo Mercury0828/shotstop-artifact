@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+derived/pool/
+derived/m1src/
+derived/sens/
+workloads/downloads/*.zip
+workloads/downloads/*/
+qiskit-ibm.json
+*.token
+.env

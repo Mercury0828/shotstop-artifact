@@ -1,0 +1,2 @@
+# keep every file byte-identical (input hashes are computed over the raw bytes)
+* -text
