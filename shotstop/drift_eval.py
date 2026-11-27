@@ -4,6 +4,9 @@ environments; the HW-surrogate source is DIAGNOSTIC (built from the held-out HW1
     python shotstop/drift_eval.py hw   [reps]   ->  results/E_DRIFT_hw.json
     python shotstop/drift_eval.py syn  [reps]   ->  results/E_DRIFT_syn.json
     python shotstop/drift_eval.py synf [reps]   ->  results/E_DRIFT_synf.json  (CONF-A6 CA-e: W21-W38, source SYN-F)
+    python shotstop/drift_eval.py hwF  [reps]   ->  results/E_DRIFT_hw_frozen.json  (E-DRIFT-F: frozen SHOTSTOP-A6, growth cap
+    python shotstop/drift_eval.py synF [reps]   ->  results/E_DRIFT_syn_frozen.json of the A7 selection, same environments
+                                                                               and streams as hw / syn)
 
 Environment: five states per circuit on a common external clock (HW1 execution times, 24 h period); every round waits
 W_r ~ Exp(1 h) truncated at 6 h; modes abrupt / gradual / adapted. The target of an answer is the query evaluated on
@@ -292,8 +295,15 @@ def main(src, reps):
     U.MODE = "grid" if sel == "G" else "mix"
     U.LO_MULT = {"G": 2.0, "M1": 1.0, "M2": 2.0, "M4": 4.0}[sel]
     global CAP_MULT, SYN_TAG
+    if src in ("hwF", "synF"):  # E-DRIFT-F: the frozen controller (A7 cap); environments and streams of hw / syn
+        c = json.loads((ROOT / "derisk" / "results" / "M1_A7_dev.json").read_text())["chosen"]
+        CAP_MULT = math.inf if c == "inf" else float(c)
     if src == "hw":
         wids, pols = HELD, ["A-NOTERM-A6", "B-INDEP-A6", "SHOTSTOP", "A-NOTERM-R1"]
+    elif src == "hwF":
+        wids, pols = HELD, ["A-NOTERM-A6", "B-INDEP-A6"]
+    elif src == "synF":
+        wids, pols = T5.DEV, ["A-NOTERM-A6"]
     elif src == "synf":
         c = json.loads((ROOT / "derisk" / "results" / "M1_A7_dev.json").read_text())["chosen"]
         CAP_MULT = math.inf if c == "inf" else float(c)
@@ -301,20 +311,24 @@ def main(src, reps):
         wids, pols = FRESH, ["A-NOTERM-A6", "B-INDEP-A6"]
     else:
         wids, pols = T5.DEV, ["A-NOTERM-A6", "A-NOTERM-R1"]
-    out_p = ROOT / "results" / f"E_DRIFT_{src}.json"
-    vers_p = ROOT / "results" / f"E_DRIFT_{src}_versions.jsonl.gz"
+    stem = {"hwF": "hw_frozen", "synF": "syn_frozen"}.get(src, src)  # case-insensitive file systems: synF != synf
+    out_p = ROOT / "results" / f"E_DRIFT_{stem}.json"
+    vers_p = ROOT / "results" / f"E_DRIFT_{stem}_versions.jsonl.gz"
     assert not vers_p.exists(), f"{vers_p} exists; refusing to append to an earlier run"
     lab = {"hw": "HW surrogate, DIAGNOSTIC", "syn": "synthetic drift, development set",
-           "synf": "synthetic drift, sealed cohort W21-W38 (CONF-A6 CA-e)"}[src]
+           "synf": "synthetic drift, sealed cohort W21-W38 (CONF-A6 CA-e)",
+           "hwF": "HW surrogate, frozen controller (E-DRIFT-F)",
+           "synF": "synthetic drift, development set, frozen controller (E-DRIFT-F)"}[src]
+    env_src = {"hwF": "hw", "synF": "syn"}.get(src, SYN_TAG if src == "synf" else src)
     out = {"label": f"E-DRIFT ({lab}); "
                     "simulation, exact targets, dev usage model", "boundary": sel, "reps": reps, "cells": {}}
     t_start = time.time()
     for w in wids:
-        L = E.load(w, cand_dir="derived/m1src/POOL_reg") if src == "hw" else T5.load(w)
-        states = hw_states(L) if src == "hw" else syn_states(L, w)
+        L = E.load(w, cand_dir="derived/m1src/POOL_reg") if src in ("hw", "hwF") else T5.load(w)
+        states = hw_states(L) if src in ("hw", "hwF") else syn_states(L, w)
         for mode in MODES:
             for pol in pols:
-                rows = [run_policy(pol, L, w, SYN_TAG if src == "synf" else src, mode, i, states) for i in range(reps)]
+                rows = [run_policy(pol, L, w, env_src, mode, i, states) for i in range(reps)]
                 with gzip.open(vers_p, "at", encoding="utf-8") as fh:
                     for i, r in enumerate(rows):
                         fh.write(json.dumps({"cell": f"{w}|{mode}|{pol}", "rep": i, "v": r.pop("versions")}) + "\n")
@@ -338,4 +352,4 @@ def main(src, reps):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else (300 if sys.argv[1] == "hw" else 100))
+    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else (300 if sys.argv[1] in ("hw", "hwF") else 100))

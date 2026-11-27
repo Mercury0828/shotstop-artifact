@@ -31,18 +31,22 @@ def style(ax):
 
 
 def fig_drift():
+    # SHOTSTOP and B-Indep: the frozen controller (E-DRIFT-F, cap 4); predecessor rows: E-DRIFT (unchanged config)
     hw = json.loads((ROOT / "results" / "E_DRIFT_hw.json").read_text())["cells"]
     syn = json.loads((ROOT / "results" / "E_DRIFT_syn.json").read_text())["cells"]
+    hwf = json.loads((ROOT / "results" / "E_DRIFT_hw_frozen.json").read_text())["cells"]
+    synf = json.loads((ROOT / "results" / "E_DRIFT_syn_frozen.json").read_text())["cells"]
     fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.2), gridspec_kw={"width_ratios": [1.4, 1]})
     ax = axes[0]
     wids, modes = ["W04", "W06", "W09", "W12"], ["abrupt", "gradual", "adapted"]
     x = np.arange(len(wids) * len(modes))
     pols = [("A-NOTERM-A6", BLUE, "o", "SHOTSTOP"),
             ("B-INDEP-A6", BLUE, "s", "B-Indep (same sequences)"),
-            ("SHOTSTOP", ORANGE, "^", "predecessor (λ-weighted, intersected)"),
-            ("A-NOTERM-R1", ORANGE, "v", "predecessor sequences, no terminal stage")]
+            ("SHOTSTOP", ORANGE, "^", "predecessor (λ-weighted, intersected, final stage)"),
+            ("A-NOTERM-R1", ORANGE, "v", "predecessor sequences, no final stage")]
     for k, (p, col, mk, lab) in enumerate(pols):
-        y = [hw[f"{w}|{m}|{p}"]["miss_rate"] for w in wids for m in modes]
+        src = hwf if p in ("A-NOTERM-A6", "B-INDEP-A6") else hw
+        y = [src[f"{w}|{m}|{p}"]["miss_rate"] for w in wids for m in modes]
         ax.scatter(x + (k - 1.5) * 0.14, y, s=14, color=col, marker=mk, label=lab, edgecolors="#fcfcfb",
                    linewidths=0.4, zorder=3)
     ax.axhline(0.05, color=INK2, linewidth=0.6, linestyle=(0, (3, 2)))
@@ -55,7 +59,7 @@ def fig_drift():
     ax.legend(fontsize=7, frameon=False, loc="upper left", ncol=1)
     ax = axes[1]
     for j, m in enumerate(modes):
-        a6 = [c["miss_rate"] for k, c in syn.items() if f"|{m}|A-NOTERM-A6" in k]
+        a6 = [c["miss_rate"] for k, c in synf.items() if f"|{m}|A-NOTERM-A6" in k]
         r1 = [c["miss_rate"] for k, c in syn.items() if f"|{m}|A-NOTERM-R1" in k]
         jit = np.linspace(-0.12, 0.12, len(a6))
         ax.scatter(j - 0.18 + jit, a6, s=9, color=BLUE, marker="o", edgecolors="#fcfcfb", linewidths=0.4, zorder=3,

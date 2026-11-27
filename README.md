@@ -56,7 +56,8 @@ scratch, move its result file out of `results/` first.
 | Published and shared-batching baselines, W39–W56 (Table 2) | `python shotstop/m1_conf_a6x.py` | `results/CONF_A6bX.json` | several hours |
 | Rounds vs QPU time, cohort W57–W74 (rounds figure) | `python shotstop/m1_conf_r.py run`, then `summary` | `results/CONF_R*.json` | ~1.1 h |
 | Sensitivity to tolerance, error level and sharing | `python shotstop/m1_sens.py run`, then `summary` | `results/SENS*.json` | ~1 h |
-| Correctness under drift (drift figure) | `python shotstop/drift_eval.py hw`, `syn`, `synf` | `results/E_DRIFT_*.json` | ~3 h |
+| Correctness under drift, SHOTSTOP as presented and B-Indep (drift figure, blue) | `python shotstop/drift_eval.py hwF`, `synF` | `results/E_DRIFT_{hw,syn}_frozen.json` | ~4 h |
+| Correctness under drift, predecessor (drift figure, orange); fresh cohort | `python shotstop/drift_eval.py hw`, `syn`, `synf` | `results/E_DRIFT_{hw,syn,synf}.json` | ~3 h |
 | Replay on recorded hardware shots | `python shotstop/hw_ref.py` | `results/HW_REF.json` | minutes |
 | Drift between jobs on the device | `python derisk/diag_k3_w1.py` | `derisk/results/K3_w1_diag.json` | minutes |
 | Usage model fit | `python shotstop/costmodel.py` | `results/costmodel_hw0.json` | seconds |

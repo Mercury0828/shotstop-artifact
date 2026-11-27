@@ -103,11 +103,22 @@
    "max": 295.28,
    "n_workloads": 18
   },
+  "B-PA-b2": {
+   "median_paired": 19.30353133292509,
+   "ci95_workload_bootstrap": [
+    16.6860448404714,
+    84.14855942376951
+   ],
+   "median_ratio_of_medians": 19.324351908552764,
+   "min": 10.617117117117118,
+   "max": 145.52,
+   "n_workloads": 18
+  },
   "B-AEQUO": {
    "median_paired": 2.8837258200168208,
    "ci95_workload_bootstrap": [
-    2.50694578429481,
-    3.402655945419103
+    2.478110573306825,
+    3.443114543114543
    ],
    "median_ratio_of_medians": 2.8837258200168208,
    "min": 1.9803921568627452,
@@ -117,7 +128,7 @@
   "B-SHARE-A6": {
    "median_paired": 1.1616852674846405,
    "ci95_workload_bootstrap": [
-    1.1020334059549746,
+    1.1057098765432098,
     1.197560975609756
    ],
    "median_ratio_of_medians": 1.1566294317629917,
@@ -150,7 +161,7 @@
   "B-PEEK": {
    "median_paired": 0.7793103448275862,
    "ci95_workload_bootstrap": [
-    0.6588235294117647,
+    0.6565722585330429,
     1.0612244897959184
    ],
    "median_ratio_of_medians": 0.7793103448275862,
@@ -170,34 +181,15 @@
    "n_workloads": 18
   }
  },
- "CONF_R keys": [
-  "B-2STAGE-A5",
-  "B-FIX",
-  "B-GEO-1.5-p2048",
-  "B-GEO-1.5-p512",
-  "B-GEO-1.5-p8192",
-  "B-GEO-16-p2048",
-  "B-GEO-16-p512",
-  "B-GEO-16-p8192",
-  "B-GEO-2-p2048",
-  "B-GEO-2-p512",
-  "B-GEO-2-p8192",
-  "B-GEO-3-p2048",
-  "B-GEO-3-p512",
-  "B-GEO-3-p8192",
-  "B-GEO-4-p2048",
-  "B-GEO-4-p512",
-  "B-GEO-4-p8192",
-  "B-GEO-6-p2048",
-  "B-GEO-6-p512",
-  "B-GEO-6-p8192",
-  "B-GEO-8-p2048",
-  "B-GEO-8-p512",
-  "B-GEO-8-p8192",
-  "B-INDEP-A6",
-  "B-SHARE-A6",
-  "SHOTSTOP-A6",
-  "input_sha256",
-  "n_queries"
- ]
+ "CONF_A6b H-c'": {
+  "median": 1.7321428571428572,
+  "min": 1.5,
+  "max": 2.485501242750621
+ },
+ "CONF_R H-r": {
+  "H-r1": 2.125,
+  "H-r2": 1.3384820747520976,
+  "H-r3_dominated": 1,
+  "ss_rounds_median": 3.0
+ }
 }
