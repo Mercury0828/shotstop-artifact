@@ -1,4 +1,4 @@
-"""HW2 live adaptive runs (qpu/HW2_redesign_plan.md, option A, owner ruling #41).
+"""HW2 live adaptive runs (qpu/HW2_redesign_plan.md, option A,).
 
     python live/hw_live.py --wid W09 --policy SS-A6 --run 1                    local plan only (nothing submitted)
     python live/hw_live.py --wid W09 --policy SS-A6 --run 1 --mock DIR         offline mock cloud (resume tests)
@@ -50,7 +50,7 @@ TIER = "HW2"
 CAP_MAX = 500.0
 LIVE = ("W04", "W09", "W12")
 POLICIES = ("SS-A6", "BINDEP-A6")
-K_REF = {"SS-A6": 1, "BINDEP-A6": 0}  # option A: references only for SHOTSTOP-A6 (CODE-HW2 R1 finding 4)
+K_REF = {"SS-A6": 1, "BINDEP-A6": 0}  # option A: references only for SHOTSTOP-A6
 SMOOTH = 1e-3
 
 
@@ -61,12 +61,12 @@ class Paused(Exception):
 # ---------------------------------------------------------------- inputs
 
 def inputs_hash():
-    """sha256 binding the code and inputs of the live runs (CODE-HW2 R1 finding 9)."""
+    """sha256 binding the code and inputs of the live runs."""
     h = hashlib.sha256()
     files = sorted((ROOT / "shotstop").glob("*.py")) + [pathlib.Path(__file__)]
     files += [ROOT / "workloads" / "m1" / f"{w}.yaml" for w in LIVE]
     tman = json.loads((H.TRANSPILED / "MANIFEST.json").read_text())
-    files += [H.TRANSPILED / "MANIFEST.json"]  # CODE-HW2 R2: the manifest's contents are part of the inputs
+    files += [H.TRANSPILED / "MANIFEST.json"]  #: the manifest's contents are part of the inputs
     files += sorted(ROOT / "derived" / "pool" / "w1" / f"{c}.npy" for c, r in tman["circuits"].items()
                     if r["wid"] in LIVE)
     for f in files:
@@ -95,7 +95,7 @@ def live_source(w):
 
 def ctrl_counts(order, z, atoms):
     """Controller PUBs of a finished job: {cid: [count vectors]} in the controller's requested order (the recorded
-    original index of each controller PUB), never a reference PUB (CODE-HW2 R1 finding 5)."""
+    original index of each controller PUB), never a reference PUB."""
     got = []
     for i, (role, c, orig) in enumerate(order):
         if role == "ctrl":
@@ -148,7 +148,7 @@ class Live:
         return sum(H.counted(r) for r in self.man["jobs"].values() if r.get("job_id") or r.get("status") == "SUBMITTING")
 
     def reconcile_tier(self):
-        """Retrieve / finish every recorded job of the tier before any new submission (CODE-HW2 R1 finding 2)."""
+        """Retrieve / finish every recorded job of the tier before any new submission."""
         for rec in list(self.man["jobs"].values()):
             if rec.get("status") == "SUBMITTING":
                 self.recover(rec)
@@ -326,7 +326,7 @@ class Live:
 
 @contextlib.contextmanager
 def tier_lock(qpu_dir):
-    """Exclusive tier-wide lock (CODE-HW2 R1 finding 1): O_CREAT | O_EXCL; a stale lock is removed by hand only."""
+    """Exclusive tier-wide lock: O_CREAT | O_EXCL; a stale lock is removed by hand only."""
     f = qpu_dir / f"{TIER}.lock"
     try:
         fd = os.open(f, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
@@ -382,7 +382,7 @@ def main(argv=None):
     ih = inputs_hash()
     if real:
         if a.approved != TIER or a.cap is None or not math.isfinite(a.cap) or not (0 < a.cap <= CAP_MAX):
-            sys.exit(f"refusing: real submission needs --approved {TIER} --cap <= {CAP_MAX} (owner approval)")
+            sys.exit(f"refusing: real submission needs --approved {TIER} --cap <= {CAP_MAX} ()")
         est_file, sha_file = H.QPU / "HW2_estimate.md", H.QPU / "HW2_estimate.sha256"
         if not sha_file.exists():
             sys.exit("refusing: qpu/HW2_estimate.sha256 missing (the estimate is not final)")

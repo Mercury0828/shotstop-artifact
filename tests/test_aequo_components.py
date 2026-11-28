@@ -56,7 +56,7 @@ def main():
     print(f"PASS  bayes_stats == Functions.bayes_Mean / bayes_Var (max |diff| {worst:.1e})")
 
     rng = np.random.default_rng([20261122, 515])
-    cases = [([1, 1, 1, 1], [20.0, 1.0, 1.0, 1.0], 8)]  # review finding 3
+    cases = [([1, 1, 1, 1], [20.0, 1.0, 1.0, 1.0], 8)]
     for t in range(500):
         k = int(rng.integers(1, 7))
         A = rng.uniform(0.01, 5.0, size=k) * (10.0 ** rng.integers(-2, 3, size=k))

@@ -117,7 +117,7 @@ def s_recal(d):
     assert rc == 0 and "calibration window changed" in out and len(state(d)[1]) == 1, out
 
 
-def s_recal_reconcile(d):  # R4 finding 1
+def s_recal_reconcile(d):  #
     rc, out = run(d, *W1, "--max-jobs", "1", "--min-gap-h", "0")
     assert rc == 0, out
     (d / "props_next.json").write_text(json.dumps(recal_props()))
@@ -125,7 +125,7 @@ def s_recal_reconcile(d):  # R4 finding 1
     assert rc == 0 and "calibration window changed" in out and len(state(d)[1]) == 1, out
 
 
-def s_recal_usage_call(d):  # review finding 2: recalibration while the account-usage call is outstanding
+def s_recal_usage_call(d):  # recalibration while the account-usage call is outstanding
     rc, out = run(d, *W1, "--max-jobs", "1", "--min-gap-h", "0")
     assert rc == 0, out
     (d / "props_next.json").write_text(json.dumps(recal_props()))
@@ -133,7 +133,7 @@ def s_recal_usage_call(d):  # review finding 2: recalibration while the account-
     assert rc == 0 and "calibration window changed" in out and len(state(d)[1]) == 1, out
 
 
-def s_fetch_error(mode):  # R4 finding 2 (result fetch fails) and R5 finding 2 (status call fails too)
+def s_fetch_error(mode):  # (result fetch fails) and (status call fails too)
     def f(d):
         rc, out = run(d, *W1, "--max-jobs", "5", "--min-gap-h", "0", extra={"SHOTSTOP_MOCK_FETCH_ERROR": mode})
         man, cloud, _ = state(d)
@@ -144,7 +144,7 @@ def s_fetch_error(mode):  # R4 finding 2 (result fetch fails) and R5 finding 2 (
     return f
 
 
-def s_failed_pending_usage(d):  # review finding 3: a failed job whose usage is final only later gets one ledger row
+def s_failed_pending_usage(d):  # a failed job whose usage is final only later gets one ledger row
     rc, out = run(d, *W1, "--max-jobs", "5", "--min-gap-h", "0",
                   extra={"SHOTSTOP_MOCK_JOB_FAILS": "1", "SHOTSTOP_MOCK_USAGE_PENDING": "1"})
     man, cloud, led = state(d)
@@ -161,7 +161,7 @@ def s_failed_pending_usage(d):  # review finding 3: a failed job whose usage is 
     assert sum(1 for row in state(d)[2] if p1["job_id"] in row) == 1
 
 
-def s_gap_after_recovery(d):  # review finding 1: the intent time must not anchor the min gap after a recovery
+def s_gap_after_recovery(d):  # the intent time must not anchor the min gap after a recovery
     rc, out = run(d, *W1, "--max-jobs", "1", "--min-gap-h", "3", crash="accepted:P1")
     assert rc == 9, out
     mp = d / "qpu" / "HW1_manifest.json"
@@ -173,7 +173,7 @@ def s_gap_after_recovery(d):  # review finding 1: the intent time must not ancho
     assert rc == 0 and man["jobs"]["P1"].get("recovered_by_tag") and "not before" in out and len(cloud) == 1, out
 
 
-def s_clear_intent(d):  # review finding 4: min age, cleared reservation stays counted, late job adopted as orphan
+def s_clear_intent(d):  # min age, cleared reservation stays counted, late job adopted as orphan
     rc, out = run(d, *W1, "--max-jobs", "5", "--min-gap-h", "0", crash="intent:P2")
     assert rc == 9, out
     rc, out = run(d, *W1, "--max-jobs", "0", "--clear-intent", "P2")

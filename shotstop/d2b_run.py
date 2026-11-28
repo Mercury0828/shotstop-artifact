@@ -37,7 +37,7 @@ def h32(s):
 def rng_for(item, wid, source, sched, i):
     """Registered seed formula (derisk/PREREG.md): SeedSequence([20261122, hash32(item), hash32(workload),
     hash32(source), hash32(scheduler), i]) with integer replication index i. For D2b the 'scheduler' field encodes
-    policy/scenario/variant (scripts review R1 finding 3)."""
+    policy/scenario/variant (scripts review."""
     return np.random.default_rng(np.random.SeedSequence([SEED, h32(item), h32(wid), h32(source), h32(sched), int(i)]))
 
 
@@ -99,7 +99,7 @@ def run_cell(wid, scen_name, variant, fresh):
            "B-INDEP": {"time_med": med(ind_t), "shots_med": med(ind_s), "joint_cov": ind_cov / REPS},
            "B-FIX": {"time": bf_time, "shots": bf_shots, "jobs": len(bf_jobs)},
            "B-2STAGE": {"time_med": med(b2_t), "shots_med": med(b2_s)},
-           # registered statistic: per-workload MEDIAN OF PER-REPLICATION RATIOS (scripts review R1 finding 2)
+           # registered statistic: per-workload MEDIAN OF PER-REPLICATION RATIOS (scripts review
            "ratio_time": {"BFIX/SS": med([bf_time / x for x in ss_t]), "BINDEP/SS": med([a / b for a, b in zip(ind_t, ss_t)]),
                           "B2/SS": med([a / b for a, b in zip(b2_t, ss_t)])},
            "ratio_shots": {"BFIX/SS": med([bf_shots / x for x in ss_s]), "BINDEP/SS": med([a / b for a, b in zip(ind_s, ss_s)]),

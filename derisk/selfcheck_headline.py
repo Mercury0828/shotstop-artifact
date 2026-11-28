@@ -1,5 +1,5 @@
-"""Venue prompt #1, lens 4: recompute the paper's headline time ratios from the raw per-replication records,
-independently of the registered runners' summary code, and add 95% workload-bootstrap intervals (lens 3).
+"""recompute the paper's headline time ratios from the raw per-replication records,
+independently of the registered runners' summary code, and add 95% workload-bootstrap intervals.
 
     .venv/Scripts/python.exe -X utf8 derisk/selfcheck_headline.py
 Reads results/CONF_A6.json, CONF_A6b.json, CONF_A6bX.json, CONF_R.json. Writes results/SELFCHECK_headline.json.
@@ -60,7 +60,7 @@ def main():
     res["CONF_A6bX W39-W56"] = block(
         ax, lambda r, p: (r[p]["times"], r["SHOTSTOP-A6"]["times"]),
         ["B-PA", "B-PA-b2", "B-AEQUO", "B-SHARE-A6", "B-SHARE-C-A6", "B-STAB", "B-PEEK", "B-DEF"])
-    # H-c' (EXP R1 finding 9): per workload, mean certified count of SHOTSTOP / B-INDEP at beta = 0.5; median of 18
+    # H-c' (EXP: per workload, mean certified count of SHOTSTOP / B-INDEP at beta = 0.5; median of 18
     hc = [float(np.mean(r["curve"]["0.5"]["ss_cert"])) / float(np.mean(r["curve"]["0.5"]["in_cert"]))
           for r in a6b.values()]
     res["CONF_A6b H-c'"] = {"median": float(np.median(hc)), "min": float(min(hc)), "max": float(max(hc))}

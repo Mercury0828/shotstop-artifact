@@ -1,0 +1,100 @@
+\subsection{Drift experiment, hardware surrogate}
+Misses out of 300 runs per setting (simulation with exact targets). SHOTSTOP and \textsc{B-Indep} use the presented controller; the two predecessor columns use the predecessor's sequences with and without its final fixed-sample stage.
+
+\begin{center}\small
+\begin{tabular}{llcccc}
+\toprule
+workload & drift & SHOTSTOP & \textsc{B-Indep} & predecessor & predecessor, no final stage \\
+\midrule
+W04 & abrupt & 0 & 0 & 0 & 2 \\
+W04 & gradual & 0 & 0 & 0 & 1 \\
+W04 & adapted & 0 & 0 & 0 & 0 \\
+W06 & abrupt & 0 & 0 & 15 & 31 \\
+W06 & gradual & 0 & 0 & 1 & 3 \\
+W06 & adapted & 0 & 0 & 148 & 47 \\
+W09 & abrupt & 0 & 0 & 37 & 73 \\
+W09 & gradual & 0 & 0 & 10 & 61 \\
+W09 & adapted & 0 & 0 & 300 & 295 \\
+W12 & abrupt & 0 & 0 & 20 & 171 \\
+W12 & gradual & 0 & 0 & 8 & 190 \\
+W12 & adapted & 0 & 0 & 299 & 298 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Drift experiment, synthetic drift on the development workloads}
+Misses out of 100 runs per setting, for abrupt / gradual / adapted drift.
+
+\begin{center}\small
+\begin{tabular}{lcc}
+\toprule
+workload & SHOTSTOP & predecessor's sequences, no final stage \\
+\midrule
+W01 & 0 / 0 / 0 & 36 / 36 / 100 \\
+W02 & 0 / 0 / 0 & 30 / 13 / 100 \\
+W03 & 0 / 0 / 0 & 26 / 20 / 100 \\
+W05 & 0 / 0 / 0 & 48 / 30 / 99 \\
+W07 & 0 / 0 / 0 & 71 / 79 / 100 \\
+W08 & 0 / 0 / 0 & 65 / 85 / 100 \\
+W10 & 0 / 0 / 0 & 76 / 90 / 100 \\
+W11 & 0 / 0 / 0 & 56 / 50 / 100 \\
+W13 & 0 / 0 / 0 & 56 / 49 / 100 \\
+W14 & 0 / 0 / 0 & 7 / 3 / 57 \\
+W15 & 0 / 0 / 0 & 12 / 2 / 100 \\
+W16 & 0 / 0 / 0 & 51 / 50 / 100 \\
+W17 & 0 / 0 / 0 & 52 / 37 / 100 \\
+W18 & 0 / 0 / 0 & 66 / 84 / 100 \\
+W19 & 0 / 0 / 0 & 46 / 54 / 100 \\
+W20 & 0 / 0 / 0 & 67 / 75 / 100 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{QPU time per workload, cohort W21--W38}
+SHOTSTOP's median modelled QPU time and the per-workload median paired ratios of each baseline to SHOTSTOP (200 runs per workload, simulation).
+
+\begin{center}\small
+\begin{tabular}{lcccc}
+\toprule
+workload & SHOTSTOP (s) & \textsc{B-Fix} & \textsc{B-Indep} & \textsc{B-2stage} \\
+\midrule
+W21 & 27 & 5.85 & 4.07 & 1.78 \\
+W22 & 27 & 7.93 & 4.30 & 2.15 \\
+W23 & 39 & 2.82 & 2.82 & 1.23 \\
+W24 & 38 & 6.66 & 3.74 & 1.66 \\
+W25 & 23 & 11.13 & 4.91 & 2.65 \\
+W26 & 35 & 7.23 & 3.63 & 1.80 \\
+W27 & 95 & 11.74 & 2.67 & 3.00 \\
+W28 & 89 & 14.40 & 2.62 & 2.49 \\
+W29 & 89 & 12.76 & 2.49 & 3.57 \\
+W30 & 106 & 7.25 & 2.16 & 7.36 \\
+W31 & 74 & 13.34 & 2.47 & 13.62 \\
+W32 & 87 & 11.72 & 2.21 & 12.01 \\
+W33 & 47 & 19.83 & 2.64 & 14.17 \\
+W34 & 37 & 18.86 & 2.81 & 14.49 \\
+W35 & 30 & 24.83 & 2.90 & 17.77 \\
+W36 & 48 & 4.31 & 3.69 & 1.48 \\
+W37 & 58 & 3.57 & 3.24 & 1.33 \\
+W38 & 70 & 2.54 & 2.77 & 1.04 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Sensitivity}
+Median over 18 workloads (W21--W38) of the per-workload median paired QPU-time ratio to SHOTSTOP, with 95\% workload-bootstrap intervals (20 runs per workload and setting, simulation).
+
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+setting & SHOTSTOP (s) & \textsc{B-Fix} & \textsc{B-2stage} & \textsc{B-Indep} & \textsc{B-Share} \\
+\midrule
+base & 47.0 & 9.53 [6.25, 13.05] & 2.58 [1.72, 9.71] & 2.83 [2.62, 3.68] & 1.15 [1.09, 1.25] \\
+tolerances $\times$0.5 & 162.0 & 14.73 [9.54, 17.92] & 3.39 [2.13, 13.36] & 1.95 [1.75, 2.40] & 1.09 [1.06, 1.13] \\
+tolerances $\times$2 & 19.5 & 5.29 [4.19, 7.60] & 1.84 [1.61, 5.15] & 4.50 [3.58, 5.53] & 1.25 [1.09, 1.42] \\
+$\alpha=0.01$ & 54.0 & 10.53 [6.55, 13.07] & 2.90 [1.91, 9.87] & 2.76 [2.48, 3.45] & 1.14 [1.07, 1.18] \\
+$\alpha=0.10$ & 44.5 & 8.83 [6.02, 13.00] & 2.32 [1.65, 9.78] & 2.81 [2.59, 3.71] & 1.16 [1.08, 1.26] \\
+half of the queries & 37.2 & 5.73 [4.34, 9.98] & 2.01 [1.66, 4.09] & 2.37 [1.79, 2.53] & 1.22 [1.10, 1.30] \\
+a quarter of the queries & 20.0 & 2.93 [1.63, 7.92] & 1.73 [0.96, 2.71] & 1.73 [1.58, 2.20] & 1.18 [1.08, 1.43] \\
+\bottomrule
+\end{tabular}
+\end{center}

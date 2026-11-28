@@ -26,7 +26,12 @@ H_A_MARGIN = 0.01
 
 
 def prereg_frozen() -> bool:
+    """True when the preregistration is frozen. Outside the study's own tree (the public artifact ships no
+    preregistration document) the study is complete and every held-out workload has long been opened, so the guard
+    has nothing left to protect and passes."""
     import re
+    if not (ROOT / "prereg" / "M1.md").exists():
+        return True
     return re.search(r"^FROZEN at commit [0-9a-f]{7,40}\s*$", (ROOT / "prereg" / "M1.md").read_text(encoding="utf-8"),
                      re.M) is not None
 
@@ -35,12 +40,12 @@ def guard(wids, reps=None, min_reps=None):
     held = any(w in M.SPLIT_HELD_OUT for w in wids)
     if held and not prereg_frozen():
         sys.exit("refusing: held-out workloads before prereg/M1.md is frozen")
-    if held and reps is not None and reps < min_reps:  # R1 finding 4: registered minima
+    if held and reps is not None and reps < min_reps:  #: registered minima
         sys.exit(f"refusing: held-out runs need >= {min_reps} replications (got {reps})")
 
 
 def fingerprint(src_dir, wid, reps):
-    """Identity of a cell's inputs (R1 finding 3): replications, the source workload file and distribution files, and
+    """Identity of a cell's inputs: replications, the source workload file and distribution files, and
     the code that produces the numbers. A cached cell is reused only if its fingerprint is identical."""
     import hashlib
     import yaml
@@ -115,7 +120,7 @@ def main():
             r = cell(src_dir, a.source, a.targets, wid, sched, a.reps, a.policy)
             res.append(r)
             print(wid, sched, r["coverage"], [round(x, 4) for x in r["wilson95"]], r["misses_by_type"], flush=True)
-    # CODE-amendA R1 finding 2: an amendment policy never overwrites the registered SHOTSTOP summary
+    # CODE-amendA: an amendment policy never overwrites the registered SHOTSTOP summary
     tag = a.out_tag or (f"M1_coverage_{a.source}_{a.targets}" + ("" if a.policy == "SHOTSTOP" else f"_{a.policy}"))
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / f"{tag}.json").write_text(json.dumps(

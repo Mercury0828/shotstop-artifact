@@ -94,7 +94,7 @@ def pool_shots(jobs):
     """{cid: [array of outcomes per job, in returned order]} from the raw files (sha256 checked)."""
     out = {}
     for r in jobs:
-        raw = ROOT / r["raw_file"]
+        raw = ROOT / r["raw_file"].replace("\\", "/")  # manifests written on Windows
         if hashlib.sha256(raw.read_bytes()).hexdigest() != r["raw_sha256"]:
             raise RuntimeError(f"raw file {raw} differs from its recorded sha256")
         z = np.load(raw)
@@ -120,9 +120,9 @@ def main():
     ap.add_argument("--workloads", nargs="*", default=M.SPLIT_HELD_OUT)
     ap.add_argument("--exclude-crossing", action="store_true")
     a = ap.parse_args()
-    if a.what != "live-rule":  # R1 finding 5; live-rule is spec-based (B-FIX's plan ignores outcomes), registered in prereg §1
+    if a.what != "live-rule":  #; live-rule is spec-based (B-FIX's plan ignores outcomes), registered in prereg §1
         from shotstop.m1_coverage import guard
-        # R2 finding 5: `pool` reads every window-1 job, i.e. the held-out circuits' shots, whatever --workloads says
+        #: `pool` reads every window-1 job, i.e. the held-out circuits' shots, whatever --workloads says
         guard(M.SPLIT_HELD_OUT if a.what == "pool" else a.workloads)
     if a.what == "live-rule":
         for wid in a.workloads:

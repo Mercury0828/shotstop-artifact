@@ -82,7 +82,7 @@ def gap_aware_topk(kappa: float, delay: int = 0, pilot_cap=None):
         pilot_only = V["_I"].n_shots(cid) <= V["_pilot_n"].get(cid, 0.0)
         if delay and pilot_only:
             return 0  # A2: no terminal decision on pilot-only data
-        # A3 (CODE-amendA R1 finding 1): the cap vetoes the circuit's whole terminal batch, i.e. it is applied to the
+        # A3 (CODE-amendA: the cap vetoes the circuit's whole terminal batch, i.e. it is applied to the
         # circuit-level maximum the engine forms, not to one query's request
         if pilot_cap is not None and pilot_only and \
                 circuit_nT(cid, V, lvT, shared) > pilot_cap * V["_pilot_n"].get(cid, 0.0):

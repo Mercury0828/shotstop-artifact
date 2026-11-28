@@ -1,4 +1,4 @@
-"""M1a repair #3 tuning (ledger/L2_ctrl.md, registered 2026-11-23; grid amended before the full run): rho in
+"""M1a repair #3 tuning (registered 2026-11-23; grid amended before the full run): rho in
 {0.25, 0.5, 0.75} x lam_t in {1, 2} x pilot in {512, 1024},
 TRAINING workloads only, 20 replications, dev scenario (HW0 fit). Criterion: median over training of B-FIX/SS,
 tie-break B-2STAGE/SS. Output: derisk/results/M1a_r3_tune.json. Seeds tag "M1a-r3-tune"."""

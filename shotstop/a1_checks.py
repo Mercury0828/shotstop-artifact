@@ -242,7 +242,7 @@ def within_stat(prep, perms=None):
 
 def perm_test(stat_obs, draw, B):
     """Sequential Monte Carlo p-value (Besag & Clifford 1991) of stat_obs; draw() returns one permuted statistic."""
-    # R1 finding 1: a NaN statistic is an error (never a rejection); +inf ties count as exceedances
+    #: a NaN statistic is an error (never a rejection); +inf ties count as exceedances
     if math.isnan(stat_obs):
         raise ValueError("observed statistic is NaN")
     tol = 1e-9 * abs(stat_obs) if math.isfinite(stat_obs) else 0.0
@@ -412,7 +412,7 @@ def order_source(src_dir, wid, n_job):
 def run_checks(shots, labels, wids, src_dir, seed_tag, do_order=True):
     """shots: {cid: [outcome array per job]} for every circuit of the workloads wids."""
     if len(labels) < 2 or any(len(a) != len(labels) or min(len(x) for x in a) < 2 for a in shots.values()):
-        raise SystemExit("refusing: the A1 checks need >= 2 jobs with >= 2 shots each for every circuit (R1 finding 1)")
+        raise SystemExit("refusing: the A1 checks need >= 2 jobs with >= 2 shots each for every circuit")
     w_of = wid_of(wids)
     Ls = {w: E.load(w, cand_dir=src_dir) for w in wids}
     circs = sorted(c for c in shots if c in w_of)
@@ -530,7 +530,7 @@ def main():
             cleanup = [ROOT / "derived" / "pool" / "a1_hw0", S.SRC / "A1HW0_reg"]
             man = json.loads((ROOT / "qpu" / "HW0_manifest.json").read_text())
             labels = ["A2", "A3", "A4"]
-            arrs = [np.array([int(b, 2) for b in np.load(ROOT / man["jobs"][l]["raw_file"])["pub0"]],
+            arrs = [np.array([int(b, 2) for b in np.load(ROOT / man["jobs"][l]["raw_file"].replace("\\", "/"))["pub0"]],
                              dtype=np.uint32) for l in labels]
             doc = yaml.safe_load((ROOT / "workloads" / "m1" / "W01.yaml").read_text())
             shots = {"W01_H0_Z": arrs}

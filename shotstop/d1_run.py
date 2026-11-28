@@ -122,7 +122,7 @@ class AR1:
     def __init__(self, rho=0.3):
         # registered: lag-1 correlation 0.3 of the per-shot SCORE. For a thresholded Gaussian AR(1) with latent
         # correlation r, the binary score's lag-1 correlation is (2/pi) arcsin(r); so r = sin(pi * rho / 2).
-        # (Code-review R1 finding 3, 2026-11-23.)
+        # (Code-review, 2026-11-23.)
         self.rho, self.state = math.sin(math.pi * rho / 2), None
 
     def __call__(self, rng, b):

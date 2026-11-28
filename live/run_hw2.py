@@ -1,4 +1,4 @@
-"""Runs the approved HW2 plan (qpu/HW2_estimate.md, owner approval DESIGN_DECISIONS #42) in its order, one
+"""Runs the approved HW2 plan (qpu/HW2_estimate.md,) in its order, one
 `live/hw_live.py` invocation per run. Stops at the first run that does not finish (pause, refusal, early stop) and
 prints why; a re-invocation continues where it stopped (finished runs are skipped).
 

@@ -1,4 +1,4 @@
-"""B-PA screen (registered in ledger/L2_ctrl.md 2026-11-23 before running): training workloads, dev scenario,
+"""B-PA screen (2026-11-23 before running): training workloads, dev scenario,
 200 replications; B-PA from Pontiveros–Adorna's library (shotstop/bpa.py), beta = 1.1 (as published) and beta = 2;
 also B-PA's shots priced at the per-shot cost only (no job overhead: a lower bound on any packing of its shots).
 Statistic as in the M1a screens (per-workload median of per-replication ratios over SHOTSTOP r3, median over training).

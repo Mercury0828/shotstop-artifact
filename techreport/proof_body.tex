@@ -1,0 +1,395 @@
+\subsection{Precise hypotheses and target}
+
+Fix a probability space with a global filtration \((\mathcal F_t)\). At global acquisition step \(t\), the circuit identity \(C_t\), inclusion of that shot in its stream, and the centering used for that shot must be determined before its outcome is revealed. Controller randomness belongs in this history when revealed.
+
+For a functional \(\phi\) on circuit \(c\), write
+
+\[
+X_{\phi,i}=f_\phi(Z_{c,i})\in[0,1],
+\qquad
+\mu_{\phi,i}
+=\mathbb E[X_{\phi,i}\mid\mathcal F_{c,i^-}].
+\]
+
+All functionals of a circuit use the \textbf{same global filtration and shot identities}. Consequently,
+
+\[
+P_{c,i}(A)
+=\Pr(Z_{c,i}\in A\mid\mathcal F_{c,i^-})
+\]
+
+defines a common conditional probability distribution, and, for \(n\ge1\),
+
+\[
+\overline P_{c,n}=\frac1n\sum_{i=1}^n P_{c,i},
+\qquad
+\theta_{\phi,n}
+=\frac1n\sum_{i=1}^n\mu_{\phi,i}
+=\mathbb E_{\overline P_{c,n}}f_\phi.
+\]
+
+The historical conditional laws are defined using their respective pre-shot histories. They are not subsequently reconditioned on everything known at reporting time.
+
+Assume a finite registered family, \(0<\alpha<1\), positive atomic allocations, valid bounded score ranges, finite WSUM weights, nonnegative \(\delta,\gamma\), and \(1\le k\le|\mathcal S|\) for each registered TOPK support \(\mathcal S\). Constant scores can be handled exactly without normalization.
+
+No independence between shots, circuits, functionals, or queries is needed.
+
+\subsection{The one-step inequality}
+
+The relevant inequality is the empirical-Bernstein exponential inequality used in Howard, Ramdas, McAuliffe and Sekhon (2021), Theorem 4 and Appendix A.8, with the Fan--Grama--Liu (2015) exponential bound. It is also the mechanism underlying predictable plug-in empirical-Bernstein inference in Waudby-Smith and Ramdas (2024). Here is a direct derivation establishing the exact constants needed here.
+
+Let
+
+\[
+g(\lambda)=-\log(1-\lambda)-\lambda
+=\sum_{r=2}^{\infty}\frac{\lambda^r}{r}.
+\]
+
+For \(z\in[-1,1]\), \(s\in\{-1,1\}\), and \(0\le\lambda<1\),
+
+\[
+\begin{aligned}
+\log(1+s\lambda z)
+&\ge s\lambda z
+-\sum_{r=2}^{\infty}\frac{\lambda^r|z|^r}{r}\\
+&\ge s\lambda z-g(\lambda)z^2.
+\end{aligned}
+\]
+
+Therefore,
+
+\[
+e^{s\lambda z-g(\lambda)z^2}\le1+s\lambda z. \tag{1}
+\]
+
+Let \(X\in[0,1]\), let \(m\in[0,1]\) be measurable with respect to the pre-shot sigma-field \(\mathcal H\), and let \(\mu=\mathbb E[X\mid\mathcal H]\). Applying (1) with \(z=X-m\),
+
+\[
+\begin{aligned}
+&\mathbb E\!\left[
+e^{s\lambda(X-\mu)-g(\lambda)(X-m)^2}
+\mid\mathcal H\right]\\
+&\quad\le
+e^{s\lambda(m-\mu)}
+\left[1+s\lambda(\mu-m)\right]\\
+&\quad=e^{-d}(1+d)\le1,
+\qquad d=s\lambda(\mu-m),
+\end{aligned} \tag{2}
+\]
+
+using \(1+d\le e^d\).
+
+This proves the requested inequality for a conditional mean that may change at every shot. \textbf{The restriction \(\lambda\le0.5\) is unnecessary for validity; \(\lambda<1\) suffices.} At \(\lambda=0\), equality holds, although zero is unsuitable for the boundary formulas dividing by \(\lambda\).
+
+\subsection{Global supermartingales, including interleaved circuits}
+
+For one functional and a fixed positive \(\lambda<1\), define
+
+\[
+D_{\phi,n}=\sum_{i=1}^n(X_{\phi,i}-\mu_{\phi,i}),
+\qquad
+V_{\phi,n}=\sum_{i=1}^n(X_{\phi,i}-m_{\phi,i})^2.
+\]
+
+At global time \(t\), set
+
+\[
+L_{\phi,t}^{s,\lambda}
+=
+\exp\!\left\{
+s\lambda D_{\phi,N_c(t)}
+-g(\lambda)V_{\phi,N_c(t)}
+\right\}.
+\]
+
+At an acquisition from another circuit, this process stays unchanged. At an acquisition from circuit \(c\), its multiplicative increment satisfies (2). Thus it is a nonnegative supermartingale in the \textbf{global filtration}, starting at one.
+
+This construction avoids assuming that a circuit's local stream is independent of the intervening acquisitions from other circuits. Predictable circuit selection and arbitrary history-dependent conditional laws are allowed.
+
+After the run stops, extend the process constantly. Ville's inequality gives
+
+\[
+\Pr\!\left(\sup_t L_{\phi,t}^{s,\lambda}\ge 1/\delta\right)
+\le\delta. \tag{3}
+\]
+
+\subsection{Boundary G}
+
+For an atomic two-sided allocation \(a\), assign one-sided error
+
+\[
+\delta_k=\frac a2 w_k,
+\qquad
+w_k=\frac1{(k+1)(k+2)}.
+\]
+
+By (3),
+
+\[
+\Pr\!\left(
+\exists t:
+sD_{\phi,N_c(t)}
+\ge
+\frac{\log(2/(aw_k))+g(\lambda_k)V_{\phi,N_c(t)}}{\lambda_k}
+\right)
+\le\frac a2w_k.
+\]
+
+There are forty candidates, so the minimum is attained. Crossing their minimum entails crossing at least one candidate. Hence
+
+\[
+\Pr\!\left(\exists t:sD_{\phi,N_c(t)}\ge u_G(V_{\phi,N_c(t)})\right)
+\le\frac a2\sum_{k=0}^{39}w_k.
+\]
+
+The sum telescopes:
+
+\[
+\sum_{k=0}^{39}w_k=1-\frac1{41}=\frac{40}{41}<1.
+\]
+
+Thus G spends at most \(a/2\) per side. The finite truncation is conservative and requires no weight renormalization.
+
+The data-dependent minimization over candidates is already paid for by this union bound.
+
+\subsection{Boundary M and interval inversion}
+
+For fixed positive grid values \(\lambda_1,\ldots,\lambda_K<1\), define
+
+\[
+L_{\phi,t}^{s,\mathrm{mix}}
+=\frac1K\sum_{k=1}^K L_{\phi,t}^{s,\lambda_k}.
+\]
+
+A fixed convex combination of nonnegative supermartingales is a nonnegative supermartingale starting at one.
+
+For fixed \(v\ge0\), let
+
+\[
+H_v(u)=
+\log\left[
+\frac1K\sum_{k=1}^K
+e^{\lambda_k u-g(\lambda_k)v}
+\right].
+\]
+
+It is continuous and strictly increasing, since its derivative is a positive weighted average of the \(\lambda_k\). Moreover,
+
+\[
+H_v(0)\le0<\log(2/a),
+\qquad
+H_v(u)\longrightarrow\infty.
+\]
+
+There is therefore a unique positive solution
+
+\[
+H_v(u_M(v))=\log(2/a).
+\]
+
+Consequently,
+
+\[
+sD_{\phi,N_c(t)}\ge u_M(V_{\phi,N_c(t)})
+\iff
+L_{\phi,t}^{s,\mathrm{mix}}\ge2/a.
+\]
+
+Ville's inequality bounds this crossing probability by \(a/2\) per side.
+
+For either construction, write \(S_n=\sum_iX_{\phi,i}\). The two closed inequalities
+
+\[
+S_n-n\theta\le u(V_n),
+\qquad
+n\theta-S_n\le u(V_n)
+\]
+
+invert exactly to
+
+\[
+\theta\in
+\left[
+\frac{S_n-u(V_n)}n,\,
+\frac{S_n+u(V_n)}n
+\right].
+\]
+
+Intersecting with \([0,1]\) preserves coverage because the target lies there. Using closed endpoints is conservative relative to rejecting at equality.
+
+The inverted quantity is the \textbf{current average of conditional means}. It does not assert that a constant candidate \(\theta\) was the conditional mean at previous times.
+
+In the implementation, the boundary is computed by bisection. The initial upper bracket is justified by the largest-\(\lambda\) component alone, and bisection returns the upper bracket, so, in exact arithmetic, a finite number of iterations can only widen the ideal interval.
+
+\subsection{Batching, centering, and unobserved order}
+
+The implemented centering is valid:
+
+\[
+m_{\mathrm{next}}
+=\frac{0.5+S_{\mathrm{previous\ batch}}}{b_{\mathrm{previous\ batch}}+1}
+\in[0,1].
+\]
+
+It is determined before the next batch. If the circuit was skipped in the previous round, retaining its last acquired batch's centering remains predictable. It need not be an accurate forecast.
+
+For a batch with frozen \(m\),
+
+\[
+\sum_{i=1}^b(X_i-m)^2
+=\sum_iX_i^2-2m\sum_iX_i+bm^2.
+\]
+
+Thus the implemented statistics are invariant to permutations \textbf{within that batch}. The proof can nevertheless use a shot-by-shot filtration, with reporting restricted to batch ends.
+
+For the first batch, \(m=0.5\). For indicators,
+
+\[
+(X_i-0.5)^2=\frac14,
+\]
+
+so \(V=b/4\) exactly. For general bounded scores, \(V\le b/4\), usually strictly. The implementation computes the actual residual sum. Replacing that first residual sum by \(b/4\) would also be conservative, because both boundaries are nondecreasing in \(V\).
+
+The target requires a separate ordering convention:
+
+Fix one global ordering of labeled shots, before inspecting their outcomes, compatible with the acquisition decisions and every centering dependency. Define all conditional laws using that ordering.
+
+The ordering is part of the definition of the target. The physical execution order is one admissible choice, and any other ordering fixed in advance defines its own conditional laws, its own targets and its own coverage event. The guarantee holds for the ordering fixed in advance.
+
+Targets defined by two orderings can differ even when the batch statistics are identical. For example, let
+
+\[
+A\sim\operatorname{Bernoulli}(1/2),\qquad B=1-A.
+\]
+
+For the labeled pair:
+
+\[
+\theta_{A,B}=\frac{1/2+(1-A)}2,
+\qquad
+\theta_{B,A}=\frac{1/2+A}2.
+\]
+
+On \(A=0\), these are \(3/4\) and \(1/4\), although both orders have identical batch statistics. This pair is exchangeable, so exchangeability alone does not make the realized compensator order-independent.
+
+Each fixed ordering therefore carries its own target, and the coverage event of the theorem is the one of the ordering fixed in advance.
+
+\subsection{Error allocation and the joint event}
+
+Expand the registered statistics into scalar processes:
+
+\begin{itemize}
+\item Each mean or MARG-cell key has its allocated scalar level.
+\item A TOPK key with allocation \(A\) and support size \(D\) contributes \(D\) indicators, each at level \(A/D\).
+\end{itemize}
+
+For each scalar process \(\psi\), the preceding arguments give an event \(E_\psi\) with
+
+\[
+\Pr(E_\psi^c)\le a_\psi
+\]
+
+on which every evaluated positive-prefix interval covers its target. Therefore
+
+\[
+E=\bigcap_\psi E_\psi,
+\qquad
+\Pr(E)\ge1-\sum_\psi a_\psi\ge1-\alpha. \tag{4}
+\]
+
+No independence is used.
+
+SHOTSTOP allocates \(\alpha\) equally over the distinct registered statistics. Expanding TOPK preserves the total allocation. Queries reading the same shared instance use the same protected event and incur no additional error.
+
+For the per-query baseline \textsc{B-Indep}, let \(A=\alpha/|\Phi_{\mathrm{keys}}|\), and let \(m_f\) be the number of queries reading statistic \(f\). Query \(q\) receives
+
+\[
+a_q=\sum_{f\in q}\frac{A}{m_f}.
+\]
+
+Summing over queries gives \(\sum_q a_q=\alpha\). Splitting each query's allocation over its own component instances, then splitting TOPK over outcomes, again preserves the total.
+
+Under drift, \textsc{B-Indep} must identify its target by \textbf{query and circuit stream}:
+
+\[
+\overline P_{q,c,N_{q,c}(\tau_q)}.
+\]
+
+Different queries sampling the same circuit need not have the same exposure target. Statistical independence between their streams is unnecessary for the proof.
+
+\subsection{Random versions, stopping, and future data}
+
+On \(E\), coverage holds at every evaluated prefix. Hence it holds at the random counts \(N_c(\tau_q)\), even when certification depends on all other queries' intervals and acquisition histories.
+
+No additional optional-stopping argument or error allocation is required.
+
+The frozen report must retain the interval or assertion evaluated at \(\tau_q\), with the prefix counts of every circuit it reads. Later shots do not change that report's historical target.
+
+A rule referring to data acquired after \(\tau_q\) is not a stopping-time rule at \(\tau_q\). Nevertheless, even retrospective selection among already constructed intervals preserves coverage on \(E\), provided the corresponding original target is retained. What is invalid is using future observations to change the construction retrospectively or relabeling an old interval with a new prefix.
+
+For example, a narrow interval near zero after deterministic zero shots cannot be relabeled as covering an equally sized zero-plus-one prefix, whose target is \(1/2\).
+
+\subsection{Soundness of every answer rule}
+
+All conclusions below are deterministic implications on \(E\).
+
+\paragraph{MEAN.} Undoing the registered affine normalization preserves interval inclusion. If the reported interval is \([L,U]\) and \((U-L)/2\le\varepsilon\), its midpoint differs from the target by at most \(\varepsilon\). After clipping, the midpoint---not necessarily the empirical mean---is the point estimate justified by this half-width certificate.
+
+\paragraph{WSUM.} For component targets \(\theta_j\in[L_j,U_j]\),
+
+\[
+\sum_jw_j\theta_j
+\in
+\left[
+\sum_j\min(w_jL_j,w_jU_j),\,
+\sum_j\max(w_jL_j,w_jU_j)
+\right].
+\]
+
+This covers positive and negative weights and circuits with different prefix lengths. For the query version \((N_c(\tau_q))_c\), the weighted-sum target combines each circuit's exposure average at its recorded prefix with the query's registered weights.
+
+\paragraph{THR.} If \(L\le\theta\le U\), then
+
+\[
+L\ge\tau\Rightarrow\theta\ge\tau,
+\]
+
+\[
+U<\tau\Rightarrow\theta<\tau,
+\]
+
+\[
+L\ge\tau-\delta,\quad U\le\tau+\delta
+\Rightarrow|\theta-\tau|\le\delta.
+\]
+
+The order in which the three branches are tested does not matter, because every branch is individually sound.
+
+\paragraph{MARG.} Every cell uses the same circuit prefix and filtration. Its target is a coordinate of the marginal of one distribution \(\overline P_{c,n}\). The targets therefore sum to one. Simultaneous coordinate coverage and the individual half-width checks establish the stated certificate. Independently freezing different cells and assembling them later would not have this interpretation.
+
+\paragraph{TOPK.} Let \(p_x=\overline P_{c,n}(\{x\})\) for \(x\in\mathcal S\), and let \(R\subseteq\mathcal S\) be the selected set of size \(k\). Certification implies, for every selected \(x\) and excluded \(y\),
+
+\[
+p_x\ge L_x
+\ge\min_{z\in R}L_z
+\ge\max_{z\notin R}U_z-\gamma
+\ge p_y-\gamma. \tag{5}
+\]
+
+Let \(p_{(k),\mathcal S}\) be the \(k\)-th largest probability on the registered support. If a selected \(x\) has \(p_x<p_{(k),\mathcal S}\), at least one of the \(k\) outcomes reaching that threshold is outside \(R\). Applying (5) gives
+
+\[
+p_x\ge p_{(k),\mathcal S}-\gamma.
+\]
+
+Thus every selected outcome satisfies the required approximate-top-\(k\) guarantee. When \(k=|\mathcal S|\), returning the whole support is valid immediately.
+
+These are original outcome probabilities restricted in their \textbf{comparison domain} to \(\mathcal S\), not probabilities renormalized conditional on membership in \(\mathcal S\).
+
+The guarantee therefore ranks the outcomes of \(\mathcal S\) against each other.
+
+In the evaluated configuration, circuits with at most twelve measured qubits keep every outcome in the support, and larger circuits keep 256 registered outcomes. The support restriction is therefore part of the statement of a \textsc{TopK} answer.
+
+\paragraph{Uncertified reports.} At any finite cutoff, current intervals still cover their positive-prefix targets on \(E\). Failure to certify does not weaken that coverage and does not justify a forced directional or ranking answer.
+
+Together with (4), these arguments prove the claimed joint correctness for all defined, versioned targets. \(\square\)

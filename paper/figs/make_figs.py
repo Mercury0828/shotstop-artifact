@@ -18,7 +18,7 @@ import numpy as np  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "paper" / "figs"
-BLUE, ORANGE, INK, INK2, GRID = "#2a78d6", "#eb6834", "#0b0b0b", "#52514e", "#e4e3df"
+BLUE, ORANGE, AQUA, INK, INK2, GRID = "#2a78d6", "#eb6834", "#1baf7a", "#0b0b0b", "#52514e", "#e4e3df"
 plt.rcParams.update({"font.size": 7.5, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
                      "ytick.color": INK2, "axes.linewidth": 0.6, "font.family": "serif", "pdf.fonttype": 42})
 
@@ -36,7 +36,7 @@ def fig_drift():
     syn = json.loads((ROOT / "results" / "E_DRIFT_syn.json").read_text())["cells"]
     hwf = json.loads((ROOT / "results" / "E_DRIFT_hw_frozen.json").read_text())["cells"]
     synf = json.loads((ROOT / "results" / "E_DRIFT_syn_frozen.json").read_text())["cells"]
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.2), gridspec_kw={"width_ratios": [1.4, 1]})
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 1.9), gridspec_kw={"width_ratios": [1.4, 1]})
     ax = axes[0]
     wids, modes = ["W04", "W06", "W09", "W12"], ["abrupt", "gradual", "adapted"]
     x = np.arange(len(wids) * len(modes))
@@ -54,9 +54,12 @@ def fig_drift():
     ax.set_xticks(x, [f"{w}\n{m[:3]}" for w in wids for m in modes], fontsize=7)
     ax.set_ylabel("joint miss rate (300 runs)")
     ax.set_ylim(-0.03, 1.03)
-    ax.set_title("(a) surrogate from HW1 per-job distributions", fontsize=7.5, color=INK, loc="left")
+    ax.set_title("(a) hardware surrogate, four workloads (300 runs each)", fontsize=7.5, color=INK, loc="left")
     style(ax)
-    ax.legend(fontsize=7, frameon=False, loc="upper left", ncol=1)
+    leg = ax.legend(fontsize=7, frameon=True, loc="upper left", ncol=1, framealpha=1, borderpad=0.2)
+    leg.get_frame().set_edgecolor("none")
+    leg.get_frame().set_facecolor("white")
+    leg.set_zorder(5)
     ax = axes[1]
     for j, m in enumerate(modes):
         a6 = [c["miss_rate"] for k, c in synf.items() if f"|{m}|A-NOTERM-A6" in k]
@@ -77,24 +80,30 @@ def fig_drift():
 
 def fig_budget():
     s = json.loads((ROOT / "results" / "CONF_A6b.json").read_text())["summary"]
+    rv = json.loads((ROOT / "results" / "REV1_budget_summary.json").read_text())["levels"]  # REV-1 T9 (same reps)
     betas = [str(round(0.1 * k, 1)) for k in range(1, 11)]
     b = np.array([float(x) for x in betas])
-    fig, ax = plt.subplots(figsize=(3.3, 2.1))
+    fig, ax = plt.subplots(figsize=(3.3, 1.8))
     for w, cur in s["curves"].items():
-        ax.plot(b, [cur[x]["F_in"] for x in betas], color=ORANGE, linewidth=0.7, alpha=0.5)
-        ax.plot(b, [cur[x]["F_ss"] for x in betas], color=BLUE, linewidth=0.7, alpha=0.5)
+        ax.plot(b, [cur[x]["F_in"] for x in betas], color=INK2, linewidth=0.6, alpha=0.35)
+        ax.plot(b, [cur[x]["F_ss"] for x in betas], color=BLUE, linewidth=0.7, alpha=0.4)
     fc = s["family_balanced_curve"]
-    ax.plot(b, [fc[x]["F_in"] for x in betas], color=ORANGE, linewidth=2, marker="v", markersize=4, label="B-Indep")
-    ax.plot(b, [fc[x]["F_ss"] for x in betas], color=BLUE, linewidth=2, marker="o", markersize=4, label="SHOTSTOP")
+    ax.plot(b, [fc[x]["F_in"] for x in betas], color=INK2, linewidth=1.6, marker="v", markersize=3.5, label="B-Indep")
+    ax.plot(b, [rv[x]["frac_ss_noselect"] for x in betas], color=AQUA, linewidth=1.6, marker="s", markersize=3,
+            linestyle=(0, (3, 1.5)), label="SHOTSTOP, no budget rule")
+    ax.plot(b, [rv[x]["frac_share"] for x in betas], color=ORANGE, linewidth=1.6, marker="P", markersize=3.5,
+            label="B-Share")
+    ax.plot(b, [fc[x]["F_ss"] for x in betas], color=BLUE, linewidth=2, marker="o", markersize=3.5, label="SHOTSTOP")
     ax.axvline(0.5, color=INK2, linewidth=0.6, linestyle=(0, (3, 2)))
-    ax.text(0.48, 0.05, "H-c′ budget", color=INK2, fontsize=7, ha="right")
-    ax.set_xlabel("QPU budget / B-INDEP's calibrated completion time")
+    ax.text(0.49, 1.035, "half of B-Indep's need", color=INK2, fontsize=7, ha="right", va="bottom")
+    ax.set_xlabel("QPU budget / B-Indep's calibrated completion time")
     ax.set_ylabel("certified fraction of queries")
-    ax.set_ylim(0, 1.04)
+    ax.set_ylim(0, 1.12)
     ax.set_xlim(0.05, 1.03)
     style(ax)
     ax.grid(False)
-    ax.legend(fontsize=7, frameon=False, loc="lower right")
+    ax.legend(fontsize=6.3, frameon=False, loc="lower right", bbox_to_anchor=(1.02, -0.03), handlelength=2.0,
+              labelspacing=0.12, borderaxespad=0.2)
     fig.tight_layout(pad=0.4)
     fig.savefig(OUT / "fig_budget.pdf")
 
@@ -103,7 +112,7 @@ def fig_rounds():
     """Time vs rounds on the sealed CONF-R cohort W57-W74 (aggregate medians over workloads)."""
     s = json.loads((ROOT / "results" / "CONF_R_summary.json").read_text())["secondary"]
     t, r = s["time_ratio_median18"], s["rounds_median18"]
-    fig, ax = plt.subplots(figsize=(3.3, 2.2))
+    fig, ax = plt.subplots(figsize=(3.3, 1.9))
     geo = [p for p in t if p.startswith("B-GEO")]
     mk = {"512": "^", "2048": "s", "8192": "D"}
     # dodge coincident points (same median rounds, time within 2%) horizontally so both markers stay visible
@@ -152,7 +161,12 @@ def fig_motivation():
     q = next(x for x in d["per_wid"]["W09_reg"]["queries"] if x["qid"] == "W09_bv2_topk")
     top = [v[0] for v in q["per_job_value"]]
     sec = [v[1] for v in q["per_job_value"]]
-    pool_top, pool_sec, gam = q["pooled_value"][0], q["pooled_value"][1], q["tol"]
+    pool_top, pool_sec = q["pooled_value"][0], q["pooled_value"][1]
+    # REV-1 (review V.1, panel R1): the deviation is stated in the tolerance of the Mean query that estimates this
+    # probability (W09_bv2_psec, eps = 0.02), as in the text; not in the TopK query's gamma
+    qm = next(x for x in d["per_wid"]["W09_reg"]["queries"] if x["qid"] == "W09_bv2_psec")
+    assert abs(qm["pooled_value"][0] - pool_top) < 1e-9
+    gam = qm["tol"]
     times = ["03:08", "06:10", "13:19", "15:00", "21:51"]  # execution times (UTC), derisk/results/K3_w1.md
     x = np.arange(5)
     fig, ax = plt.subplots(figsize=(3.33, 1.75))
@@ -165,7 +179,7 @@ def fig_motivation():
     j = int(np.argmax([abs(t - pool_top) for t in top]))
     ax.annotate("", xy=(j, top[j] + 0.025), xytext=(j, pool_top),
                 arrowprops=dict(arrowstyle="<->", color=INK2, linewidth=0.6, shrinkA=0, shrinkB=0))
-    ax.text(j + 0.50, 0.40, f"{abs(top[j] - pool_top) / gam:.0f}× the\ntolerance γ", fontsize=7, color=INK,
+    ax.text(j + 0.50, 0.40, f"{abs(top[j] - pool_top) / gam:.1f}× the\ntolerance ε", fontsize=7, color=INK,
             ha="center", va="center")
     ax.set_xticks(x, [f"job {i + 1}\n{t}" for i, t in enumerate(times)], fontsize=7)
     ax.set_xlim(-0.3, 4.4)
@@ -186,7 +200,7 @@ def fig_sens():
             ("B-SHARE-A6", "#1baf7a", "D", "shared doubling", (0, (5, 1, 1, 1)), 1.10)]
     panels = [(["s0.5", "base", "s2"], [0.5, 1, 2], "tolerance scale", "(a) looser tolerances"),
               (["f0.25", "f0.5", "base"], [0.25, 0.5, 1], "fraction of queries kept", "(b) fewer queries")]
-    fig, axes = plt.subplots(1, 2, figsize=(3.33, 2.0), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(3.33, 1.75), sharey=True)
     for ax, (cells, xs, xl, title) in zip(axes, panels):
         for p, col, mk, lab, ls, dx in pols:
             y = np.array([c[k][p]["time_ratio_median18"] for k in cells])

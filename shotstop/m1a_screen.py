@@ -1,4 +1,4 @@
-"""M1a repair-#1 screen (ledger/L2_ctrl.md, registered 2026-11-23): training workloads only, workloads/m1 targets,
+"""M1a repair-#1 screen (registered 2026-11-23): training workloads only, workloads/m1 targets,
 variance-adaptive TOPK family; SHOTSTOP vs B-FIX, B-2STAGE, B-INDEP, B-SHARE. Resumable per cell (runs/M1a_r1/)."""
 from __future__ import annotations
 

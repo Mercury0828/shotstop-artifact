@@ -102,7 +102,7 @@ def run_workload(w, cap):
             rows["SHOTSTOP"].append(A5.run_a5(L, None, **M.SHOTSTOP, rule="log", term="frozen")["time"])
         with streams(L, w, i):
             rows["A-NOTERM-R1"].append(A5.run_a5(L, None, **M.SHOTSTOP, rule="log", term=None)["time"])
-        # B-STAB samples through its own rng, not the stream wrapper: paired by replication index only (CODE-A6 R1 7)
+        # B-STAB samples through its own rng, not the stream wrapper: paired by replication index only 7)
         rows["B-STAB"].append(M.POLICIES["B-STAB"](L, M.rng_for("CONF-A6", w, "SIM", "bstab", i))["time"])
     res.update({"times": rows, "cov_unbudgeted": cov_u / REPS_COV, "cov_budget": cov_b / REPS_COV,
                 "cert_ss_budget": cert_ss, "cert_indep_budget": cert_in, "cov_indep_budget": cov_in_b / REPS_PAIRED,
@@ -115,7 +115,7 @@ def run_workload(w, cap):
 
 def fingerprint(cap):
     h = hashlib.sha256()
-    for f in sorted((ROOT / "shotstop").glob("*.py")):  # CODE-A6 R2: every module of the package
+    for f in sorted((ROOT / "shotstop").glob("*.py")):  #: every module of the package
         h.update(f.name.encode() + f.read_bytes().replace(b"\r\n", b"\n"))
     tman = ROOT / "derived" / "transpiled" / "MANIFEST.json"
     if tman.exists():
@@ -126,7 +126,7 @@ def fingerprint(cap):
 
 
 def input_hash(w):
-    """sha256 of a workload's inputs: its YAML and every SIM distribution file it names (CODE-A6 R2)."""
+    """sha256 of a workload's inputs: its YAML and every SIM distribution file it names."""
     import yaml
     h = hashlib.sha256()
     y = ROOT / "workloads" / "m1" / f"{w}.yaml"
@@ -147,7 +147,7 @@ def run():
     out = json.loads(OUT.read_text()) if OUT.exists() else {
         "label": "CONF-A6: sealed cohort W21-W38, SIM truth (stationary common target), dev usage model, simulation",
         "cap_mult": str(cap), "fingerprint": fp, "per_wid": {}}
-    if out.get("fingerprint") != fp:  # CODE-A6 R1 finding 3: never resume across methods, sizes or code
+    if out.get("fingerprint") != fp:  #: never resume across methods, sizes or code
         sys.exit(f"refusing to resume: fingerprint {out.get('fingerprint')} != {fp}")
     for w in WIDS:
         if w in out["per_wid"]:
@@ -179,7 +179,7 @@ def summary():
     hc = {w: float(np.mean(P[w]["cert_ss_budget"]) / max(np.mean(P[w]["cert_indep_budget"]), 1e-9)) for w in WIDS}
     med = {k: float(np.median(list(v.values()))) for k, v in rat.items()}
     ca_a = all(P[w]["cov_unbudgeted"] >= 0.94 and P[w]["cov_budget"] >= 0.94 for w in WIDS)
-    s = {"CA-a": ca_a,  # CODE-A6 R1 finding 4: H-b and H-c are conditional on coverage (prereg §7)
+    s = {"CA-a": ca_a,  #: H-b and H-c are conditional on coverage (prereg §7)
          "CA-b": ca_a and med["B-FIX"] >= 2 and med["B-INDEP-A6"] >= 1.3,
          "CA-c": ca_a and float(np.median(list(hc.values()))) >= 1.25,
          "CA-d": med["B-2STAGE-A5"] >= 1.3,

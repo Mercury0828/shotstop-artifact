@@ -1,0 +1,3653 @@
+{
+ "per_wid": {
+  "W01": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      31.0,
+      31.0,
+      34.0,
+      32.0,
+      33.0
+     ],
+     "rounds": [
+      3,
+      3,
+      4,
+      3,
+      4
+     ],
+     "shots": [
+      93592,
+      93319,
+      94479,
+      94637,
+      94022
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      31.0,
+      31.0,
+      31.0,
+      31.0,
+      35.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      5
+     ],
+     "shots": [
+      94248,
+      93398,
+      94240,
+      93549,
+      94007
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      44.0,
+      44.0,
+      44.0,
+      44.0,
+      44.0
+     ],
+     "rounds": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "shots": [
+      102456,
+      100376,
+      100749,
+      100691,
+      100645
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      262.0,
+      261.0,
+      262.0,
+      262.0,
+      264.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      947156,
+      950273,
+      954535,
+      953168,
+      952100
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      247.0,
+      247.0,
+      249.0,
+      247.0,
+      249.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      874363,
+      867272,
+      874304,
+      870893,
+      879049
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      260.0,
+      262.0,
+      262.0,
+      262.0,
+      262.0
+     ],
+     "rounds": [
+      7,
+      8,
+      8,
+      8,
+      8
+     ],
+     "shots": [
+      927896,
+      928236,
+      928458,
+      926660,
+      927463
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W02": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0
+     ],
+     "rounds": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "shots": [
+      36387,
+      36474,
+      36416,
+      36867,
+      36867
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      22.0,
+      22.0,
+      20.0,
+      22.0,
+      22.0
+     ],
+     "rounds": [
+      5,
+      5,
+      4,
+      5,
+      5
+     ],
+     "shots": [
+      44745,
+      44833,
+      44228,
+      44568,
+      45830
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      32881,
+      32941,
+      32840,
+      32828,
+      32886
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      107.0,
+      104.0,
+      104.0,
+      104.0,
+      105.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      367847,
+      367332,
+      365690,
+      365630,
+      370187
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      100.0,
+      96.0,
+      95.0,
+      97.0,
+      98.0
+     ],
+     "rounds": [
+      4,
+      3,
+      3,
+      4,
+      4
+     ],
+     "shots": [
+      334207,
+      336718,
+      335226,
+      334626,
+      338775
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      110.0,
+      108.0,
+      107.0,
+      108.0,
+      108.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      356112,
+      350224,
+      347912,
+      350476,
+      352280
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W15": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      16.0,
+      15.0,
+      15.0,
+      15.0,
+      15.0
+     ],
+     "rounds": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "shots": [
+      43434,
+      42663,
+      42513,
+      43032,
+      42234
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+     ],
+     "rounds": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "shots": [
+      39138,
+      38377,
+      38257,
+      38497,
+      37965
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      40477,
+      38428,
+      38439,
+      38398,
+      38424
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      126.0,
+      126.0,
+      126.0,
+      126.0,
+      126.0
+     ],
+     "rounds": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "shots": [
+      451864,
+      450997,
+      448128,
+      451472,
+      451878
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      115.0,
+      116.0,
+      115.0,
+      115.0,
+      116.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      401652,
+      395074,
+      392374,
+      395464,
+      395661
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      113.0,
+      114.0,
+      113.0,
+      114.0,
+      114.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      369112,
+      373432,
+      369168,
+      373368,
+      375224
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W03": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      18.0,
+      16.0,
+      18.0,
+      18.0,
+      18.0
+     ],
+     "rounds": [
+      4,
+      3,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      34517,
+      33941,
+      34768,
+      34446,
+      34330
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      18.0,
+      18.0,
+      18.0,
+      18.0,
+      18.0
+     ],
+     "rounds": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "shots": [
+      53178,
+      52605,
+      53504,
+      52796,
+      53350
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      36298,
+      34242,
+      36278,
+      36304,
+      36312
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      326818,
+      326682,
+      326326,
+      325364,
+      328092
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      97.0,
+      98.0,
+      97.0,
+      97.0,
+      98.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      313817,
+      315344,
+      314006,
+      314319,
+      316030
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      117.0,
+      117.0,
+      116.0,
+      117.0,
+      117.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      388474,
+      388448,
+      386274,
+      388612,
+      388460
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W16": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      36.0,
+      36.0,
+      36.0,
+      36.0,
+      36.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      108800,
+      109047,
+      110103,
+      110273,
+      110741
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      32.0,
+      32.0,
+      32.0,
+      32.0,
+      32.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      95210,
+      95676,
+      96349,
+      96535,
+      96748
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      36.0,
+      36.0,
+      36.0,
+      36.0,
+      36.0
+     ],
+     "rounds": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "shots": [
+      92302,
+      92616,
+      92281,
+      92541,
+      92798
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      278.0,
+      281.0,
+      280.0,
+      280.0,
+      278.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      1019766,
+      1025056,
+      1020610,
+      1024361,
+      1017926
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      245.0,
+      246.0,
+      245.0,
+      246.0,
+      246.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      894236,
+      897528,
+      894735,
+      896734,
+      905696
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      253.0,
+      253.0,
+      253.0,
+      253.0,
+      253.0
+     ],
+     "rounds": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "shots": [
+      917504,
+      917504,
+      917504,
+      917504,
+      917504
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W05": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      117.0,
+      134.0,
+      124.0,
+      127.0,
+      127.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      408489,
+      470743,
+      437180,
+      442909,
+      445682
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      111.0,
+      123.0,
+      116.0,
+      122.0,
+      119.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      6,
+      4
+     ],
+     "shots": [
+      382029,
+      425488,
+      405040,
+      408983,
+      413136
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      128.0,
+      135.0,
+      128.0,
+      140.0,
+      138.0
+     ],
+     "rounds": [
+      7,
+      11,
+      7,
+      9,
+      8
+     ],
+     "shots": [
+      425984,
+      422471,
+      425984,
+      454173,
+      454927
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      1044.0,
+      1042.0,
+      1056.0,
+      1065.0,
+      1089.0
+     ],
+     "rounds": [
+      4,
+      5,
+      4,
+      5,
+      4
+     ],
+     "shots": [
+      3853180,
+      3840121,
+      3902566,
+      3924342,
+      4010635
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      992.0,
+      984.0,
+      1004.0,
+      1002.0,
+      1033.0
+     ],
+     "rounds": [
+      5,
+      7,
+      5,
+      5,
+      6
+     ],
+     "shots": [
+      3644939,
+      3589683,
+      3699230,
+      3663890,
+      3786562
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      1055.0,
+      1049.0,
+      1024.0,
+      1038.0,
+      1049.0
+     ],
+     "rounds": [
+      8,
+      8,
+      9,
+      8,
+      8
+     ],
+     "shots": [
+      3879176,
+      3858415,
+      3757664,
+      3817647,
+      3859656
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W13": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      73.0,
+      72.0,
+      73.0,
+      73.0,
+      73.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      245760,
+      242640,
+      244778,
+      246902,
+      247703
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      70.0,
+      69.0,
+      70.0,
+      68.0,
+      69.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      235554,
+      232630,
+      237000,
+      229145,
+      232554
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      79.0,
+      75.0,
+      75.0,
+      82.0,
+      76.0
+     ],
+     "rounds": [
+      7,
+      6,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      234779,
+      226287,
+      225108,
+      250731,
+      230496
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      565.0,
+      563.0,
+      566.0,
+      564.0,
+      565.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      2063600,
+      2057390,
+      2068432,
+      2062462,
+      2065587
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      548.0,
+      546.0,
+      549.0,
+      547.0,
+      548.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      1990854,
+      1994066,
+      2005587,
+      1990889,
+      2001180
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      559.0,
+      564.0,
+      538.0,
+      580.0,
+      534.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      6,
+      7
+     ],
+     "shots": [
+      2023632,
+      2041968,
+      1945344,
+      2103528,
+      1925932
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W14": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      135.0,
+      123.0,
+      116.0,
+      126.0,
+      117.0
+     ],
+     "rounds": [
+      4,
+      5,
+      4,
+      5,
+      4
+     ],
+     "shots": [
+      473288,
+      424046,
+      401911,
+      432941,
+      405512
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      122.0,
+      117.0,
+      109.0,
+      116.0,
+      113.0
+     ],
+     "rounds": [
+      4,
+      5,
+      4,
+      5,
+      4
+     ],
+     "shots": [
+      423963,
+      399386,
+      374320,
+      391291,
+      389697
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      130.0,
+      141.0,
+      126.0,
+      121.0,
+      127.0
+     ],
+     "rounds": [
+      8,
+      8,
+      8,
+      7,
+      8
+     ],
+     "shots": [
+      427555,
+      465456,
+      412933,
+      401408,
+      415159
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      1032.0,
+      1091.0,
+      1051.0,
+      1021.0,
+      1061.0
+     ],
+     "rounds": [
+      10,
+      8,
+      5,
+      4,
+      4
+     ],
+     "shots": [
+      3739166,
+      3974280,
+      3860011,
+      3751826,
+      3897606
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      933.0,
+      981.0,
+      965.0,
+      938.0,
+      954.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      5,
+      5
+     ],
+     "shots": [
+      3399309,
+      3575538,
+      3510941,
+      3436843,
+      3493126
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      1052.0,
+      1074.0,
+      1021.0,
+      1064.0,
+      1071.0
+     ],
+     "rounds": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "shots": [
+      3866792,
+      3946608,
+      3749369,
+      3911264,
+      3936112
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W17": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      99.0,
+      86.0,
+      99.0,
+      96.0,
+      95.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      335333,
+      289182,
+      338784,
+      323104,
+      319672
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      92.0,
+      82.0,
+      94.0,
+      93.0,
+      94.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      5
+     ],
+     "shots": [
+      307184,
+      272446,
+      307203,
+      306912,
+      302138
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      106.0,
+      95.0,
+      96.0,
+      99.0,
+      105.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      8,
+      7
+     ],
+     "shots": [
+      333705,
+      292414,
+      297211,
+      298017,
+      331500
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      762.0,
+      736.0,
+      740.0,
+      775.0,
+      772.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      2799363,
+      2696835,
+      2702548,
+      2830893,
+      2837650
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      728.0,
+      707.0,
+      707.0,
+      740.0,
+      733.0
+     ],
+     "rounds": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "shots": [
+      2653580,
+      2563891,
+      2565379,
+      2682043,
+      2659891
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      754.0,
+      754.0,
+      754.0,
+      754.0,
+      754.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      2752512,
+      2752512,
+      2752512,
+      2752512,
+      2752512
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W07": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      92.0,
+      104.0,
+      98.0,
+      97.0,
+      97.0
+     ],
+     "rounds": [
+      3,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      301372,
+      338206,
+      316388,
+      314152,
+      312621
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      93.0,
+      99.0,
+      98.0,
+      98.0,
+      96.0
+     ],
+     "rounds": [
+      5,
+      4,
+      6,
+      6,
+      4
+     ],
+     "shots": [
+      293027,
+      317667,
+      300257,
+      302552,
+      307450
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      99.0,
+      106.0,
+      115.0,
+      109.0,
+      115.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      7,
+      6
+     ],
+     "shots": [
+      300928,
+      327680,
+      360448,
+      329077,
+      360448
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      815.0,
+      823.0,
+      822.0,
+      821.0,
+      798.0
+     ],
+     "rounds": [
+      4,
+      5,
+      6,
+      5,
+      5
+     ],
+     "shots": [
+      2851956,
+      2872597,
+      2859247,
+      2864876,
+      2793543
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      798.0,
+      806.0,
+      802.0,
+      800.0,
+      787.0
+     ],
+     "rounds": [
+      7,
+      8,
+      8,
+      7,
+      7
+     ],
+     "shots": [
+      2775781,
+      2793485,
+      2775671,
+      2777453,
+      2735154
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      890.0,
+      840.0,
+      880.0,
+      863.0,
+      852.0
+     ],
+     "rounds": [
+      7,
+      8,
+      7,
+      7,
+      10
+     ],
+     "shots": [
+      3099067,
+      2916187,
+      3065430,
+      3004504,
+      2939878
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W08": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      125.0,
+      127.0,
+      131.0,
+      119.0,
+      136.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      5
+     ],
+     "shots": [
+      395456,
+      410543,
+      422934,
+      372832,
+      433541
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      116.0,
+      119.0,
+      127.0,
+      115.0,
+      123.0
+     ],
+     "rounds": [
+      6,
+      4,
+      6,
+      6,
+      5
+     ],
+     "shots": [
+      350429,
+      382468,
+      397705,
+      352795,
+      393300
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      128.0,
+      127.0,
+      137.0,
+      126.0,
+      135.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      8
+     ],
+     "shots": [
+      393216,
+      391108,
+      425984,
+      385047,
+      408735
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      1000.0,
+      1000.0,
+      1092.0,
+      940.0,
+      974.0
+     ],
+     "rounds": [
+      4,
+      4,
+      5,
+      4,
+      4
+     ],
+     "shots": [
+      3426984,
+      3429224,
+      3740415,
+      3215009,
+      3340373
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      936.0,
+      951.0,
+      1025.0,
+      901.0,
+      925.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      3191582,
+      3235463,
+      3484186,
+      3063884,
+      3143041
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      944.0,
+      963.0,
+      1022.0,
+      957.0,
+      942.0
+     ],
+     "rounds": [
+      8,
+      8,
+      12,
+      8,
+      8
+     ],
+     "shots": [
+      3220676,
+      3287452,
+      3465114,
+      3266816,
+      3212434
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W18": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      61.0,
+      64.0,
+      59.0,
+      63.0,
+      61.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      184710,
+      192824,
+      175434,
+      188206,
+      181321
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      61.0,
+      63.0,
+      56.0,
+      62.0,
+      57.0
+     ],
+     "rounds": [
+      5,
+      4,
+      5,
+      5,
+      4
+     ],
+     "shots": [
+      168021,
+      173920,
+      156164,
+      169844,
+      166968
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      70.0,
+      71.0,
+      67.0,
+      71.0,
+      72.0
+     ],
+     "rounds": [
+      7,
+      7,
+      6,
+      7,
+      7
+     ],
+     "shots": [
+      188605,
+      191073,
+      184320,
+      189403,
+      194668
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      507.0,
+      491.0,
+      493.0,
+      506.0,
+      506.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1746737,
+      1691790,
+      1695171,
+      1736365,
+      1732201
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      471.0,
+      459.0,
+      464.0,
+      470.0,
+      472.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1592180,
+      1557878,
+      1578756,
+      1587850,
+      1596935
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      490.0,
+      469.0,
+      488.0,
+      497.0,
+      486.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      1670224,
+      1593168,
+      1660872,
+      1692712,
+      1653344
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W10": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      58.0,
+      58.0,
+      58.0,
+      58.0,
+      58.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      193390,
+      196676,
+      194396,
+      194583,
+      193631
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      62.0,
+      63.0,
+      64.0,
+      63.0,
+      63.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      180129,
+      182205,
+      190847,
+      180795,
+      179644
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      71.0,
+      71.0,
+      71.0,
+      71.0,
+      71.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      195826,
+      195934,
+      195854,
+      195812,
+      195886
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      522.0,
+      528.0,
+      521.0,
+      523.0,
+      521.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1916434,
+      1944457,
+      1918806,
+      1918368,
+      1919978
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      500.0,
+      501.0,
+      499.0,
+      499.0,
+      500.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      1814131,
+      1821640,
+      1803991,
+      1803504,
+      1804987
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      535.0,
+      534.0,
+      534.0,
+      535.0,
+      534.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      1938544,
+      1939136,
+      1939008,
+      1938792,
+      1939032
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W19": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      36.0,
+      36.0,
+      36.0,
+      36.0,
+      36.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      111749,
+      112607,
+      112915,
+      111703,
+      112015
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      34.0,
+      34.0,
+      33.0,
+      33.0,
+      33.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      102478,
+      103246,
+      101014,
+      101290,
+      102230
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      119536,
+      119535,
+      119537,
+      119537,
+      119537
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      295.0,
+      294.0,
+      296.0,
+      297.0,
+      295.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1066336,
+      1068168,
+      1074118,
+      1069576,
+      1070812
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      275.0,
+      277.0,
+      279.0,
+      278.0,
+      279.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      978714,
+      983841,
+      989257,
+      982129,
+      988588
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      291.0,
+      291.0,
+      291.0,
+      291.0,
+      291.0
+     ],
+     "rounds": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      1048888,
+      1048744,
+      1049096,
+      1048680,
+      1048720
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W11": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      218537,
+      220242,
+      220582,
+      220211,
+      219064
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      64.0,
+      61.0,
+      64.0,
+      64.0,
+      64.0
+     ],
+     "rounds": [
+      6,
+      5,
+      6,
+      6,
+      6
+     ],
+     "shots": [
+      194477,
+      192881,
+      192729,
+      192608,
+      194290
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      74.0,
+      74.0,
+      74.0,
+      74.0,
+      73.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      204729,
+      204556,
+      204651,
+      204825,
+      204368
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      523.0,
+      524.0,
+      524.0,
+      524.0,
+      524.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1917110,
+      1917070,
+      1918694,
+      1917401,
+      1918830
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      525.0,
+      522.0,
+      522.0,
+      522.0,
+      523.0
+     ],
+     "rounds": [
+      7,
+      6,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      1884402,
+      1885655,
+      1892916,
+      1892183,
+      1886989
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      548.0,
+      547.0,
+      549.0,
+      548.0,
+      548.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      1973610,
+      1972146,
+      1972520,
+      1973640,
+      1973141
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "W20": {
+   "x1_o1": {
+    "ss": {
+     "time": [
+      61.0,
+      61.0,
+      61.0,
+      61.0,
+      61.0
+     ],
+     "rounds": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "shots": [
+      198720,
+      198720,
+      198720,
+      198720,
+      198720
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      64.0,
+      62.0,
+      62.0,
+      64.0,
+      62.0
+     ],
+     "rounds": [
+      7,
+      6,
+      6,
+      7,
+      6
+     ],
+     "shots": [
+      178192,
+      178724,
+      177917,
+      178138,
+      178323
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      71.0,
+      71.0,
+      71.0,
+      72.0,
+      72.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      191897,
+      193756,
+      191803,
+      191916,
+      192008
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "x8_o1": {
+    "ss": {
+     "time": [
+      499.0,
+      499.0,
+      498.0,
+      498.0,
+      498.0
+     ],
+     "rounds": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "shots": [
+      1816974,
+      1818264,
+      1814119,
+      1815564,
+      1815938
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ss_m10": {
+     "time": [
+      490.0,
+      491.0,
+      489.0,
+      490.0,
+      490.0
+     ],
+     "rounds": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "shots": [
+      1751877,
+      1752944,
+      1748961,
+      1746042,
+      1749905
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "share": {
+     "time": [
+      505.0,
+      505.0,
+      504.0,
+      504.0,
+      505.0
+     ],
+     "rounds": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "shots": [
+      1809935,
+      1809553,
+      1807168,
+      1804399,
+      1811632
+     ],
+     "complete": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "joint": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  }
+ },
+ "label": "REV-1 T8b (b): margin diagnosis on DEV workloads (diagnostic variant margin 1.0, not a method)"
+}

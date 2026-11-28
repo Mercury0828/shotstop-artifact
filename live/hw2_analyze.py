@@ -37,7 +37,7 @@ def analyze_run(o, L):
     # reference PUBs per (job, circuit): counts over atoms
     ref_counts = {}
     for lab, j in jobs.items():
-        raw = ROOT / j["raw_file"]
+        raw = ROOT / j["raw_file"].replace("\\", "/")
         assert hashlib.sha256(raw.read_bytes()).hexdigest() == j["raw_sha256"], raw
         z = np.load(raw)
         for i, (role, c, _) in enumerate(j["order"]):

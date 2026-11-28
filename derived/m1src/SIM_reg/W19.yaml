@@ -1,0 +1,377 @@
+wid: W19
+family: ghzbv
+alpha: 0.05
+notes: {}
+circuits:
+  W19_ghz0:
+    k: 9
+    scores:
+      par:
+        kind: parity
+        mask: 511
+    family: ghzbv
+    n_measured: 9
+    n_logical: 9
+    transpiled_sha256: e395cdbe2cd7fa36499a137cf33f94bbd71b1ce8ac96c5d63daac8649583e209
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    ops:
+      rz: 34
+      sx: 17
+      measure: 9
+      cz: 8
+    duration_s: 3.484e-06
+    sim_file: derived/sim/W19_ghz0.npy
+    sim_sha256: df302eef03c72c4ecfaed64f31df524ac22d3bba92c17a3a014b22c28c7f5bfa
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.018028723709077488
+    readout_p10_mean: 0.0126953125
+    readout_p01_mean: 0.012261284722222222
+    construction: ideal+depol+readout
+    n: 9
+  W19_ghz1:
+    k: 13
+    scores:
+      par:
+        kind: parity
+        mask: 8191
+    family: ghzbv
+    n_measured: 13
+    n_logical: 13
+    transpiled_sha256: 203c8ba1fc357e9493b1b03cee2734e008a31545aa36f6209089f8be38d1a057
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    ops:
+      rz: 50
+      sx: 25
+      measure: 13
+      cz: 12
+    duration_s: 3.884e-06
+    sim_file: derived/sim/W19_ghz1.npy
+    sim_sha256: bc3505c8b7a5cb8e8d7400ce684933b8f1868adcc52802d3d91df43db4b5b0e0
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.028306220093020973
+    readout_p10_mean: 0.010291466346153846
+    readout_p01_mean: 0.010516826923076924
+    construction: ideal+depol+readout
+    n: 13
+  W19_ghz2:
+    k: 18
+    scores:
+      par:
+        kind: parity
+        mask: 262143
+    family: ghzbv
+    n_measured: 18
+    n_logical: 18
+    transpiled_sha256: cd8f66104546f77e44e4887b2035d7cb7998dbb72cb8e146193565c6d6bec23b
+    physical_measured:
+    - 1
+    - 2
+    - 3
+    - 16
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 17
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 18
+    - 31
+    - 32
+    ops:
+      rz: 70
+      sx: 35
+      measure: 18
+      cz: 17
+    duration_s: 4.432000000000001e-06
+    sim_file: derived/sim/W19_ghz2.npy
+    sim_sha256: b5f4adbe75d48717a397f323a1626fb235ce8036462e49e29c19344ca54e2ee8
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.03889296737762693
+    readout_p10_mean: 0.006076388888888889
+    readout_p01_mean: 0.010525173611111112
+    construction: ideal+depol+readout
+    n: 18
+  W19_bv0:
+    k: 9
+    scores:
+      psecret:
+        kind: pattern
+        pattern: 242
+    family: ghzbv
+    n_measured: 9
+    n_logical: 10
+    transpiled_sha256: 25237b6786fa47e2051bd4c3c63a8bedb59ad62063f01a9007a6a122536e1702
+    physical_measured:
+    - 55
+    - 12
+    - 75
+    - 85
+    - 9
+    - 31
+    - 10
+    - 18
+    - 90
+    ops:
+      rz: 22
+      sx: 19
+      cz: 11
+      measure: 9
+      x: 1
+    duration_s: 3.288e-06
+    sim_file: derived/sim/W19_bv0.npy
+    sim_sha256: b12e17008638943fc05412a84208204542cc26f0351e50647d26c2c1bce5bc48
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.022120707912257842
+    readout_p10_mean: 0.002495659722222222
+    readout_p01_mean: 0.005099826388888889
+    construction: ideal+depol+readout
+    n: 9
+    secret: 242
+  W19_bv1:
+    k: 13
+    scores:
+      psecret:
+        kind: pattern
+        pattern: 2996
+    family: ghzbv
+    n_measured: 13
+    n_logical: 14
+    transpiled_sha256: ddfb24fc2bd567e1ffd033a3939c31642a179129d653f4fdbfc848f81377f7a8
+    physical_measured:
+    - 55
+    - 85
+    - 75
+    - 106
+    - 73
+    - 72
+    - 20
+    - 74
+    - 90
+    - 92
+    - 46
+    - 98
+    - 126
+    ops:
+      sx: 44
+      rz: 38
+      cz: 22
+      measure: 13
+      x: 1
+    duration_s: 4.7560000000000016e-06
+    sim_file: derived/sim/W19_bv1.npy
+    sim_sha256: 5d8b224598a6f9c56035a309952b1fbdc4a719b7c90072c7a70a05321b3f63f4
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.04797289657138615
+    readout_p10_mean: 0.0009014423076923077
+    readout_p01_mean: 0.005709134615384615
+    construction: ideal+depol+readout
+    n: 13
+    secret: 2996
+  W19_bv2:
+    k: 18
+    scores:
+      psecret:
+        kind: pattern
+        pattern: 171138
+    family: ghzbv
+    n_measured: 18
+    n_logical: 19
+    transpiled_sha256: 97e8b6d75d887bfd791d7580121ebfe30f874869423d59099a95d834ce1b5fad
+    physical_measured:
+    - 55
+    - 106
+    - 75
+    - 85
+    - 90
+    - 20
+    - 46
+    - 97
+    - 107
+    - 108
+    - 109
+    - 128
+    - 131
+    - 126
+    - 65
+    - 130
+    - 73
+    - 118
+    ops:
+      sx: 43
+      rz: 38
+      cz: 22
+      measure: 18
+      x: 1
+    duration_s: 4.756000000000001e-06
+    sim_file: derived/sim/W19_bv2.npy
+    sim_sha256: e7eb0660113be13c7c4c1bcb785ab9968a12f6bc13c5fc0bf06057989ee5f59d
+    calib_snapshot: ibm_cleveland_props_20261124T064418Z.json
+    depol_weight: 0.04222097392529245
+    readout_p10_mean: 0.0023328993055555555
+    readout_p01_mean: 0.006781684027777778
+    construction: ideal+depol+readout
+    n: 18
+    secret: 171138
+queries:
+- qid: W19_ghz0_par
+  qtype: MEAN
+  circuits:
+  - W19_ghz0
+  params:
+    score_key: par
+  target:
+    eps: 0.1
+- qid: W19_ghz0_parthr
+  qtype: THR
+  circuits:
+  - W19_ghz0
+  params:
+    base: MEAN
+    score_key: par
+  target:
+    delta: 0.02
+    tau: -0.10366019483409042
+- qid: W19_ghz0_marg
+  qtype: MARG
+  circuits:
+  - W19_ghz0
+  params:
+    subset:
+    - 0
+    - 1
+    - 2
+  target:
+    eps: 0.02
+- qid: W19_ghz1_par
+  qtype: MEAN
+  circuits:
+  - W19_ghz1
+  params:
+    score_key: par
+  target:
+    eps: 0.02
+- qid: W19_ghz1_parthr
+  qtype: THR
+  circuits:
+  - W19_ghz1
+  params:
+    base: MEAN
+    score_key: par
+  target:
+    delta: 0.02
+    tau: 0.10162922278187717
+- qid: W19_ghz1_marg
+  qtype: MARG
+  circuits:
+  - W19_ghz1
+  params:
+    subset:
+    - 0
+    - 1
+    - 2
+  target:
+    eps: 0.05
+- qid: W19_ghz2_par
+  qtype: MEAN
+  circuits:
+  - W19_ghz2
+  params:
+    score_key: par
+  target:
+    eps: 0.04
+- qid: W19_ghz2_parthr
+  qtype: THR
+  circuits:
+  - W19_ghz2
+  params:
+    base: MEAN
+    score_key: par
+  target:
+    delta: 0.02
+    tau: 0.8122473194545886
+- qid: W19_ghz2_marg
+  qtype: MARG
+  circuits:
+  - W19_ghz2
+  params:
+    subset:
+    - 0
+    - 1
+    - 2
+  target:
+    eps: 0.02
+- qid: W19_bv0_topk
+  qtype: TOPK
+  circuits:
+  - W19_bv0
+  params:
+    k: 1
+  target:
+    gamma: 0.005
+- qid: W19_bv0_psec
+  qtype: MEAN
+  circuits:
+  - W19_bv0
+  params:
+    score_key: psecret
+  target:
+    eps: 0.05
+- qid: W19_bv1_topk
+  qtype: TOPK
+  circuits:
+  - W19_bv1
+  params:
+    k: 1
+  target:
+    gamma: 0.005
+- qid: W19_bv1_psec
+  qtype: MEAN
+  circuits:
+  - W19_bv1
+  params:
+    score_key: psecret
+  target:
+    eps: 0.01
+- qid: W19_bv2_topk
+  qtype: TOPK
+  circuits:
+  - W19_bv2
+  params:
+    k: 1
+  target:
+    gamma: 0.01
+- qid: W19_bv2_psec
+  qtype: MEAN
+  circuits:
+  - W19_bv2
+  params:
+    score_key: psecret
+  target:
+    eps: 0.05

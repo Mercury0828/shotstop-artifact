@@ -135,11 +135,11 @@ def main():
     ap.add_argument("--cap", type=float, default=None)
     ap.add_argument("--estimate-sha", default=None)
     a = ap.parse_args()
-    tier = "HW0"  # this runner implements the HW0 plan only (code review R1 finding 7)
+    tier = "HW0"  # this runner implements the HW0 plan only (code review
     real = a.approved is not None
     if real:
         if a.approved != "HW0" or a.cap is None or not math.isfinite(a.cap) or not (0 < a.cap <= 60):
-            sys.exit("refusing: real submission needs --approved HW0 --cap <finite seconds <= 60 (owner approval)>")
+            sys.exit("refusing: real submission needs --approved HW0 --cap <finite seconds <= 60 ()>")
         est = hashlib.sha256((QPU / "HW0_estimate.md").read_bytes()).hexdigest()
         if est != EST_SHA or a.estimate_sha != EST_SHA:
             sys.exit(f"refusing: estimate file sha256 {est} does not match the approved {EST_SHA}")
@@ -211,7 +211,7 @@ def main():
             atomic_write(man_path, man)
             print("submitted", lab, rec["job_id"], flush=True)
         if rec.get("status") == "DONE" and rec.get("usage_final"):
-            if real and not ledger_has(rec["job_id"]):  # reconcile a ledger row lost in a crash (R2 finding 6)
+            if real and not ledger_has(rec["job_id"]):  # reconcile a ledger row lost in a crash
                 write_ledger(rec, p, tier)
             continue
         if rec.get("status") == "DONE" and "ERROR" in str(rec.get("final_state", "")).upper():
@@ -259,7 +259,7 @@ LIVE_WIDS = ("W04", "W09", "W12")
 POOL_SHOTS = 10_000
 POOL_WINDOWS = {1: ("P", 5, None), 2: ("L", 3, LIVE_WIDS)}  # label prefix, number of jobs, workloads (None = all stored)
 RES_FACTOR, EARLY_STOP = 1.2, 1.15
-CLEAR_MIN_AGE_H = 1.0  # review finding 4: an intent may be cleared only once it is this old
+CLEAR_MIN_AGE_H = 1.0  # an intent may be cleared only once it is this old
 
 
 class Paths:
@@ -327,7 +327,7 @@ def window_key(props: dict) -> str:
 
 
 def snapshot(backend, paths):
-    props = backend.properties(refresh=True)  # R5 finding 1: the SDK otherwise returns its cached properties
+    props = backend.properties(refresh=True)  #: the SDK otherwise returns its cached properties
     f = paths.calib / f"ibm_cleveland_props_{props.last_update_date.strftime('%Y%m%dT%H%M%SZ')}.json"
     if not f.exists():
         f.write_text(json.dumps(props.to_dict(), default=str))
@@ -384,7 +384,7 @@ def pool_main(argv):
         sys.exit("refusing: --approved and --mock are exclusive")
     if real:
         if a.approved != tier or a.cap is None or not math.isfinite(a.cap) or not (0 < a.cap <= 600):
-            sys.exit("refusing: real submission needs --approved HW1 --cap <finite seconds <= 600 (owner approval)>")
+            sys.exit("refusing: real submission needs --approved HW1 --cap <finite seconds <= 600 ()>")
         est_file, sha_file = QPU / "HW1_estimate.md", QPU / "HW1_estimate.sha256"
         if not sha_file.exists():
             sys.exit("refusing: qpu/HW1_estimate.sha256 missing (the estimate is not final)")
@@ -422,7 +422,7 @@ def pool_main(argv):
         rec = man["jobs"].get(a.clear_intent)
         if rec is None or rec.get("status") != "SUBMITTING":
             sys.exit(f"refusing to clear {a.clear_intent}: no SUBMITTING intent")
-        # review finding 4: a submission request still in flight could create the job after an empty lookup, so an
+        # a submission request still in flight could create the job after an empty lookup, so an
         # intent is cleared only once it is >= 1 h old; its reservation stays counted (counted_tier) and its tag is
         # looked up again on every run (a job that appears is adopted as an orphan: counted, paused on, ledgered)
         age_h = (now() - dt.datetime.fromisoformat(rec["submitted_utc"])).total_seconds() / 3600
@@ -440,7 +440,7 @@ def pool_main(argv):
         if rec.get("status") == "DONE" and (rec.get("usage_final") or rec.get("error")):
             # final, or failed/cancelled (its reservation stays counted, HW0 addendum)
             if not rec.get("usage_final"):
-                # review finding 3: a failed job whose usage was pending: poll again on every run; its one ledger
+                # a failed job whose usage was pending: poll again on every run; its one ledger
                 # row is written once the usage is final
                 u_s, u_ru, metrics, final = wait_usage(service.job(rec["job_id"]), tries=3, pause=poll)
                 if final:
@@ -459,10 +459,10 @@ def pool_main(argv):
         except Exception as e:  # noqa: BLE001  cancelled / failed jobs are still accounted
             err = repr(e)
         if err is not None:
-            # R4 finding 2: an exception is a job failure only if IBM reports a terminal failure state; otherwise
+            #: an exception is a job failure only if IBM reports a terminal failure state; otherwise
             # (network error, still running, DONE but fetch failed) the job stays SUBMITTED, which pauses submissions,
             # and is retried on the next run
-            # R5 finding 2: only an exact terminal failure state from IBM (JobStatus literal ERROR / CANCELLED)
+            #: only an exact terminal failure state from IBM (JobStatus literal ERROR / CANCELLED)
             # counts; a status call that itself fails leaves the job SUBMITTED
             try:
                 st = str(job.status())
@@ -496,7 +496,7 @@ def pool_main(argv):
         print("done", rec["label"], rec["final_state"], "usage_s", usage_s, "final", final, "t-hat", rec["estimate_s"],
               flush=True)
 
-    # 1a. review finding 4: a job carrying a cleared intent's tag (a delayed acceptance) is adopted as an orphan job
+    # 1a. a job carrying a cleared intent's tag (a delayed acceptance) is adopted as an orphan job
     #     of the tier: it is reconciled, counted, paused on and ledgered like any other, but is never a pool job
     for c in man.get("cleared_intents", []):
         if c.get("adopted_as"):
@@ -530,7 +530,7 @@ def pool_main(argv):
                          f"{CLEAR_MIN_AGE_H} h old)")
             if len(found) > 1:
                 sys.exit(f"refusing: {len(found)} jobs carry tag {rec['tag']}; resolve by hand")
-            # review finding 1: the true submission time lies between the intent and now; the min-gap rule uses now
+            # the true submission time lies between the intent and now; the min-gap rule uses now
             rec.update({"job_id": found[0].job_id(), "status": "SUBMITTED", "recovered_by_tag": True,
                         "gap_anchor_utc": now().isoformat()})
             atomic_write(man_path, man)
@@ -561,7 +561,7 @@ def pool_main(argv):
                 break
         wrecs = sorted([r for r in recs if r["window"] == a.window], key=lambda r: r["submitted_utc"])
         if wrecs:
-            # review finding 1: anchor = latest time the submission is known to have happened (acceptance returned, or
+            # anchor = latest time the submission is known to have happened (acceptance returned, or
             # the recovery by tag); the gap counts from the latest anchor of the window
             last = max(dt.datetime.fromisoformat(r.get("gap_anchor_utc", r["submitted_utc"])) for r in wrecs)
             due = last + dt.timedelta(hours=a.min_gap_h)
@@ -576,7 +576,7 @@ def pool_main(argv):
         if rem is None or float(rem) < 1.1 * (cap - used):
             print(f"account check refused for {lab}: remaining {rem} < 1.1 x (cap - counted) = {1.1 * (cap - used):.0f}")
             break
-        # review finding 2: the calibration is re-read (refresh=True) as the LAST network call before
+        # the calibration is re-read (refresh=True) as the LAST network call before
         # the intent and the submission; only local work (intent write, sampler set-up) and the SDK's own submission
         # follow. A recalibration inside that residual interval cannot be excluded by a client; it is detected by
         # window_key_after (the job is flagged for the split analysis and the window stops).

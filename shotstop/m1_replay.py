@@ -103,7 +103,7 @@ def summarize(cells, policies, rng):
                     out["invalid_at_target"].setdefault(p, []).append(c["wid"])
         bs, bi = c["budget"]["SHOTSTOP"]["certified"], c["budget"]["B-INDEP"]["certified"]
         w["H_c_ratio"] = float(np.mean(bs) / max(np.mean(bi), 1e-12))
-        for p in ("SHOTSTOP", "B-INDEP"):  # R1 finding 2: budget-run coverage (every returned interval, guide H-c)
+        for p in ("SHOTSTOP", "B-INDEP"):  #: budget-run coverage (every returned interval, guide H-c)
             cvb = float(np.mean(c["budget"][p]["covered"]))
             w[f"cov[{p}/budget]"] = cvb
             if cvb < 1 - M.ALPHA - 0.01:
@@ -123,7 +123,7 @@ def summarize(cells, policies, rng):
         out["H_b"][key] = {"median_over_workloads": point, "boot95": ci}
         if key in H_B:
             out["H_b"][key]["threshold"] = H_B[key]
-            # R1 finding 1: SHOTSTOP's own validity is required too
+            #: SHOTSTOP's own validity is required too
             out["H_b"][key]["holds"] = (point >= H_B[key] and p not in out["invalid_at_target"]
                                         and "SHOTSTOP" not in out["invalid_at_target"])
     hc = float(np.median([out["per_workload"][c["wid"]]["H_c_ratio"] for c in cells]))

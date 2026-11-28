@@ -1,0 +1,480 @@
+wid: W74
+family: hsim
+alpha: 0.05
+notes: {}
+circuits:
+  W74_s0:
+    k: 8
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 8
+    n_logical: 8
+    transpiled_sha256: 2ab2cf42699f0ab2ad126497f8ea886d0b5b36235eb72d02c7f4f494327945e6
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    ops:
+      rz: 217
+      sx: 126
+      cz: 56
+      measure: 8
+    duration_s: 5.731999999999999e-06
+    sim_file: derived/sim/W74_s0.npy
+    sim_sha256: 49ec882bf34ec85134035a6103d63b72d0198e276b0f54ed3fa3a67cca85ea12
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.11272500450362455
+    readout_p10_mean: 0.0045166015625
+    readout_p01_mean: 0.01025390625
+    construction: ideal+depol+readout
+    n: 8
+    h: 1.2
+    t: 0.7
+    steps: 4
+  W74_s1:
+    k: 10
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 10
+    n_logical: 10
+    transpiled_sha256: a3ec7cb81835712e14fef0e2328dd4af79f287c0c79da6310284948523acf799
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    ops:
+      rz: 279
+      sx: 162
+      cz: 72
+      measure: 10
+    duration_s: 6.195999999999998e-06
+    sim_file: derived/sim/W74_s1.npy
+    sim_sha256: d2626b437e994b3b7d83641f126d5a52d86f941d4c5a7c9bd531011cf97b9499
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.15022013459186545
+    readout_p10_mean: 0.006640625
+    readout_p01_mean: 0.01181640625
+    construction: ideal+depol+readout
+    n: 10
+    h: 1.0
+    t: 0.5
+    steps: 4
+  W74_s2:
+    k: 12
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 12
+    n_logical: 12
+    transpiled_sha256: 367c14215b255229e57064a5c80e4a9c684b1f9b599896be5bd7cefef9d60604
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    ops:
+      rz: 341
+      sx: 198
+      cz: 88
+      measure: 12
+    duration_s: 6.659999999999998e-06
+    sim_file: derived/sim/W74_s2.npy
+    sim_sha256: 7358ab0dc9f104aee7e0fe24c2b61675357915b3fe42721d29a78737ac6cdc9a
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.17354122610884493
+    readout_p10_mean: 0.006266276041666667
+    readout_p01_mean: 0.01123046875
+    construction: ideal+depol+readout
+    n: 12
+    h: 0.8
+    t: 1.0
+    steps: 4
+  W74_s3:
+    k: 14
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 14
+    n_logical: 14
+    transpiled_sha256: 476b201c44f22386ee627c565a6eb0734c99ebf9fa0631b62793503c8e72bf94
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    ops:
+      rz: 403
+      sx: 234
+      cz: 104
+      measure: 14
+    duration_s: 7.123999999999997e-06
+    sim_file: derived/sim/W74_s3.npy
+    sim_sha256: b602033b7d1e9e81150bdb55f44342851090df65264ead39d76b15209d708181
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.219484337050882
+    readout_p10_mean: 0.005440848214285714
+    readout_p01_mean: 0.010672433035714286
+    construction: ideal+depol+readout
+    n: 14
+    h: 0.8
+    t: 0.7
+    steps: 4
+  W74_s4:
+    k: 16
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 16
+    n_logical: 16
+    transpiled_sha256: cce04cd9fcbbc9df23d941ac8c7f4d374b9a189b253b50c875c8ead0252f4ef2
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    ops:
+      rz: 465
+      sx: 270
+      cz: 120
+      measure: 16
+    duration_s: 7.587999999999997e-06
+    sim_file: derived/sim/W74_s4.npy
+    sim_sha256: 53d2ee99a3153ee61fdae2ed31cfd50ee8a7ab7e56424ca612fb74e23996f494
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.2484469556375386
+    readout_p10_mean: 0.00592041015625
+    readout_p01_mean: 0.01123046875
+    construction: ideal+depol+readout
+    n: 16
+    h: 0.8
+    t: 0.5
+    steps: 4
+  W74_s5:
+    k: 18
+    scores:
+      mag:
+        kind: magnetization
+      zz01:
+        kind: parity
+        mask: 3
+    family: hsim
+    n_measured: 18
+    n_logical: 18
+    transpiled_sha256: 5f39d880645e78a123e4fd165d63e248f24c79ac2fceb32f5a5fa9bbe4ebcd2d
+    physical_measured:
+    - 5
+    - 4
+    - 3
+    - 16
+    - 23
+    - 24
+    - 25
+    - 37
+    - 45
+    - 46
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    - 58
+    - 71
+    - 70
+    ops:
+      rz: 527
+      sx: 306
+      cz: 136
+      measure: 18
+    duration_s: 8.051999999999997e-06
+    sim_file: derived/sim/W74_s5.npy
+    sim_sha256: 71b8e525a568fb5f4cb48ac574efaba1a3b13f5665a5dff16e838e5093d6fc1c
+    calib_snapshot: ibm_cleveland_props_20261126T012453Z.json
+    depol_weight: 0.3097247707349934
+    readout_p10_mean: 0.005316840277777778
+    readout_p01_mean: 0.01220703125
+    construction: ideal+depol+readout
+    n: 18
+    h: 0.7
+    t: 0.5
+    steps: 4
+queries:
+- qid: W74_s0_mag
+  qtype: MEAN
+  circuits:
+  - W74_s0
+  params:
+    score_key: mag
+  target:
+    eps: 0.1
+- qid: W74_s0_magthr
+  qtype: THR
+  circuits:
+  - W74_s0
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.02
+    tau: 0.2354351366200342
+- qid: W74_s0_marg
+  qtype: MARG
+  circuits:
+  - W74_s0
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.01
+- qid: W74_s0_zz
+  qtype: MEAN
+  circuits:
+  - W74_s0
+  params:
+    score_key: zz01
+  target:
+    eps: 0.1
+- qid: W74_s1_mag
+  qtype: MEAN
+  circuits:
+  - W74_s1
+  params:
+    score_key: mag
+  target:
+    eps: 0.04
+- qid: W74_s1_magthr
+  qtype: THR
+  circuits:
+  - W74_s1
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.04
+    tau: 0.7359874412531686
+- qid: W74_s1_marg
+  qtype: MARG
+  circuits:
+  - W74_s1
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W74_s1_zz
+  qtype: MEAN
+  circuits:
+  - W74_s1
+  params:
+    score_key: zz01
+  target:
+    eps: 0.1
+- qid: W74_s2_mag
+  qtype: MEAN
+  circuits:
+  - W74_s2
+  params:
+    score_key: mag
+  target:
+    eps: 0.04
+- qid: W74_s2_magthr
+  qtype: THR
+  circuits:
+  - W74_s2
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.04
+    tau: 0.22856166569845676
+- qid: W74_s2_marg
+  qtype: MARG
+  circuits:
+  - W74_s2
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W74_s2_zz
+  qtype: MEAN
+  circuits:
+  - W74_s2
+  params:
+    score_key: zz01
+  target:
+    eps: 0.02
+- qid: W74_s3_mag
+  qtype: MEAN
+  circuits:
+  - W74_s3
+  params:
+    score_key: mag
+  target:
+    eps: 0.02
+- qid: W74_s3_magthr
+  qtype: THR
+  circuits:
+  - W74_s3
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.02
+    tau: 0.5420923633940987
+- qid: W74_s3_marg
+  qtype: MARG
+  circuits:
+  - W74_s3
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.05
+- qid: W74_s3_zz
+  qtype: MEAN
+  circuits:
+  - W74_s3
+  params:
+    score_key: zz01
+  target:
+    eps: 0.1
+- qid: W74_s4_mag
+  qtype: MEAN
+  circuits:
+  - W74_s4
+  params:
+    score_key: mag
+  target:
+    eps: 0.02
+- qid: W74_s4_magthr
+  qtype: THR
+  circuits:
+  - W74_s4
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.04
+    tau: 0.6518809315567459
+- qid: W74_s4_marg
+  qtype: MARG
+  circuits:
+  - W74_s4
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.02
+- qid: W74_s4_zz
+  qtype: MEAN
+  circuits:
+  - W74_s4
+  params:
+    score_key: zz01
+  target:
+    eps: 0.04
+- qid: W74_s5_mag
+  qtype: MEAN
+  circuits:
+  - W74_s5
+  params:
+    score_key: mag
+  target:
+    eps: 0.1
+- qid: W74_s5_magthr
+  qtype: THR
+  circuits:
+  - W74_s5
+  params:
+    base: MEAN
+    score_key: mag
+  target:
+    delta: 0.04
+    tau: 0.7636622826280868
+- qid: W74_s5_marg
+  qtype: MARG
+  circuits:
+  - W74_s5
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.01
+- qid: W74_s5_zz
+  qtype: MEAN
+  circuits:
+  - W74_s5
+  params:
+    score_key: zz01
+  target:
+    eps: 0.1

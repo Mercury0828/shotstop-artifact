@@ -1,5 +1,4 @@
-"""Uniform acquired-exposure EB confidence sequences (K3 repair
-DESIGN_DECISIONS #36). DEVELOPMENT CODE: the construction and its constants are frozen on development SIM data before
+"""Uniform acquired-exposure EB confidence sequences (K3 repair). DEVELOPMENT CODE: the construction and its constants are frozen on development SIM data before
 any drift evaluation; the proof is in the paper.
 
 Target (Theorem 1′): for a [0,1]-valued functional phi of circuit c, theta_n = (1/n) sum_{i<=n} mu_i with

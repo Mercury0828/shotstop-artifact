@@ -1,0 +1,1221 @@
+{
+ "per_wid": {
+  "W01": {
+   "x1_o1": {
+    "time": [
+     33.0,
+     33.0,
+     33.0,
+     33.0,
+     33.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     102958,
+     101310,
+     102664,
+     102306,
+     102095
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     253.0,
+     252.0,
+     254.0,
+     254.0,
+     254.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     913420,
+     916317,
+     916765,
+     914533,
+     916807
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W02": {
+   "x1_o1": {
+    "time": [
+     17.0,
+     17.0,
+     17.0,
+     17.0,
+     17.0
+    ],
+    "rounds": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "shots": [
+     48368,
+     48478,
+     47766,
+     48252,
+     48728
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     104.0,
+     103.0,
+     102.0,
+     103.0,
+     104.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     362279,
+     365861,
+     359916,
+     367041,
+     369725
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W15": {
+   "x1_o1": {
+    "time": [
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0
+    ],
+    "rounds": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "shots": [
+     43143,
+     43140,
+     42378,
+     42560,
+     42318
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     120.0,
+     120.0,
+     120.0,
+     120.0,
+     120.0
+    ],
+    "rounds": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "shots": [
+     429840,
+     428880,
+     428128,
+     427796,
+     429555
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W03": {
+   "x1_o1": {
+    "time": [
+     18.0,
+     18.0,
+     19.0,
+     18.0,
+     15.0
+    ],
+    "rounds": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "shots": [
+     53762,
+     53571,
+     55060,
+     54200,
+     42084
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     92.0,
+     93.0,
+     93.0,
+     91.0,
+     93.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     316047,
+     315933,
+     316396,
+     320266,
+     317128
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W16": {
+   "x1_o1": {
+    "time": [
+     33.0,
+     33.0,
+     34.0,
+     33.0,
+     34.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     98978,
+     100216,
+     100841,
+     100785,
+     102110
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     252.0,
+     254.0,
+     254.0,
+     253.0,
+     254.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     919178,
+     924676,
+     917682,
+     923272,
+     923809
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W05": {
+   "x1_o1": {
+    "time": [
+     117.0,
+     134.0,
+     124.0,
+     127.0,
+     127.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     408489,
+     471228,
+     437180,
+     442909,
+     445682
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     1049.0,
+     1045.0,
+     1072.0,
+     1067.0,
+     1089.0
+    ],
+    "rounds": [
+     4,
+     5,
+     5,
+     5,
+     4
+    ],
+    "shots": [
+     3863258,
+     3859708,
+     3957093,
+     3930952,
+     4006761
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W13": {
+   "x1_o1": {
+    "time": [
+     73.0,
+     73.0,
+     73.0,
+     73.0,
+     73.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     245760,
+     244396,
+     244778,
+     246902,
+     247703
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     565.0,
+     563.0,
+     566.0,
+     564.0,
+     565.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     2063600,
+     2057390,
+     2068432,
+     2062462,
+     2065587
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W14": {
+   "x1_o1": {
+    "time": [
+     135.0,
+     123.0,
+     116.0,
+     126.0,
+     115.0
+    ],
+    "rounds": [
+     4,
+     5,
+     4,
+     5,
+     4
+    ],
+    "shots": [
+     473288,
+     424046,
+     401815,
+     432941,
+     397046
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     1030.0,
+     1083.0,
+     1048.0,
+     1023.0,
+     1059.0
+    ],
+    "rounds": [
+     10,
+     5,
+     5,
+     4,
+     4
+    ],
+    "shots": [
+     3734249,
+     3977662,
+     3846899,
+     3753964,
+     3892689
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W17": {
+   "x1_o1": {
+    "time": [
+     99.0,
+     86.0,
+     97.0,
+     96.0,
+     95.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     335333,
+     289641,
+     328740,
+     324373,
+     321693
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     762.0,
+     737.0,
+     741.0,
+     776.0,
+     773.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     2801889,
+     2699070,
+     2706218,
+     2834244,
+     2839548
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W07": {
+   "x1_o1": {
+    "time": [
+     92.0,
+     104.0,
+     98.0,
+     97.0,
+     97.0
+    ],
+    "rounds": [
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     301372,
+     338206,
+     316388,
+     314152,
+     312621
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     821.0,
+     829.0,
+     830.0,
+     827.0,
+     810.0
+    ],
+    "rounds": [
+     4,
+     5,
+     7,
+     5,
+     7
+    ],
+    "shots": [
+     2875027,
+     2894464,
+     2882279,
+     2887290,
+     2813559
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W08": {
+   "x1_o1": {
+    "time": [
+     125.0,
+     127.0,
+     131.0,
+     119.0,
+     135.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     5
+    ],
+    "shots": [
+     395500,
+     410543,
+     422934,
+     372854,
+     431076
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     1003.0,
+     1004.0,
+     1093.0,
+     944.0,
+     978.0
+    ],
+    "rounds": [
+     4,
+     4,
+     5,
+     4,
+     4
+    ],
+    "shots": [
+     3441624,
+     3440755,
+     3743321,
+     3233466,
+     3354157
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W18": {
+   "x1_o1": {
+    "time": [
+     62.0,
+     64.0,
+     59.0,
+     63.0,
+     61.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     187535,
+     193324,
+     176349,
+     193580,
+     182337
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     508.0,
+     492.0,
+     499.0,
+     507.0,
+     510.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     1750097,
+     1695150,
+     1716652,
+     1739725,
+     1747496
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W10": {
+   "x1_o1": {
+    "time": [
+     57.0,
+     59.0,
+     58.0,
+     59.0,
+     58.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     191970,
+     196112,
+     193380,
+     194787,
+     194108
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     523.0,
+     527.0,
+     521.0,
+     520.0,
+     521.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     1923273,
+     1939810,
+     1922476,
+     1918314,
+     1920544
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W19": {
+   "x1_o1": {
+    "time": [
+     36.0,
+     36.0,
+     36.0,
+     36.0,
+     36.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     109903,
+     110241,
+     108968,
+     110848,
+     109489
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     294.0,
+     295.0,
+     294.0,
+     294.0,
+     294.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     1049504,
+     1051776,
+     1055704,
+     1050218,
+     1056096
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W11": {
+   "x1_o1": {
+    "time": [
+     66.0,
+     66.0,
+     66.0,
+     66.0,
+     66.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     223048,
+     223048,
+     223048,
+     223048,
+     223048
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     528.0,
+     528.0,
+     528.0,
+     528.0,
+     528.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     1931809,
+     1937376,
+     1933344,
+     1938430,
+     1939440
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "W20": {
+   "x1_o1": {
+    "time": [
+     61.0,
+     61.0,
+     61.0,
+     61.0,
+     61.0
+    ],
+    "rounds": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "shots": [
+     200508,
+     200508,
+     200508,
+     200508,
+     200508
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "x8_o1": {
+    "time": [
+     507.0,
+     507.0,
+     506.0,
+     506.0,
+     506.0
+    ],
+    "rounds": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shots": [
+     1846542,
+     1847468,
+     1845441,
+     1845555,
+     1843608
+    ],
+    "complete": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "joint": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ },
+ "label": "DEV exploratory: boundary-inverted need predictor (PROJ) vs SHOTSTOP-A6 / B-SHARE-A6, copies 1 and 8"
+}

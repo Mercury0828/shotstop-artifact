@@ -11,12 +11,12 @@ under scen.
 - B-DEF: 4,096 shots per circuit in the fewest jobs; plug-in answers, all reported (certified = answered).
   "Correct" means the answer meets the query's target against the truth:
   - MEAN / WSUM: |estimate - truth| <= eps.
-  - THR (R1 finding 1): the plug-in answer is "within" if |estimate - tau| <= delta, else the side of tau; it is
+  - THR: the plug-in answer is "within" if |estimate - tau| <= delta, else the side of tau; it is
     scored as that answer ("within" correct iff |truth - tau| <= delta; a side correct iff the truth is on it).
   - MARG: every cell within eps.
   - TOPK: the empirical top-k has every true probability >= p_(k) - gamma.
 - B-ORACLE: a bound, not a policy (no coverage replayed). It knows every P_c and computes the fixed per-circuit shots
-  n_c that minimise the shot time sum_c s_c n_c JOINTLY over all queries (R1 finding 4), subject to every query's
+  n_c that minimise the shot time sum_c s_c n_c JOINTLY over all queries, subject to every query's
   normal-approximation interval meeting its target at the per-query share alpha_q (Bonferroni, sum <= alpha):
   - MEAN / WSUM: sum_c V_qc / n_c <= (h_q / z_q)^2, with V_qc the variance under P_c of the query's per-shot value on
     circuit c, and h_q = eps.
@@ -176,7 +176,7 @@ def plugin_reports(L, counts):
                 lo, hi = at[c].mean_range[sk]
                 n = counts[c].sum()
                 est += w * (lo + (hi - lo) * float(counts[c] @ at[c].mean_vals[sk]) / n)
-            if t == "THR":  # R1 finding 1: score the answer actually given
+            if t == "THR":  #: score the answer actually given
                 tau, d = q.target["tau"], q.target["delta"]
                 if abs(est - tau) <= d:
                     ok = abs(tru - tau) <= d
@@ -354,7 +354,7 @@ def bayes_stats(n, s1, s2):
 def bf_allocate(m_prev, A, chunk):
     """Bucket filling (AEQuO's BF, paper §4): add `chunk` shots one at a time, each to the setting with the largest
     reduction of sum_c A_c / m_c (ties: lowest index). The t-th shot of setting c (t >= 1) reduces the cost by
-    A_c / ((t - 1) t) (infinite for t = 1). Exact and fast (R1 finding 3):
+    A_c / ((t - 1) t) (infinite for t = 1). Exact and fast:
     - every shot whose reduction exceeds a threshold g is taken (threshold found by bisection so that at most `chunk`
       shots qualify); these are exactly the first shots of the literal greedy order;
     - the remainder is completed greedily with a heap (index tie-break).
@@ -427,7 +427,7 @@ def run_aequo(L, rng, scen, indep_kw, m0_per_setting=1024, growth=2.0, max_round
 
     Setup:
     - Each circuit is one measurement setting (clique). Its Pauli terms carry coefficients w_g x coef_j.
-    - AEQuO's Bayesian mean, variance and covariance estimates (Functions.py formulas, R1 finding 2) are updated from
+    - AEQuO's Bayesian mean, variance and covariance estimates (Functions.py formulas, are updated from
       the setting's cumulative outcome counts, drawn from the circuit's full outcome distribution (the source's
       sim_file).
     - (Delta O)^2 = sum_c A_c / m_c, with A_c = sum over the setting's term pairs of c_j c_i Q_ji (settings are disjoint).

@@ -293,7 +293,7 @@ def _group_best(r: np.ndarray, s: np.ndarray, scen, objective="cost"):
     ceil(r/m) PUBs). Candidates: m = ceil(r_c / j), j = 1..J_SPLIT (the PUB-count breakpoints), m <= MAX_SHOTS.
     objective 'cost': minimise modelled usage; 'jobs': minimise job count, then usage. Returns (key, cost, m)."""
     # breakpoints m = ceil(r_c / j) for small j AND for j just above the minimum PUB count ceil(r_c / MAX_SHOTS)
-    # (code-review R2 finding 1: requests > 6 * MAX_SHOTS had no breakpoint below MAX_SHOTS)
+    # (code-review: requests > 6 * MAX_SHOTS had no breakpoint below MAX_SHOTS)
     jmin = np.ceil(r / MAX_SHOTS)
     js = np.concatenate([np.tile(np.arange(1, J_SPLIT + 1), (len(r), 1)), jmin[:, None] + np.arange(0, J_SPLIT + 1)[None, :]], axis=1)
     cand = np.unique(np.ceil(r[:, None] / js).astype(np.int64).ravel())
@@ -314,7 +314,7 @@ def pack(req: dict, s_c: dict, scen, objective="cost") -> list:
     is searched over PUB-count breakpoints (_group_best). objective 'cost' (SHOTSTOP rounds, B-2STAGE, B-INDEP):
     minimise modelled usage. objective 'jobs' (B-FIX, registered "fewest jobs the device limits allow"): one group
     if it fits the device limits, shot count chosen to minimise usage among the fewest-job plans.
-    Returns list of jobs: (m, [cid, ...] with repeats for multiple PUBs). Code-review R1 finding 1 (2026-11-23)."""
+    Returns list of jobs: (m, [cid, ...] with repeats for multiple PUBs). Code-review (2026-11-23)."""
     items = sorted((r, c) for c, r in req.items() if r > 0)
     n = len(items)
     if n == 0:

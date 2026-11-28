@@ -62,7 +62,7 @@ def fingerprint():
     h = hashlib.sha256()
     for f in sorted((ROOT / "shotstop").glob("*.py")):
         h.update(f.name.encode() + f.read_bytes().replace(b"\r\n", b"\n"))
-    tman = ROOT / "derived" / "transpiled" / "MANIFEST.json"  # duration overrides used by m1_sources (R1 finding 5)
+    tman = ROOT / "derived" / "transpiled" / "MANIFEST.json"  # duration overrides used by m1_sources
     if tman.exists():
         h.update(tman.read_bytes())
     h.update(json.dumps({"reps": REPS, "cap": CAP, "gs": GS, "pilots": PILOTS, "mode": U.MODE,
@@ -136,7 +136,7 @@ def run():
         "label": "CONF-R: W57-W74, SIM truth, dev usage model, simulation", "fingerprint": fp, "per_wid": {}}
     if out["fingerprint"] != fp:
         sys.exit("fingerprint differs from the partial run; refusing to resume")
-    for w in out["per_wid"]:  # R1 finding 5: completed workloads re-checked before they are skipped
+    for w in out["per_wid"]:  #: completed workloads re-checked before they are skipped
         if out["per_wid"][w]["input_sha256"] != input_hash(w):
             sys.exit(f"input changed since {w} was run; refusing to resume")
     t0 = time.time()
@@ -190,7 +190,7 @@ def run():
 
 def med(xs):
     """Ordinary median (average of the two middle order statistics for even n); an infinite middle value makes the
-    median infinite (R1 finding 2)."""
+    median infinite."""
     s = sorted(xs)
     n = len(s)
     if n % 2:
@@ -205,7 +205,7 @@ def median18(xs):
 
 
 def completion_rounds(row, name, key="rounds"):
-    """Rounds to completion; an unfinished run is censored at +inf (R1 finding 4)."""
+    """Rounds to completion; an unfinished run is censored at +inf."""
     b = row[name]
     return [float(x) if ok else math.inf for x, ok in zip(b[key], b["completed"])]
 
@@ -249,7 +249,7 @@ def hw2_overhead():
 
 
 def summary():
-    setup()  # R1 finding 1: fingerprint under the registered configuration
+    setup()  #: fingerprint under the registered configuration
     d = json.loads(OUT.read_text())
     if not d.get("complete") or d["fingerprint"] != fingerprint():
         sys.exit("run incomplete or fingerprint mismatch")

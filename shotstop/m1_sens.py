@@ -1,6 +1,6 @@
 """Registration SENS (prereg/M1.md): descriptive sensitivity of QPU time, rounds and coverage to the query tolerance,
 the error level alpha and the degree of shot sharing, on the opened cohort W21-W38. SIMULATION (SIM truth, dev usage
-model). Venue prompt #1, lens 3 (sensitivity incl. where the gain shrinks). No hypothesis; expectations and
+model). No hypothesis; expectations and
 falsifiers are registered before the run.
 
     python shotstop/m1_sens.py run       ->  results/SENS.json (resumable per cell x workload; fingerprint checked)
@@ -92,7 +92,7 @@ def load(cell, w):
     doc = cell_doc(cell, w)
     (d / f"{w}.yaml").write_text(yaml.safe_dump(doc, sort_keys=False))
     L = E.load(w, cand_dir=str(d.relative_to(ROOT)))
-    # CODE-SENS R1 finding 1: the input hash covers the transformed document AND the distributions it references
+    #: the input hash covers the transformed document AND the distributions it references
     h = hashlib.sha256(yaml.safe_dump(doc, sort_keys=True).encode())
     for cid in sorted(doc["circuits"]):
         h.update(cid.encode() + (ROOT / doc["circuits"][cid]["sim_file"]).read_bytes())
@@ -221,8 +221,7 @@ def ratio_med(row, name):
 
 
 def boot(vals, rng, B=20000):
-    """95 % workload-bootstrap interval of the median; +inf values allowed (order statistics, no interpolation;
-    CODE-SENS R1 should-fix). None if any value is undefined (NaN)."""
+    """95 % workload-bootstrap interval of the median; +inf values allowed (order statistics, no interpolation; should-fix). None if any value is undefined (NaN)."""
     v = np.asarray(vals, float)
     if np.any(np.isnan(v)):
         return None
@@ -231,7 +230,7 @@ def boot(vals, rng, B=20000):
 
 
 def rounds_ratio(a, b):
-    """B-SHARE / SHOTSTOP median-rounds ratio; both infinite -> undefined (NaN) (CODE-SENS R1 finding 3)."""
+    """B-SHARE / SHOTSTOP median-rounds ratio; both infinite -> undefined (NaN)."""
     if math.isinf(a) and math.isinf(b):
         return math.nan
     return math.inf if math.isinf(a) else a / b

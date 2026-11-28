@@ -1,4 +1,4 @@
-"""Thin scheduler for one HW1 pool window (owner approval DESIGN_DECISIONS #30): calls the reviewed runner
+"""Thin scheduler for one HW1 pool window (): calls the reviewed runner
 `hw.py pool` once per attempt (each call submits at most one job and enforces every rule itself: cap, early stop,
 calibration window, min gap, pause, account check, resume) and waits between calls. It never submits anything itself.
 

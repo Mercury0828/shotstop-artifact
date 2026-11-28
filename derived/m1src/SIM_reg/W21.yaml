@@ -1,0 +1,595 @@
+wid: W21
+family: tfim
+alpha: 0.05
+notes:
+  hamlib_file: tfim/tfim.hdf5
+circuits:
+  W21_H0_X:
+    k: 10
+    scores:
+      X_sum:
+        kind: pauli_sum
+        terms:
+        - - 2.0
+          - 1
+        - - 2.0
+          - 2
+        - - 2.0
+          - 512
+        - - 2.0
+          - 4
+        - - 2.0
+          - 8
+        - - 2.0
+          - 16
+        - - 2.0
+          - 32
+        - - 2.0
+          - 64
+        - - 2.0
+          - 128
+        - - 2.0
+          - 256
+    family: tfim
+    n_measured: 10
+    n_logical: 10
+    transpiled_sha256: 2894542174c37809cc90da40e8f1191bc4d6218b414f3f1aaadeac92f535894f
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    ops:
+      sx: 60
+      rz: 50
+      cz: 18
+      measure: 10
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H0_X.npy
+    sim_sha256: 05ec4d72207e61d9cd6a7951852a9831ba2a1e963e1ae60c5da7f424f42eda4f
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.04543481751770706
+    readout_p10_mean: 0.007080078125
+    readout_p01_mean: 0.01298828125
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-10_h-2
+    basis: X
+    ansatz_seed: 301
+  W21_H0_Z:
+    k: 10
+    scores:
+      Z_sum:
+        kind: pauli_sum
+        terms:
+        - - 1.0
+          - 3
+        - - 1.0
+          - 513
+        - - 1.0
+          - 6
+        - - 1.0
+          - 768
+        - - 1.0
+          - 12
+        - - 1.0
+          - 24
+        - - 1.0
+          - 48
+        - - 1.0
+          - 96
+        - - 1.0
+          - 192
+        - - 1.0
+          - 384
+      mag:
+        kind: magnetization
+    family: tfim
+    n_measured: 10
+    n_logical: 10
+    transpiled_sha256: 563c30eda81fc5478fc2a75ddc15e064a98dc99e5a69d1c926c2a6d45f6b394c
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    ops:
+      sx: 60
+      rz: 60
+      cz: 18
+      measure: 10
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H0_Z.npy
+    sim_sha256: 2815c02b50bd0785d2bb058c2ca708fa66d46fca9ccb97620f89f290b8936846
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.04543481751770706
+    readout_p10_mean: 0.007080078125
+    readout_p01_mean: 0.01298828125
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-10_h-2
+    basis: Z
+    ansatz_seed: 301
+  W21_H1_X:
+    k: 12
+    scores:
+      X_sum:
+        kind: pauli_sum
+        terms:
+        - - 1.0
+          - 1
+        - - 1.0
+          - 2
+        - - 1.0
+          - 2048
+        - - 1.0
+          - 4
+        - - 1.0
+          - 8
+        - - 1.0
+          - 16
+        - - 1.0
+          - 32
+        - - 1.0
+          - 64
+        - - 1.0
+          - 128
+        - - 1.0
+          - 256
+        - - 1.0
+          - 512
+        - - 1.0
+          - 1024
+    family: tfim
+    n_measured: 12
+    n_logical: 12
+    transpiled_sha256: 7f879b7bdddd8c03037cbf7ec7459fd351256550e0cba9da41d4249bca1f1593
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    ops:
+      sx: 72
+      rz: 60
+      cz: 22
+      measure: 12
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H1_X.npy
+    sim_sha256: 0655799476dfa6c056f641811455fbd186ecbcf17a3c4b889bb4e4e7a943d4ee
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.0535142257826271
+    readout_p10_mean: 0.006083170572916667
+    readout_p01_mean: 0.011861165364583334
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-12_h-1
+    basis: X
+    ansatz_seed: 302
+  W21_H1_Z:
+    k: 12
+    scores:
+      Z_sum:
+        kind: pauli_sum
+        terms:
+        - - 1.0
+          - 3
+        - - 1.0
+          - 2049
+        - - 1.0
+          - 6
+        - - 1.0
+          - 3072
+        - - 1.0
+          - 12
+        - - 1.0
+          - 24
+        - - 1.0
+          - 48
+        - - 1.0
+          - 96
+        - - 1.0
+          - 192
+        - - 1.0
+          - 384
+        - - 1.0
+          - 768
+        - - 1.0
+          - 1536
+      mag:
+        kind: magnetization
+    family: tfim
+    n_measured: 12
+    n_logical: 12
+    transpiled_sha256: e34edc9bcf7cfcb49e8ed42fe344fb00389d74187260a9d925578c351412463d
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    ops:
+      rz: 72
+      sx: 72
+      cz: 22
+      measure: 12
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H1_Z.npy
+    sim_sha256: fcc2bb7e138b519d3bafad37c0d3dcd5020a09e48c60c318c8ca4b99c54d8571
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.0535142257826271
+    readout_p10_mean: 0.006083170572916667
+    readout_p01_mean: 0.011861165364583334
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-12_h-1
+    basis: Z
+    ansatz_seed: 302
+  W21_H2_X:
+    k: 16
+    scores:
+      X_sum:
+        kind: pauli_sum
+        terms:
+        - - 0.5
+          - 1
+        - - 0.5
+          - 2
+        - - 0.5
+          - 32768
+        - - 0.5
+          - 4
+        - - 0.5
+          - 8
+        - - 0.5
+          - 16
+        - - 0.5
+          - 32
+        - - 0.5
+          - 64
+        - - 0.5
+          - 128
+        - - 0.5
+          - 256
+        - - 0.5
+          - 512
+        - - 0.5
+          - 1024
+        - - 0.5
+          - 2048
+        - - 0.5
+          - 4096
+        - - 0.5
+          - 8192
+        - - 0.5
+          - 16384
+    family: tfim
+    n_measured: 16
+    n_logical: 16
+    transpiled_sha256: 78623de3ed420a94a2009407815c935708ebfaa2637e5f537dd2d64fb49e7fd0
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    ops:
+      sx: 96
+      rz: 80
+      cz: 30
+      measure: 16
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H2_X.npy
+    sim_sha256: 26c5fa2d00090df03e2455e63e680a525baf583f26eaeec18cb48f66a9932449
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.07889274118474421
+    readout_p10_mean: 0.005889892578125
+    readout_p01_mean: 0.0117645263671875
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-16_h-0.5
+    basis: X
+    ansatz_seed: 303
+  W21_H2_Z:
+    k: 16
+    scores:
+      Z_sum:
+        kind: pauli_sum
+        terms:
+        - - 1.0
+          - 3
+        - - 1.0
+          - 32769
+        - - 1.0
+          - 6
+        - - 1.0
+          - 49152
+        - - 1.0
+          - 12
+        - - 1.0
+          - 24
+        - - 1.0
+          - 48
+        - - 1.0
+          - 96
+        - - 1.0
+          - 192
+        - - 1.0
+          - 384
+        - - 1.0
+          - 768
+        - - 1.0
+          - 1536
+        - - 1.0
+          - 3072
+        - - 1.0
+          - 6144
+        - - 1.0
+          - 12288
+        - - 1.0
+          - 24576
+      mag:
+        kind: magnetization
+    family: tfim
+    n_measured: 16
+    n_logical: 16
+    transpiled_sha256: c5e212f53bab91c0905cd5c86ff65bf3d7bc0f51d07cf1849ecabdb6f517c426
+    physical_measured:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    ops:
+      sx: 96
+      rz: 96
+      cz: 30
+      measure: 16
+    duration_s: 3.1160000000000003e-06
+    sim_file: derived/sim/W21_H2_Z.npy
+    sim_sha256: f53c2fe77d72f1c449f48fae215616cbd6ed60133e922341aef631894ff41317
+    calib_snapshot: ibm_cleveland_props_20261124T144412Z.json
+    depol_weight: 0.07889274118474421
+    readout_p10_mean: 0.005889892578125
+    readout_p01_mean: 0.0117645263671875
+    construction: ideal+depol+readout
+    hamlib_key: graph-1D-grid-pbc-qubitnodes_Lx-16_h-0.5
+    basis: Z
+    ansatz_seed: 303
+queries:
+- qid: W21_H0_E
+  qtype: WSUM
+  circuits:
+  - W21_H0_X
+  - W21_H0_Z
+  params:
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    eps: 1.2
+- qid: W21_H0_Ethr
+  qtype: THR
+  circuits:
+  - W21_H0_X
+  - W21_H0_Z
+  params:
+    base: WSUM
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    delta: 0.6
+    tau: -1.5199563442461057
+- qid: W21_H0_X_mean
+  qtype: MEAN
+  circuits:
+  - W21_H0_X
+  params:
+    score_key: X_sum
+  target:
+    eps: 0.4
+- qid: W21_H0_Z_mean
+  qtype: MEAN
+  circuits:
+  - W21_H0_Z
+  params:
+    score_key: Z_sum
+  target:
+    eps: 0.2
+- qid: W21_H0_mag
+  qtype: MEAN
+  circuits:
+  - W21_H0_Z
+  params:
+    score_key: mag
+  target:
+    eps: 0.1
+- qid: W21_H0_marg
+  qtype: MARG
+  circuits:
+  - W21_H0_Z
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.05
+- qid: W21_H1_E
+  qtype: WSUM
+  circuits:
+  - W21_H1_X
+  - W21_H1_Z
+  params:
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    eps: 0.48
+- qid: W21_H1_Ethr
+  qtype: THR
+  circuits:
+  - W21_H1_X
+  - W21_H1_Z
+  params:
+    base: WSUM
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    delta: 0.96
+    tau: 11.138179650390445
+- qid: W21_H1_X_mean
+  qtype: MEAN
+  circuits:
+  - W21_H1_X
+  params:
+    score_key: X_sum
+  target:
+    eps: 0.24
+- qid: W21_H1_Z_mean
+  qtype: MEAN
+  circuits:
+  - W21_H1_Z
+  params:
+    score_key: Z_sum
+  target:
+    eps: 0.48
+- qid: W21_H1_mag
+  qtype: MEAN
+  circuits:
+  - W21_H1_Z
+  params:
+    score_key: mag
+  target:
+    eps: 0.1
+- qid: W21_H1_marg
+  qtype: MARG
+  circuits:
+  - W21_H1_Z
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.01
+- qid: W21_H2_E
+  qtype: WSUM
+  circuits:
+  - W21_H2_X
+  - W21_H2_Z
+  params:
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    eps: 0.48
+- qid: W21_H2_Ethr
+  qtype: THR
+  circuits:
+  - W21_H2_X
+  - W21_H2_Z
+  params:
+    base: WSUM
+    score_keys:
+    - X_sum
+    - Z_sum
+    weights:
+    - 1.0
+    - 1.0
+  target:
+    delta: 0.48
+    tau: 7.487865879287406
+- qid: W21_H2_X_mean
+  qtype: MEAN
+  circuits:
+  - W21_H2_X
+  params:
+    score_key: X_sum
+  target:
+    eps: 0.8
+- qid: W21_H2_Z_mean
+  qtype: MEAN
+  circuits:
+  - W21_H2_Z
+  params:
+    score_key: Z_sum
+  target:
+    eps: 0.64
+- qid: W21_H2_mag
+  qtype: MEAN
+  circuits:
+  - W21_H2_Z
+  params:
+    score_key: mag
+  target:
+    eps: 0.04
+- qid: W21_H2_marg
+  qtype: MARG
+  circuits:
+  - W21_H2_Z
+  params:
+    subset:
+    - 0
+    - 1
+  target:
+    eps: 0.05

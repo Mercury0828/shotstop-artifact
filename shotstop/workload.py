@@ -115,7 +115,7 @@ def alpha_shares(W: Workload, shared: bool) -> dict:
     (derisk/PREREG.md D1: "alpha split: equal over the registered functionals"), alpha_phi = alpha / |Phi|.
     shared=False (B-INDEP, guide §P4.4 "same per-query shares"): query q's share is
     alpha_q = sum_{phi in q} alpha_phi / m_phi (m_phi = number of queries reading phi), so sum_q alpha_q = alpha;
-    q's own instances split alpha_q equally over its components. Code-review R1 finding 2 (2026-11-23)."""
+    q's own instances split alpha_q equally over its components. Code-review (2026-11-23)."""
     m: dict = {}
     for q in W.queries:
         for f in set(component_functionals(q)):

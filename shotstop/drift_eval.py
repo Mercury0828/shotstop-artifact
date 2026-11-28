@@ -119,7 +119,7 @@ class Env:
         p = self._p(sk, cid)
         if sk not in self.gens:
             self.gens[sk] = self.stream_rng(sk)
-        # CODE-A6 R1 finding 2: prefix-consistent shot streams; shot i of a stream uses the stream's i-th uniform,
+        #: prefix-consistent shot streams; shot i of a stream uses the stream's i-th uniform,
         # mapped through the inverse CDF of the state at its round (common random numbers across batch partitions)
         u = self.gens[sk].random(nb)
         cdf = np.cumsum(p / p.sum())
@@ -175,7 +175,7 @@ def correct(q, rec, L, env, prefix_key=""):
             lo_r, hi_r = at[c].mean_range[sk]
             R = hi_r - lo_r
             if n == 0:
-                continue  # CODE-A6 R1 finding 6: skip only the zero-exposure component
+                continue  #: skip only the zero-exposure component
             pr = env.target_probs(prefix_key + c, n)
             v = lo_r + R * float(pr @ at[c].mean_vals[sk])
             lo, hi = lo_r + R * rec["lo"][j], lo_r + R * rec["hi"][j]
@@ -225,6 +225,11 @@ def run_policy(pol, L, w, src, mode, i, states):
     with fam, env.patched():
         if pol == "B-INDEP-A6":
             res, recs = run_indep(L, env)
+        elif pol == "B-FIX":
+            res, recs = run_bfix(L, env)
+        elif pol == "B-SHARE-A6":  # REV-1 E-DRIFT-E: shared doubling with SHOTSTOP's sequences and single-group packing
+            kw = {k: v for k, v in M.SHARE.items() if k not in ("terminal", "rho", "lam_t")}
+            res, recs = U.run_versioned(L, lambda: A5.run_a5(L, None, **kw, rule="log", term=None, pack_mode="single"))
         else:
             kw = dict(M.SHOTSTOP)
             if pol.endswith("A6"):
@@ -241,11 +246,55 @@ def run_policy(pol, L, w, src, mode, i, states):
         elif not ok:
             bad.append(qid)
     return {"miss": bool(bad), "bad": bad, "time": res["time"], "rounds": res["rounds"], "skipped": skipped,
-            "clock_h": env.t - t0, "versions": compact(recs)}
+            "clock_h": env.t - t0, "certified_frac": float(np.mean([bool(r["certified"]) for r in recs.values()])),
+            "versions": compact(recs)}
+
+
+def run_bfix(L, env):
+    """B-FIX under drift (REV-1 E-DRIFT-E): its fixed Hoeffding / DKW plan (engine.bfix_shots) drawn in ONE round from
+    the environment; every answer is the fixed-sample estimate with the Hoeffding half-width at the drawn size and the
+    statistic's alpha share (a conditional-Hoeffding interval for the exposure mean). Modelled usage: engine.bfix_time."""
+    req = E.bfix_shots(L)
+    lv = WL.alpha_shares(L.W, True)
+    env.flag = True
+    ph = {}
+    for c, n in req.items():
+        cnt = env.sample(None, L, c, int(n))
+        ph[c] = cnt / cnt.sum()
+    recs = {}
+    for q in L.W.queries:
+        t, p = q.qtype, q.params
+        prefix = {c: int(req.get(c, 0)) for c in q.circuits}
+        if t in ("MEAN", "WSUM", "THR"):
+            if t == "MEAN" or (t == "THR" and p["base"] == "MEAN"):
+                cids, sks = [q.circuits[0]], [p["score_key"]]
+            else:
+                cids, sks = q.circuits, p["score_keys"]
+            lo, hi = [], []
+            for c, sk in zip(cids, sks):
+                est = float(ph[c] @ L.atoms[c].mean_vals[sk])
+                h = math.sqrt(math.log(2 / lv[("mean", c, sk)]) / (2 * req[c]))
+                lo.append(est - h)
+                hi.append(est + h)
+            recs[q.qid] = {"type": t, "certified": True, "prefix": prefix, "lo": lo, "hi": hi}
+        elif t == "MARG":
+            c, S_ = q.circuits[0], tuple(p["subset"])
+            cells = np.bincount(L.atoms[c].cell_of[S_], weights=ph[c], minlength=2 ** len(S_))
+            h = [math.sqrt(math.log(2 / lv[("cell", c, S_, y)]) / (2 * req[c])) for y in range(2 ** len(S_))]
+            recs[q.qid] = {"type": t, "certified": True, "prefix": prefix,
+                           "lo": [float(x - e) for x, e in zip(cells, h)], "hi": [float(x + e) for x, e in zip(cells, h)]}
+        else:
+            c = q.circuits[0]
+            at = L.atoms[c]
+            m = at.topk_id >= 0
+            po = np.bincount(at.topk_id[m], weights=ph[c][m], minlength=len(at.topk_true))
+            sel = [int(i) for i in np.lexsort((np.arange(len(po)), -po))[:p["k"]]]
+            recs[q.qid] = {"type": t, "certified": True, "prefix": prefix, "topk_set": sel, "lo": [], "hi": []}
+    return {"time": E.bfix_time(L, M.SCEN), "rounds": 1, "reports": {}}, recs
 
 
 def compact(recs):
-    """Versioned answers kept with the run's output (A6 Addendum 2; CODE-A6 R1 finding 1): per query the
+    """Versioned answers kept with the run's output (A6 Addendum 2;: per query the
     certification flag, the per-circuit prefix counts, the component intervals (MEAN / WSUM / THR / MARG) or the
     returned set (TOPK; per-outcome intervals only when uncertified), rounded to 1e-9."""
     out = {}
@@ -295,7 +344,7 @@ def main(src, reps):
     U.MODE = "grid" if sel == "G" else "mix"
     U.LO_MULT = {"G": 2.0, "M1": 1.0, "M2": 2.0, "M4": 4.0}[sel]
     global CAP_MULT, SYN_TAG
-    if src in ("hwF", "synF"):  # E-DRIFT-F: the frozen controller (A7 cap); environments and streams of hw / syn
+    if src in ("hwF", "synF", "hwE", "synE"):  # E-DRIFT-F / -E: frozen cap; environments and streams of hw / syn
         c = json.loads((ROOT / "derisk" / "results" / "M1_A7_dev.json").read_text())["chosen"]
         CAP_MULT = math.inf if c == "inf" else float(c)
     if src == "hw":
@@ -304,6 +353,10 @@ def main(src, reps):
         wids, pols = HELD, ["A-NOTERM-A6", "B-INDEP-A6"]
     elif src == "synF":
         wids, pols = T5.DEV, ["A-NOTERM-A6"]
+    elif src == "hwE":  # REV-1 E-DRIFT-E: efficiency under drift, paired with hwF's SHOTSTOP rows
+        wids, pols = HELD, ["B-SHARE-A6", "B-FIX"]
+    elif src == "synE":
+        wids, pols = T5.DEV, ["B-SHARE-A6", "B-FIX"]
     elif src == "synf":
         c = json.loads((ROOT / "derisk" / "results" / "M1_A7_dev.json").read_text())["chosen"]
         CAP_MULT = math.inf if c == "inf" else float(c)
@@ -311,21 +364,23 @@ def main(src, reps):
         wids, pols = FRESH, ["A-NOTERM-A6", "B-INDEP-A6"]
     else:
         wids, pols = T5.DEV, ["A-NOTERM-A6", "A-NOTERM-R1"]
-    stem = {"hwF": "hw_frozen", "synF": "syn_frozen"}.get(src, src)  # case-insensitive file systems: synF != synf
+    stem = {"hwF": "hw_frozen", "synF": "syn_frozen", "hwE": "hw_eff", "synE": "syn_eff"}.get(src, src)  # case-insensitive file systems: synF != synf
     out_p = ROOT / "results" / f"E_DRIFT_{stem}.json"
     vers_p = ROOT / "results" / f"E_DRIFT_{stem}_versions.jsonl.gz"
     assert not vers_p.exists(), f"{vers_p} exists; refusing to append to an earlier run"
     lab = {"hw": "HW surrogate, DIAGNOSTIC", "syn": "synthetic drift, development set",
            "synf": "synthetic drift, sealed cohort W21-W38 (CONF-A6 CA-e)",
            "hwF": "HW surrogate, frozen controller (E-DRIFT-F)",
-           "synF": "synthetic drift, development set, frozen controller (E-DRIFT-F)"}[src]
-    env_src = {"hwF": "hw", "synF": "syn"}.get(src, SYN_TAG if src == "synf" else src)
+           "synF": "synthetic drift, development set, frozen controller (E-DRIFT-F)",
+           "hwE": "HW surrogate, efficiency of B-SHARE-A6 and B-FIX (REV-1 E-DRIFT-E)",
+           "synE": "synthetic drift, development set, efficiency of B-SHARE-A6 and B-FIX (REV-1 E-DRIFT-E)"}[src]
+    env_src = {"hwF": "hw", "synF": "syn", "hwE": "hw", "synE": "syn"}.get(src, SYN_TAG if src == "synf" else src)
     out = {"label": f"E-DRIFT ({lab}); "
                     "simulation, exact targets, dev usage model", "boundary": sel, "reps": reps, "cells": {}}
     t_start = time.time()
     for w in wids:
-        L = E.load(w, cand_dir="derived/m1src/POOL_reg") if src in ("hw", "hwF") else T5.load(w)
-        states = hw_states(L) if src in ("hw", "hwF") else syn_states(L, w)
+        L = E.load(w, cand_dir="derived/m1src/POOL_reg") if src in ("hw", "hwF", "hwE") else T5.load(w)
+        states = hw_states(L) if src in ("hw", "hwF", "hwE") else syn_states(L, w)
         for mode in MODES:
             for pol in pols:
                 rows = [run_policy(pol, L, w, env_src, mode, i, states) for i in range(reps)]
@@ -338,6 +393,7 @@ def main(src, reps):
                         "median_time": float(np.median([r["time"] for r in rows])),
                         "median_rounds": float(np.median([r["rounds"] for r in rows])),
                         "median_clock_h": float(np.median([r["clock_h"] for r in rows])),
+                        "median_certified_frac": float(np.median([r["certified_frac"] for r in rows])),
                         "zero_exposure_answers": int(sum(r["skipped"] for r in rows)),
                         "bad_queries": sorted({b for r in rows for b in r["bad"]})}
                 out["cells"][f"{w}|{mode}|{pol}"] = cell
@@ -352,4 +408,4 @@ def main(src, reps):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else (300 if sys.argv[1] in ("hw", "hwF") else 100))
+    main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else (300 if sys.argv[1] in ("hw", "hwF", "hwE") else 100))

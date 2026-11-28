@@ -4,7 +4,7 @@ SIMULATION (SIM truth, dev usage model).   python shotstop/m1_dev_geo.py  ->  de
 Policies on the A5 step-1 streams of D: SHOTSTOP-A6 (frozen), B-SHARE-A6 (registered need-capped doubling, single-group
 packing), B-GEO-g (shared shots, A6 family, SHOTSTOP's packing, every open circuit's total grows x g per round,
 blind to the predicted need), g in {1.5, 2, 3, 4, 6, 8, 16} x pilot in {512, 2048, 8192}
-(round 2 after CODE-R R1: B-GEO now grows every circuit an open query reads; round 1 file M1_GEO_dev.json).  Exploration only: it chooses nothing in SHOTSTOP.
+(round 2 after: B-GEO now grows every circuit an open query reads; round 1 file M1_GEO_dev.json).  Exploration only: it chooses nothing in SHOTSTOP.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ from shotstop import ueb as U  # noqa: E402
 
 GS = [1.5, 2, 3, 4, 6, 8, 16]
 PILOTS = [512, 2048, 8192]
-OUT = ROOT / "derisk" / "results" / "M1_GEO_dev2.json"  # round 2 (CODE-R R1): broader grid, fixed B-GEO
+OUT = ROOT / "derisk" / "results" / "M1_GEO_dev2.json"  # round 2: broader grid, fixed B-GEO
 
 
 def policies(L):

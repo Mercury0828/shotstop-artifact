@@ -1,4 +1,4 @@
-"""Amendment A4 candidate (prototype; owner ruling #31): commit each circuit after the pilot (SHOTSTOP-A4).
+"""Amendment A4 candidate (prototype): commit each circuit after the pilot (SHOTSTOP-A4).
 
 Diagnosis (training only, `derisk/results/M1_term_diag.json`):
 - The terminal stage loses to A-NOTERM on training W05, W07 and W08 because most circuits there never take a terminal

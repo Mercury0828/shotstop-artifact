@@ -178,12 +178,12 @@ def run_workload(w, anc):
             extra_spend.append(rs["time"])
             vers.append({"policy": "SHOTSTOP-A6", "beta": 0.5, "rep": r, "v": DE.compact(vs)})
         res["cov_budget_0.5"] = cov_b / REPS_COV
-        res["cov_extra_spend"] = extra_spend  # CODE-A6b R1 finding 7
+        res["cov_extra_spend"] = extra_spend  # CODE-A6b
         res["cov_extra_violations"] = int(sum(x > cap + 1e-9 for x in extra_spend))
     res["curve"] = curve
     # unbudgeted: H-b, CA-d, coverage
     rows = {"SHOTSTOP-A6": [], "B-INDEP-A6": [], "B-2STAGE-A5": []}
-    done = {"SHOTSTOP-A6": [], "B-INDEP-A6": []}  # CODE-A6b R1 finding 4: completion status (all queries certified)
+    done = {"SHOTSTOP-A6": [], "B-INDEP-A6": []}  # CODE-A6b: completion status (all queries certified)
     cov_u = 0
     for r in range(REPS_COV):
         rs, vs = ss(L, w, "EVAL-U", r)
@@ -216,7 +216,7 @@ def evaluate():
     if not anc.get("complete") or not anchors_committed():
         sys.exit("anchors must be complete and committed (frozen) before any budgeted run")
     fp = fingerprint()
-    if anc["fingerprint"] != fp:  # CODE-A6b R1 finding 2: anchors must describe the frozen comparator
+    if anc["fingerprint"] != fp:  # CODE-A6b: anchors must describe the frozen comparator
         sys.exit("anchors were calibrated under a different code / configuration fingerprint")
     ad = anchor_digest()
     out = json.loads(OUT.read_text()) if OUT.exists() else {
@@ -224,7 +224,7 @@ def evaluate():
         "anchor_sha256": ad, "per_wid": {}}
     if out["fingerprint"] != fp:
         sys.exit("refusing to resume: fingerprint changed")
-    if out.get("anchor_sha256") != ad:  # CODE-A6b R1 finding 3
+    if out.get("anchor_sha256") != ad:  # CODE-A6b
         sys.exit("refusing to resume: anchors changed since the first evaluated workload")
     for w in WIDS:
         if anc["per_wid"][w]["input_sha256"] != input_hash(w):
@@ -271,7 +271,7 @@ def q_ext(b, q):
 def summary():
     out = json.loads(OUT.read_text())
     anc = json.loads(ANCH.read_text())
-    if out.get("anchor_sha256") != anchor_digest():  # CODE-A6b R1 finding 3
+    if out.get("anchor_sha256") != anchor_digest():  # CODE-A6b
         sys.exit("results were produced with different anchors")
     P = out["per_wid"]
     assert len(P) == len(WIDS), "evaluation incomplete"
@@ -281,7 +281,7 @@ def summary():
     Rw = {w: ratio_of_means(P[w]["curve"]["0.5"]["ss_cert"], P[w]["curve"]["0.5"]["in_cert"]) for w in resolved}
     hc = median18([Rw[w] for w in WIDS]) if full else None
     ci_a = ci_b = None
-    if full:  # CODE-A6b R1 finding 5: intervals only for the registered full-cohort statistic
+    if full:  # CODE-A6b: intervals only for the registered full-cohort statistic
         boot_a, boot_b = [], []
         for _ in range(2000):
             v = []

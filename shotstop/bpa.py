@@ -1,5 +1,5 @@
 """B-PA: Pontiveros–Adorna's empirical-Bernstein stopping rule run from THEIR library (qiskit-shot-planner, commit
-bf2da1a, `derived/ext/qiskit-shot-planner`; owner allowed running it, DESIGN_DECISIONS #24), per query, Bonferroni
+bf2da1a, `derived/ext/qiskit-shot-planner`), per query, Bonferroni
 alpha (BASELINE-TABLE v1.0), on our samplers.
 
 Mapping (stated in the paper's setup):
@@ -64,7 +64,27 @@ class _Meter:
         return sample_many
 
 
-def run_bpa(L, rng, scen=E.SCENARIOS["dev"], beta=1.1, indep_kw=None):
+class _BonRes:
+    def __init__(self, energy):
+        self.energy = energy
+
+
+def _bonferroni_beta(ebs, terms, eps, delta, beta):
+    """Their `bonferroni_estimate(terms, eps, delta, R=1.0, tight=True)` line by line (uniform delta split, tight
+    accuracy split eps_j = eps / ||c||_1, per-term EBS stopper on [-1/2, 1/2]), with `beta` passed to each stopper
+    (their library leaves the stopper at its default beta in this function)."""
+    m = len(terms)
+    delta_j = delta / m
+    l1 = sum(abs(c) for c, _ in terms)
+    eps_j = eps / l1
+    energy = 0.0
+    for coeff, sampler in terms:
+        st = ebs.EmpiricalBernsteinStopper(epsilon_stat=eps_j, delta=delta_j, a=-0.5, b=0.5, beta=beta)
+        energy += coeff * st.run_batched(sampler).estimate
+    return _BonRes(energy)
+
+
+def run_bpa(L, rng, scen=E.SCENARIOS["dev"], beta=1.1, indep_kw=None, tight=False):
     ebs, bon = _load()
     lv = WL.alpha_shares(L.W, False)
     M = _Meter(L, scen)
@@ -106,7 +126,10 @@ def run_bpa(L, rng, scen=E.SCENARIOS["dev"], beta=1.1, indep_kw=None):
             terms = [(w * (hi - lo), M.sampler(rng, c, L.atoms[c].mean_vals[sk] - 0.5))
                      for (lo, hi), c, sk, w in zip(rng_lo, cids, sks, ws)]
             # their energy is sum_j c_j (mean of y - 1/2); add back the offsets sum_g w_g (lo_g + R_g / 2)
-            res = bon.bonferroni_estimate(terms, eps, a_q, R=1.0)
+            if tight:  # CONF-A6b-X addendum 2: their tight split, with beta passed to every per-term stopper
+                res = _bonferroni_beta(ebs, terms, eps, a_q, beta)
+            else:
+                res = bon.bonferroni_estimate(terms, eps, a_q, R=1.0)
             est = res.energy + sum(w * (lo + 0.5 * (hi - lo)) for (lo, hi), w in zip(rng_lo, ws))
         Lo, Hi = est - eps, est + eps
         if t == "THR":
